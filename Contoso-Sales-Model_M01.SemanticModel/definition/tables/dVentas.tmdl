@@ -1,0 +1,111 @@
+/// Dimensión de documentos de venta con albaranes y referencias.
+table dVentas
+	lineageTag: 0f9227a9-2de7-4c3f-b9a0-ef50146a4926
+
+	/// Fecha del documento o albarán de venta.
+	column Fecha
+		dataType: dateTime
+		formatString: dd/MM/yyyy
+		lineageTag: ca548428-9a44-4844-be69-1bb616d98c37
+		summarizeBy: none
+		sourceColumn: Fecha
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	/// Identificador único del documento de venta.
+	column IdAlbaran
+		dataType: int64
+		formatString: 0
+		lineageTag: 9f30d793-d703-457e-a8c7-858e256ff1cf
+		summarizeBy: none
+		sourceColumn: IdAlbaran
+
+		annotation SummarizationSetBy = Automatic
+
+	/// Clave del cliente vinculado al documento de venta.
+	column IdCliente
+		dataType: int64
+		formatString: 0
+		lineageTag: 2cfac3c5-718c-4a7b-99d0-0808a69d84d2
+		summarizeBy: none
+		sourceColumn: IdCliente
+
+		annotation SummarizationSetBy = Automatic
+
+	/// Clave de la dirección asociada al documento.
+	column IdDireccion
+		dataType: int64
+		formatString: 0
+		lineageTag: e204977a-fefe-4a5c-9eb9-b5280c29066f
+		summarizeBy: none
+		sourceColumn: IdDireccion
+
+		annotation SummarizationSetBy = Automatic
+
+	/// Referencia del documento de venta o tipo de papel.
+	column Documento
+		dataType: string
+		lineageTag: 1db2c1b2-f482-442e-8198-607968968f09
+		summarizeBy: none
+		sourceColumn: Documento
+
+		annotation SummarizationSetBy = Automatic
+
+	partition dVentas = m
+		mode: import
+		queryGroup: Dimensiones
+		source =
+				let
+				    // Carga la tabla de cabecera de albaranes desde el libro de Excel.
+				    Source = Excel.Workbook(
+				        File.Contents(
+				            "C:\Users\USER\OneDrive\Documentos\JOSE DAVID 2023\Power_Platform\Inteligencia_Artificial\Laboratorio-de-Datos.xlsx.xlsx"
+				        ),
+				        null,
+				        true
+				    ),
+				    xerppasm_AlbaranCabecera_Table = Source{[Item = "xerppasm_AlbaranCabecera", Kind = "Table"]}[Data],
+				    // Conserva solo las columnas necesarias para la dimensión final.
+				    #"Selected Columns" = Table.SelectColumns(
+				        xerppasm_AlbaranCabecera_Table,
+				        {
+				            "xerppasm_fechaalbaran",
+				            "xerppasm_idalbaran",
+				            "xerppasm_idcliente",
+				            "xerppasm_iddirecciondeenvio",
+				            "xerppasm_ndocumento"
+				        }
+				    ),
+				    // Aplica tipos de datos a los campos que se mantienen en el modelo.
+				    #"Changed Type" = Table.TransformColumnTypes(
+				        #"Selected Columns",
+				        {
+				            {"xerppasm_fechaalbaran", type date},
+				            {"xerppasm_idalbaran", Int64.Type},
+				            {"xerppasm_idcliente", Int64.Type},
+				            {"xerppasm_iddirecciondeenvio", Int64.Type},
+				            {"xerppasm_ndocumento", type text}
+				        }
+				    ),
+				    // Renombra las columnas a nombres de negocio legibles.
+				    #"Renamed Columns" = Table.RenameColumns(
+				        #"Changed Type",
+				        {
+				            {"xerppasm_fechaalbaran", "Fecha"},
+				            {"xerppasm_idalbaran", "IdAlbaran"},
+				            {"xerppasm_idcliente", "IdCliente"},
+				            {"xerppasm_iddirecciondeenvio", "IdDireccion"},
+				            {"xerppasm_ndocumento", "Documento"}
+				        }
+				    )
+				in
+				    #"Renamed Columns"
+
+	annotation Synonyms = Documentos de venta,Facturas,Pedidos,Albaranes
+
+	annotation PBI_NavigationStepName = Navegación
+
+	annotation PBI_ResultType = Table
+

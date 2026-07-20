@@ -1,0 +1,352 @@
+<!doctype html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Maqueta HTML - Ventas Netas</title>
+    <style>
+        :root {
+            --blue: #1f6f91;
+            --orange: #c9791c;
+            --text: #1f2a35;
+            --muted: #6b7480;
+            --line: #e2e5e8;
+            --good: #2b8a57;
+            --bg: #f1f4f6;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            min-height: 100vh;
+            display: grid;
+            place-items: center;
+            background: #dfe5ea;
+            font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+            color: var(--text);
+        }
+
+        .card {
+            width: 680px;
+            background: var(--bg);
+            border: 1px solid #d7dce1;
+            box-shadow: 0 6px 18px rgba(20, 31, 43, 0.10);
+            padding: 0;
+            overflow: hidden;
+        }
+
+        .topbar {
+            height: 10px;
+            display: grid;
+            grid-template-columns: 1fr 120px;
+        }
+
+        .topbar .l {
+            background: var(--blue);
+        }
+
+        .topbar .r {
+            background: var(--orange);
+        }
+
+        .content {
+            padding: 14px 18px 12px;
+        }
+
+        .row-title {
+            display: flex;
+            align-items: start;
+            justify-content: space-between;
+            gap: 12px;
+            margin-bottom: 8px;
+        }
+
+        .kpi-name {
+            font-size: 14px;
+            text-transform: uppercase;
+            font-weight: 700;
+            letter-spacing: 0.5px;
+            color: #2e3945;
+            margin-bottom: 2px;
+        }
+
+        .kpi-sub {
+            font-size: 12px;
+            color: var(--muted);
+        }
+
+        .tag {
+            margin-top: 2px;
+            font-size: 12px;
+            color: #8c98a3;
+            background: #edf1f4;
+            border: 1px solid #d9dee3;
+            border-radius: 3px;
+            padding: 4px 10px;
+            white-space: nowrap;
+        }
+
+        .big {
+            font-size: 52px;
+            line-height: 1;
+            font-weight: 800;
+            color: #212c37;
+            letter-spacing: -0.4px;
+            margin: 14px 0 10px;
+        }
+
+        .delta {
+            font-size: 22px;
+            color: var(--good);
+            font-weight: 700;
+            margin-bottom: 12px;
+        }
+
+        .delta small {
+            font-size: 22px;
+            color: var(--muted);
+            font-weight: 500;
+            margin-left: 4px;
+        }
+
+        .hover-panel {
+            max-height: 0;
+            opacity: 0;
+            overflow: hidden;
+            transform: translateY(4px);
+            transition: all 0.18s ease;
+            background: #ffffff;
+            border-top: 1px solid var(--line);
+            margin-top: 0;
+            padding: 0 18px;
+        }
+
+        .card:hover .hover-panel {
+            max-height: 190px;
+            opacity: 1;
+            transform: translateY(0);
+            padding: 12px 18px 14px;
+        }
+
+        .hover-title {
+            font-size: 12px;
+            font-weight: 700;
+            letter-spacing: 0.2px;
+            color: #2e3945;
+            text-transform: uppercase;
+            margin-bottom: 3px;
+        }
+
+        .hover-sub {
+            font-size: 11px;
+            color: var(--muted);
+            margin-bottom: 10px;
+        }
+
+        .bars {
+            display: flex;
+            gap: 6px;
+            align-items: flex-end;
+            justify-content: flex-start;
+            overflow: hidden;
+            padding-top: 8px;
+        }
+
+        .bar-wrap {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: flex-end;
+            width: 46px;
+            min-width: 46px;
+        }
+
+        .bar-track {
+            height: 82px;
+            display: flex;
+            align-items: flex-end;
+            justify-content: center;
+            width: 100%;
+        }
+
+        .bar {
+            width: 22px;
+            background: linear-gradient(180deg, #1f6f91 0%, #c9791c 100%);
+            border-radius: 4px 4px 0 0;
+        }
+
+        .bar-label {
+            font-size: 10px;
+            color: #5d6772;
+            line-height: 1.1;
+            text-align: center;
+            max-width: 44px;
+        }
+
+        .grid3 {
+            border-top: 1px solid var(--line);
+            margin-top: 8px;
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+        }
+
+        .cell {
+            padding: 12px 10px 10px;
+            border-right: 1px solid var(--line);
+        }
+
+        .cell:last-child {
+            border-right: none;
+        }
+
+        .cell .k {
+            font-size: 12px;
+            color: var(--muted);
+            margin-bottom: 6px;
+        }
+
+        .cell .v {
+            font-size: 30px;
+            font-weight: 700;
+            color: #2a333d;
+            line-height: 1;
+        }
+
+        .read {
+            border-top: 1px solid var(--line);
+            margin-top: 10px;
+            padding-top: 8px;
+            font-size: 12px;
+            color: #5d6772;
+        }
+
+        .read b {
+            color: #3c4752;
+        }
+    </style>
+</head>
+
+<body>
+    <article class="card" aria-label="Tarjeta HTML de Ventas Netas con comparativo anual">
+        <div class="topbar">
+            <div class="l"></div>
+            <div class="r"></div>
+        </div>
+        <div class="content">
+            <div class="row-title">
+                <div>
+                    <div class="kpi-name">Ventas netas</div>
+                    <div class="kpi-sub">Contexto actual del modelo</div>
+                </div>
+                <div class="tag">KPI ejecutivo</div>
+            </div>
+
+            <div class="big">109,8 M€</div>
+            <div class="delta">▲ +26,6% <small>vs año anterior: 84,6 M€</small></div>
+
+            <div class="hover-panel">
+                <div class="hover-title">Ventas por Year-Month</div>
+                <div class="hover-sub">Basado en dCalendario[Year-Month] con el contexto filtrado actual.</div>
+                <div class="bars" aria-label="Gráfica de barras por Year-Month">
+                    <div class="bar-wrap">
+                        <div class="bar-track">
+                            <div class="bar" style="height: 38px;"></div>
+                        </div>
+                        <div class="bar-label">2025-08</div>
+                    </div>
+                    <div class="bar-wrap">
+                        <div class="bar-track">
+                            <div class="bar" style="height: 52px;"></div>
+                        </div>
+                        <div class="bar-label">2025-09</div>
+                    </div>
+                    <div class="bar-wrap">
+                        <div class="bar-track">
+                            <div class="bar" style="height: 44px;"></div>
+                        </div>
+                        <div class="bar-label">2025-10</div>
+                    </div>
+                    <div class="bar-wrap">
+                        <div class="bar-track">
+                            <div class="bar" style="height: 66px;"></div>
+                        </div>
+                        <div class="bar-label">2025-11</div>
+                    </div>
+                    <div class="bar-wrap">
+                        <div class="bar-track">
+                            <div class="bar" style="height: 58px;"></div>
+                        </div>
+                        <div class="bar-label">2025-12</div>
+                    </div>
+                    <div class="bar-wrap">
+                        <div class="bar-track">
+                            <div class="bar" style="height: 74px;"></div>
+                        </div>
+                        <div class="bar-label">2026-01</div>
+                    </div>
+                    <div class="bar-wrap">
+                        <div class="bar-track">
+                            <div class="bar" style="height: 62px;"></div>
+                        </div>
+                        <div class="bar-label">2026-02</div>
+                    </div>
+                    <div class="bar-wrap">
+                        <div class="bar-track">
+                            <div class="bar" style="height: 48px;"></div>
+                        </div>
+                        <div class="bar-label">2026-03</div>
+                    </div>
+                    <div class="bar-wrap">
+                        <div class="bar-track">
+                            <div class="bar" style="height: 69px;"></div>
+                        </div>
+                        <div class="bar-label">2026-04</div>
+                    </div>
+                    <div class="bar-wrap">
+                        <div class="bar-track">
+                            <div class="bar" style="height: 56px;"></div>
+                        </div>
+                        <div class="bar-label">2026-05</div>
+                    </div>
+                    <div class="bar-wrap">
+                        <div class="bar-track">
+                            <div class="bar" style="height: 80px;"></div>
+                        </div>
+                        <div class="bar-label">2026-06</div>
+                    </div>
+                    <div class="bar-wrap">
+                        <div class="bar-track">
+                            <div class="bar" style="height: 64px;"></div>
+                        </div>
+                        <div class="bar-label">2026-07</div>
+                    </div>
+                </div>
+            </div>
+
+            <section class="grid3" aria-label="Indicadores de apoyo">
+                <div class="cell">
+                    <div class="k">Margen bruto</div>
+                    <div class="v">12,5 M€</div>
+                </div>
+                <div class="cell">
+                    <div class="k">Margen %</div>
+                    <div class="v">11,4%</div>
+                </div>
+                <div class="cell">
+                    <div class="k">Albaranes</div>
+                    <div class="v">31.465</div>
+                </div>
+            </section>
+
+            <p class="read"><b>Lectura:</b> las ventas crecen frente al ano anterior; conviene leer este avance junto al
+                margen para validar calidad de crecimiento.</p>
+        </div>
+    </article>
+</body>
+
+</html>

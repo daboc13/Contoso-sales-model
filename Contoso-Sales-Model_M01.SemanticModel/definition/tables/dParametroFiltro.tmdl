@@ -1,0 +1,34 @@
+/// Field parameter funcional para matriz con etiquetas de negocio en singular.
+table dParametroFiltro
+	lineageTag: e59f49af-f651-4ad8-a991-aa9f0192e662
+
+	column Selector
+		lineageTag: 73ca9e33-91ff-450b-8219-980031cba767
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Selector]
+		sortByColumn: 'Selector Order'
+
+	column 'Selector Fields'
+		lineageTag: 081cf026-0cdb-4bba-887d-7c98db4981f2
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Selector Fields]
+
+		extendedProperty ParameterMetadata =
+				{
+				  "version": 3,
+				  "kind": 2
+				}
+
+	column 'Selector Order'
+		isHidden
+		lineageTag: 77da16c5-58f5-49da-a4d1-76edfd514ddf
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Selector Order]
+
+	partition dParametroFiltro = calculated
+		mode: import
+		source = SELECTCOLUMNS ( { ( "Cliente", NAMEOF ( 'dClientes'[Cliente] ), 0 ), ( "Vendedor", NAMEOF ( 'dVendedores'[Vendedor] ), 1 ), ( "Producto", NAMEOF ( 'dProductos'[Producto] ), 2 ), ( "Familia", NAMEOF ( 'dProductos'[Familia] ), 3 ) }, "Selector", [Value1], "Selector Fields", [Value2], "Selector Order", [Value3] )
+

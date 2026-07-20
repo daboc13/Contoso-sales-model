@@ -1,0 +1,196 @@
+{
+  "version": "1.1.0",
+  "diagrams": [
+    {
+      "ordinal": 0,
+      "scrollPosition": {
+        "x": 538.46153846153845,
+        "y": 0
+      },
+      "nodes": [
+        {
+          "location": {
+            "x": 972.820133876884,
+            "y": 124.11525627339353
+          },
+          "nodeIndex": "dClientes",
+          "nodeLineageTag": "8e592f28-27c9-4a78-9b88-90bc099d6fbc",
+          "size": {
+            "height": 104,
+            "width": 234
+          },
+          "zIndex": 0,
+          "expandedHeight": 300
+        },
+        {
+          "location": {
+            "x": 87,
+            "y": 438.02691939495662
+          },
+          "nodeIndex": "dDirección",
+          "nodeLineageTag": "12ec07ea-d048-4abd-a30b-e052f7bdd6cd",
+          "size": {
+            "height": 104,
+            "width": 234
+          },
+          "zIndex": 0,
+          "expandedHeight": 272
+        },
+        {
+          "location": {
+            "x": 892.86135815746388,
+            "y": 767.51716752993
+          },
+          "nodeIndex": "dProductos",
+          "nodeLineageTag": "00390c4e-0594-458c-aa81-6cffd6d70344",
+          "size": {
+            "height": 104,
+            "width": 234
+          },
+          "zIndex": 0,
+          "expandedHeight": 248
+        },
+        {
+          "location": {
+            "x": 575.71504759201173,
+            "y": 0
+          },
+          "nodeIndex": "dVendedores",
+          "nodeLineageTag": "81215117-b127-490a-a69d-ec6c3d37ec90",
+          "size": {
+            "height": 104,
+            "width": 234
+          },
+          "zIndex": 0,
+          "expandedHeight": 128
+        },
+        {
+          "location": {
+            "x": 463.598196389883,
+            "y": 736.22431686155585
+          },
+          "nodeIndex": "dVentas",
+          "nodeLineageTag": "0f9227a9-2de7-4c3f-b9a0-ef50146a4926",
+          "size": {
+            "height": 104,
+            "width": 234
+          },
+          "zIndex": 0,
+          "expandedHeight": 200
+        },
+        {
+          "location": {
+            "x": 587.22225228536513,
+            "y": 308.07108367918079
+          },
+          "nodeIndex": "fVentas",
+          "nodeLineageTag": "0c0703ff-fce1-45a4-b36e-24373418e044",
+          "size": {
+            "height": 200,
+            "width": 234
+          },
+          "zIndex": 0,
+          "expandedHeight": 300
+        },
+        {
+          "location": {
+            "x": 1169.820133876884,
+            "y": 285.758583764965
+          },
+          "nodeIndex": "dCalendario",
+          "nodeLineageTag": "20d2cdaa-8178-4e04-836e-708d65fae50f",
+          "size": {
+            "height": 300,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 1453.820133876884,
+            "y": 335.758583764965
+          },
+          "nodeIndex": "medida",
+          "nodeLineageTag": "d4141a0e-bfbe-49d1-9f5f-305b36b2608b",
+          "size": {
+            "height": 200,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 1650.820133876884,
+            "y": 347.758583764965
+          },
+          "nodeIndex": "dEscalaVisual",
+          "nodeLineageTag": "7ba0aead-d92a-4eb5-a3f2-034b4bed5f03",
+          "size": {
+            "height": 176,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 1847.820133876884,
+            "y": 359.758583764965
+          },
+          "nodeIndex": "dGeografiaGrupo",
+          "nodeLineageTag": "e0577cd5-e517-42a0-88a6-9ff13d0fc88f",
+          "size": {
+            "height": 152,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 2044.820133876884,
+            "y": 359.758583764965
+          },
+          "nodeIndex": "dParametroFiltro",
+          "nodeLineageTag": "e59f49af-f651-4ad8-a991-aa9f0192e662",
+          "size": {
+            "height": 152,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 2241.820133876884,
+            "y": 383.758583764965
+          },
+          "nodeIndex": "Inteligencia Temporal",
+          "size": {
+            "height": 104,
+            "width": 234
+          },
+          "zIndex": 0
+        },
+        {
+          "location": {
+            "x": 2438.820133876884,
+            "y": 335.758583764965
+          },
+          "nodeIndex": "dVentas (3)",
+          "nodeLineageTag": "bc8623f9-a4ef-42b6-bd0c-af5fde07b3f2",
+          "size": {
+            "height": 200,
+            "width": 234
+          },
+          "zIndex": 0
+        }
+      ],
+      "name": "All tables",
+      "zoomValue": 65,
+      "pinKeyFieldsToTop": false,
+      "showExtraHeaderInfo": false,
+      "hideKeyFieldsWhenCollapsed": false,
+      "tablesLocked": false
+    }
+  ],
+  "selectedDiagram": "All tables",
+  "defaultDiagram": "All tables"
+}

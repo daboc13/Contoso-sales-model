@@ -1,0 +1,309 @@
+/// Dimensión de clientes con datos de contacto, ubicación y segmento.
+table dClientes
+	lineageTag: 8e592f28-27c9-4a78-9b88-90bc099d6fbc
+
+	/// Identificador único del cliente.
+	column IdCliente
+		dataType: int64
+		formatString: 0
+		lineageTag: c4d4d436-a0ee-429c-a8fa-5637a02f06bb
+		summarizeBy: none
+		sourceColumn: IdCliente
+
+		annotation SummarizationSetBy = Automatic
+
+	/// Nombre del cliente o razón social.
+	column Cliente
+		dataType: string
+		lineageTag: 11538dc0-ab8a-499e-99e9-3205bdbce9c5
+		summarizeBy: none
+		sourceColumn: Cliente
+
+		annotation SummarizationSetBy = Automatic
+
+	/// Segmento o grupo comercial del cliente.
+	column 'Grupo Cliente'
+		dataType: string
+		lineageTag: f1f4aefc-d95d-4cb9-bbb2-ca620cc8f070
+		summarizeBy: none
+		sourceColumn: Grupo Cliente
+
+		annotation SummarizationSetBy = Automatic
+
+	/// Identificación fiscal del cliente.
+	column CIF
+		dataType: string
+		lineageTag: 6974ecc1-ad1c-4b07-98c0-67700a65bcf9
+		summarizeBy: none
+		sourceColumn: CIF
+
+		annotation SummarizationSetBy = Automatic
+
+	/// Persona de contacto principal del cliente.
+	column Contacto
+		dataType: string
+		lineageTag: 240fd20e-7305-458a-a591-bb8b59e54cf2
+		summarizeBy: none
+		sourceColumn: Contacto
+
+		annotation SummarizationSetBy = Automatic
+
+	/// Correo electrónico de contacto del cliente.
+	column Email
+		dataType: string
+		lineageTag: fef77c5d-28ca-4553-ada2-7520814af475
+		dataCategory: Email
+		summarizeBy: none
+		sourceColumn: Email
+
+		annotation SummarizationSetBy = Automatic
+
+	/// Teléfono principal de contacto del cliente.
+	column Telófono
+		dataType: string
+		lineageTag: 35ed4880-fcab-48f0-8e32-dd89796eea26
+		summarizeBy: none
+		sourceColumn: Telófono
+
+		annotation SummarizationSetBy = Automatic
+
+	/// Dirección postal del cliente.
+	column Dirección
+		dataType: string
+		lineageTag: acf7f8d2-88d1-42b2-b441-b8cde86ced67
+		dataCategory: Address
+		summarizeBy: none
+		sourceColumn: Dirección
+
+		annotation SummarizationSetBy = Automatic
+
+	/// Código postal de la dirección del cliente.
+	column 'Código Postal'
+		dataType: string
+		lineageTag: d6f7db33-b0eb-4c79-b9f5-46e2cfe48d8b
+		dataCategory: PostalCode
+		summarizeBy: none
+		sourceColumn: Código Postal
+
+		annotation SummarizationSetBy = Automatic
+
+	/// Ciudad o localidad del cliente.
+	column Población
+		dataType: string
+		lineageTag: 32ba9e3a-67c9-47c6-8654-15a4d97166b3
+		dataCategory: City
+		summarizeBy: none
+		sourceColumn: Población
+		sortByColumn: 'Código Postal'
+
+		annotation SummarizationSetBy = Automatic
+
+	/// Provincia o estado del cliente.
+	column Provincia
+		dataType: string
+		lineageTag: 0d2a5b24-fac5-4e70-bcbc-f9f60b19a5e2
+		dataCategory: StateOrProvince
+		summarizeBy: none
+		sourceColumn: Provincia
+
+		annotation SummarizationSetBy = Automatic
+
+	/// País del cliente.
+	column País
+		dataType: string
+		lineageTag: b58b8621-ea6f-41cd-8145-723166038e90
+		dataCategory: CountryRegion
+		summarizeBy: none
+		sourceColumn: País
+		sortByColumn: 'Código País'
+
+		annotation SummarizationSetBy = Automatic
+
+	/// Coordenada de latitud de la ubicación del cliente.
+	column Latitud
+		dataType: double
+		lineageTag: 0a463e97-c995-48b3-88a6-a3ac9052339a
+		dataCategory: Latitude
+		summarizeBy: sum
+		sourceColumn: Latitud
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	/// Coordenada de longitud de la ubicación del cliente.
+	column Longitud
+		dataType: double
+		lineageTag: 6696e250-99b0-45dd-bfd4-0fedf1c5dc07
+		dataCategory: Longitude
+		summarizeBy: sum
+		sourceColumn: Longitud
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	/// Código ISO o abreviado del país del cliente.
+	column 'Código País'
+		dataType: string
+		lineageTag: 51d50e43-faba-4f91-b91d-67243bfafec5
+		summarizeBy: none
+		sourceColumn: Código País
+
+		annotation SummarizationSetBy = Automatic
+
+	/// Jerarquía geográfica de cliente.
+	hierarchy 'Geografía Cliente'
+		lineageTag: cd1f9a9b-3179-45d3-88a2-1f96a290fb2d
+
+		level País
+			lineageTag: edead907-c280-4387-8a73-18c1531bf8f0
+			column: País
+
+		level Provincia
+			lineageTag: f46f97d3-ca30-4c87-b8f1-39bbf62b85bb
+			column: Provincia
+
+		level Población
+			lineageTag: c024fe1a-77f5-4057-950f-432b40628e19
+			column: Población
+
+		level 'Código Postal'
+			lineageTag: 9a39362f-cabe-4379-9767-1c457cc2afc4
+			column: 'Código Postal'
+
+		level Cliente
+			lineageTag: f6e0d851-f150-4626-9d13-0af0cc73f7bf
+			column: Cliente
+
+	/// Jerarquía de segmentación comercial de cliente.
+	hierarchy 'Segmento Cliente'
+		lineageTag: 3667faa8-c825-48ae-8281-69d9f70643bd
+
+		level 'Grupo Cliente'
+			lineageTag: 255533a2-4f20-484e-a6b9-1f855f337adf
+			column: 'Grupo Cliente'
+
+		level Cliente
+			lineageTag: 5f6273c3-4c6c-4f09-8a9c-90212dfa20dc
+			column: Cliente
+
+	partition dClientes = m
+		mode: import
+		queryGroup: Dimensiones
+		source =
+				let
+				    // Carga la tabla de clientes desde el libro de Excel.
+				    Source = Excel.Workbook(
+				        File.Contents(
+				            "C:\Users\USER\OneDrive\Documentos\JOSE DAVID 2023\Power_Platform\Inteligencia_Artificial\Laboratorio-de-Datos.xlsx.xlsx"
+				        ),
+				        null,
+				        true
+				    ),
+				    xerppasm_Clientes_Table = Source{[Item = "xerppasm_Clientes", Kind = "Table"]}[Data],
+				    // Conserva solo las columnas necesarias para la dimensión final.
+				    #"Selected Columns" = Table.SelectColumns(
+				        xerppasm_Clientes_Table,
+				        {
+				            "xerppasm_cif",
+				            "xerppasm_codigopais",
+				            "xerppasm_contacto",
+				            "xerppasm_cp",
+				            "xerppasm_direccion",
+				            "xerppasm_email",
+				            "xerppasm_grupocliente",
+				            "xerppasm_idcliente",
+				            "xerppasm_latitud",
+				            "xerppasm_longitud",
+				            "xerppasm_nombrecliente",
+				            "xerppasm_pais",
+				            "xerppasm_poblacion",
+				            "xerppasm_provincia",
+				            "xerppasm_telefono1"
+				        }
+				    ),
+				    // Aplica tipos de datos a los campos de origen que se mantienen en el modelo.
+				    #"Changed Type" = Table.TransformColumnTypes(
+				        #"Selected Columns",
+				        {
+				            {"xerppasm_cif", type text},
+				            {"xerppasm_codigopais", type text},
+				            {"xerppasm_contacto", type text},
+				            {"xerppasm_cp", type text},
+				            {"xerppasm_direccion", type text},
+				            {"xerppasm_email", type text},
+				            {"xerppasm_grupocliente", type text},
+				            {"xerppasm_idcliente", Int64.Type},
+				            {"xerppasm_latitud", type text},
+				            {"xerppasm_longitud", type text},
+				            {"xerppasm_nombrecliente", type text},
+				            {"xerppasm_pais", type text},
+				            {"xerppasm_poblacion", type text},
+				            {"xerppasm_provincia", type text},
+				            {"xerppasm_telefono1", type text}
+				        }
+				    ),
+				    // Renombra las columnas a nombres de negocio legibles.
+				    #"Renamed Columns" = Table.RenameColumns(
+				        #"Changed Type",
+				        {
+				            {"xerppasm_cif", "CIF"},
+				            {"xerppasm_codigopais", "Código País"},
+				            {"xerppasm_contacto", "Contacto"},
+				            {"xerppasm_cp", "Código Postal"},
+				            {"xerppasm_direccion", "Dirección"},
+				            {"xerppasm_email", "Email"},
+				            {"xerppasm_grupocliente", "Grupo Cliente"},
+				            {"xerppasm_idcliente", "IdCliente"},
+				            {"xerppasm_latitud", "Latitud"},
+				            {"xerppasm_longitud", "Longitud"},
+				            {"xerppasm_nombrecliente", "Cliente"},
+				            {"xerppasm_pais", "País"},
+				            {"xerppasm_poblacion", "Población"},
+				            {"xerppasm_provincia", "Provincia"},
+				            {"xerppasm_telefono1", "Telófono"}
+				        }
+				    ),
+				    // Normaliza en un solo paso los separadores decimales de latitud y longitud.
+				    #"Normalized Coordinates" = Table.TransformColumns(
+				        #"Renamed Columns",
+				        {
+				            {"Latitud", each if _ = null then null else Text.Replace(Text.From(_), ".", ","), type text},
+				            {"Longitud", each if _ = null then null else Text.Replace(Text.From(_), ".", ","), type text}
+				        }
+				    ),
+				    // Convierte latitud y longitud a tipo numérico.
+				    #"Changed Type1" = Table.TransformColumnTypes(
+				        #"Normalized Coordinates", {{"Latitud", type number}, {"Longitud", type number}}
+				    ),
+				    // Define el orden final de presentación de los campos.
+				    #"Reordered Columns" = Table.ReorderColumns(
+				        #"Changed Type1",
+				        {
+				            "IdCliente",
+				            "Cliente",
+				            "Grupo Cliente",
+				            "CIF",
+				            "Contacto",
+				            "Email",
+				            "Telófono",
+				            "Dirección",
+				            "Código Postal",
+				            "Población",
+				            "Provincia",
+				            "País",
+				            "Latitud",
+				            "Longitud",
+				            "Código País"
+				        }
+				    )
+				in
+				    #"Reordered Columns"
+
+	annotation Synonyms = Clientes,Dimension clientes,Información cliente,Datos de cliente
+
+	annotation PBI_NavigationStepName = Navegación
+
+	annotation PBI_ResultType = Table
+

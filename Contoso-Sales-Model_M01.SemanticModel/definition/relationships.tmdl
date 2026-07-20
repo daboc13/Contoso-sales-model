@@ -1,0 +1,47 @@
+relationship AutoDetected_98a56df8-c5b1-4a22-8a99-a388d66fd7ae
+	fromColumn: fVentas.IdAlbaran
+	toColumn: dVentas.IdAlbaran
+
+relationship AutoDetected_0a119368-a67d-40b7-83f3-8f868ebbc20d
+	fromColumn: fVentas.IdProducto
+	toColumn: dProductos.IdProducto
+
+relationship AutoDetected_bea4ea34-8b84-4848-86e9-987906afa04e
+	fromColumn: fVentas.IdVendedor
+	toColumn: dVendedores.IdVendedor
+
+relationship AutoDetected_13cec45e-a16e-4d31-9403-d511e7cb3135
+	fromColumn: fVentas.IdCliente
+	toColumn: dClientes.IdCliente
+
+relationship AutoDetected_4933d4ae-cd33-498d-af36-38057d6a9ab0
+	fromColumn: fVentas.IdDireccion
+	toColumn: dDirección.IdDireccion
+
+relationship fVentas_Fecha_dCalendario_Date
+	fromColumn: fVentas.Fecha
+	toColumn: dCalendario.Date
+
+relationship dGeografiaGrupo_CodigoPais_dClientes_CodigoPais
+	fromColumn: dClientes.'Código País'
+	toColumn: dGeografiaGrupo.'Codigo País'
+
+relationship dGeografiaGrupo_CodigoPais_dDireccion_CodigoPais
+	isActive: false
+	fromColumn: dDirección.'Código País'
+	toColumn: dGeografiaGrupo.'Codigo País'
+
+relationship AutoDetected_6f647d74-8f91-406b-b211-fdb6126f15d9
+	fromColumn: fVentas.IdAlbaran
+	toColumn: 'dVentas (3)'.IdAlbaran
+
+relationship AutoDetected_ca032e4c-d1a6-4146-ad4e-bf5d73889b23
+	isActive: false
+	fromColumn: 'dVentas (3)'.IdCliente
+	toColumn: dClientes.IdCliente
+
+relationship AutoDetected_7572d4b0-ec69-4650-8587-3fe385afe990
+	isActive: false
+	fromColumn: 'dVentas (3)'.IdDireccion
+	toColumn: dDirección.IdDireccion
+

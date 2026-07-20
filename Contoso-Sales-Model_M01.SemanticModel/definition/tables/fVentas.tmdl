@@ -1,0 +1,243 @@
+/// Tabla de hechos de ventas con transacciones, cantidades y valores monetarios.
+table fVentas
+	lineageTag: 0c0703ff-fce1-45a4-b36e-24373418e044
+
+	/// Identificador único del albarán de venta.
+	column IdAlbaran
+		dataType: int64
+		formatString: 0
+		lineageTag: d61b5a54-b0ee-44db-a974-d6515056ed5c
+		summarizeBy: none
+		sourceColumn: IdAlbaran
+
+		annotation SummarizationSetBy = Automatic
+
+	/// Clave del producto vendido.
+	column IdProducto
+		dataType: int64
+		formatString: 0
+		lineageTag: bfedf1fd-1787-4b9e-87e0-2bd95d462305
+		summarizeBy: none
+		sourceColumn: IdProducto
+
+		annotation SummarizationSetBy = Automatic
+
+	/// Clave del vendedor responsable de la operación.
+	column IdVendedor
+		dataType: int64
+		formatString: 0
+		lineageTag: 5ef48b85-f9ce-4fe2-8fe6-1d90a700c53c
+		summarizeBy: none
+		sourceColumn: IdVendedor
+
+		annotation SummarizationSetBy = Automatic
+
+	/// Cantidad total vendida en la transacción.
+	column TCantidad
+		dataType: int64
+		formatString: 0
+		lineageTag: b3b73b7b-3cf4-4876-948e-4fe8e1dd8f61
+		summarizeBy: sum
+		sourceColumn: TCantidad
+
+		annotation SummarizationSetBy = Automatic
+
+	/// Precio unitario aplicado al producto.
+	column Precio_Unitario
+		dataType: double
+		lineageTag: 4929fa0c-5878-4aa7-8351-e9eb31189b9b
+		summarizeBy: sum
+		sourceColumn: Precio_Unitario
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	/// Coste unitario asociado al producto.
+	column TCoste_Unitario
+		dataType: double
+		lineageTag: e91ec612-21b2-4172-906c-d0a48c6808c9
+		summarizeBy: sum
+		sourceColumn: TCoste_Unitario
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	/// Importe bruto de la venta antes de descuentos.
+	column TBruto
+		dataType: double
+		lineageTag: b03f5ee6-e560-4b8e-929b-32ed5da2ffb4
+		summarizeBy: sum
+		sourceColumn: TBruto
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	/// Coste total de la partida de venta.
+	column TCoste
+		dataType: double
+		lineageTag: 557ddd42-7fe9-4cb9-9adc-4362afb64ab7
+		summarizeBy: sum
+		sourceColumn: TCoste
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	/// Importe de descuento aplicado en la venta.
+	column TDescuento
+		dataType: double
+		lineageTag: 8098df8f-668e-4709-82dc-f0e98c2d27dd
+		summarizeBy: sum
+		sourceColumn: TDescuento
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	/// Importe neto final tras aplicar descuentos.
+	column TNeto
+		dataType: double
+		lineageTag: c424956f-7907-4e1c-9ee7-be2d9430ba24
+		summarizeBy: sum
+		sourceColumn: TNeto
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	/// Fecha de la transacción de venta.
+	column Fecha
+		dataType: dateTime
+		formatString: dd/MM/yyyy
+		lineageTag: 93c25186-1142-4788-9904-f9f9582e1b80
+		summarizeBy: none
+		sourceColumn: Fecha
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	/// Clave del cliente asociado a la venta.
+	column IdCliente
+		dataType: int64
+		formatString: 0
+		lineageTag: 0e45ee8e-160a-43bc-b2e7-a9a65e8d9f75
+		summarizeBy: none
+		sourceColumn: IdCliente
+
+		annotation SummarizationSetBy = Automatic
+
+	/// Clave de la dirección vinculada al albarán.
+	column IdDireccion
+		dataType: int64
+		formatString: 0
+		lineageTag: ebf0f6cd-bb75-455a-9151-f8212b582c65
+		summarizeBy: none
+		sourceColumn: IdDireccion
+
+		annotation SummarizationSetBy = Automatic
+
+	column MComercial = fVentas[TNeto]-fVentas[TCoste]
+		lineageTag: 011e650e-88d1-4470-9015-a9c807f76e93
+		summarizeBy: sum
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	partition fVentas = m
+		mode: import
+		source =
+				let
+				    // Carga la tabla de líneas de albarán desde el libro de Excel.
+				    Source = Excel.Workbook(
+				        File.Contents(
+				            "C:\Users\USER\OneDrive\Documentos\JOSE DAVID 2023\Power_Platform\Inteligencia_Artificial\Laboratorio-de-Datos.xlsx.xlsx"
+				        ),
+				        null,
+				        true
+				    ),
+				    xerppasm_AlbaranLinea_Table = Source{[Item = "xerppasm_AlbaranLinea", Kind = "Table"]}[Data],
+				    // Conserva solo las columnas necesarias para la tabla de hechos.
+				    #"Selected Columns" = Table.SelectColumns(
+				        xerppasm_AlbaranLinea_Table,
+				        {
+				            "xerppasm_bruto",
+				            "xerppasm_cantidad",
+				            "xerppasm_costeunitario",
+				            "xerppasm_idalbaran",
+				            "xerppasm_idproducto",
+				            "xerppasm_idvendedor",
+				            "xerppasm_pu",
+				            "xerppasm_tcoste",
+				            "xerppasm_tdescuento",
+				            "xerppasm_tneto"
+				        }
+				    ),
+				    // Aplica tipos de datos a los campos que se mantienen en el modelo.
+				    #"Changed Type" = Table.TransformColumnTypes(
+				        #"Selected Columns",
+				        {
+				            {"xerppasm_bruto", type number},
+				            {"xerppasm_cantidad", Int64.Type},
+				            {"xerppasm_costeunitario", type number},
+				            {"xerppasm_idalbaran", Int64.Type},
+				            {"xerppasm_idproducto", Int64.Type},
+				            {"xerppasm_idvendedor", Int64.Type},
+				            {"xerppasm_pu", type number},
+				            {"xerppasm_tcoste", type number},
+				            {"xerppasm_tdescuento", type number},
+				            {"xerppasm_tneto", type number}
+				        }
+				    ),
+				    // Renombra las columnas a nombres de negocio legibles.
+				    #"Renamed Columns" = Table.RenameColumns(
+				        #"Changed Type",
+				        {
+				            {"xerppasm_bruto", "TBruto"},
+				            {"xerppasm_cantidad", "TCantidad"},
+				            {"xerppasm_costeunitario", "TCoste_Unitario"},
+				            {"xerppasm_idalbaran", "IdAlbaran"},
+				            {"xerppasm_idproducto", "IdProducto"},
+				            {"xerppasm_idvendedor", "IdVendedor"},
+				            {"xerppasm_pu", "Precio_Unitario"},
+				            {"xerppasm_tcoste", "TCoste"},
+				            {"xerppasm_tdescuento", "TDescuento"},
+				            {"xerppasm_tneto", "TNeto"}
+				        }
+				    ),
+				    // Define el orden final de presentación de los campos.
+				    #"Reordered Columns" = Table.ReorderColumns(
+				        #"Renamed Columns",
+				        {
+				            "IdAlbaran",
+				            "IdProducto",
+				            "IdVendedor",
+				            "TCantidad",
+				            "Precio_Unitario",
+				            "TCoste_Unitario",
+				            "TBruto",
+				            "TCoste",
+				            "TDescuento",
+				            "TNeto"
+				        }
+				    ),
+				    // Enriquece la tabla con datos de cabecera de albarán (fecha, cliente, dirección).
+				    #"Merged Queries" = Table.NestedJoin(
+				        #"Reordered Columns", {"IdAlbaran"}, #"dVentas (3)", {"IdAlbaran"}, "dVentas", JoinKind.LeftOuter
+				    ),
+				    #"Expanded dVentas" = Table.ExpandTableColumn(
+				        #"Merged Queries", "dVentas", {"Fecha", "IdCliente", "IdDireccion"}, {"Fecha", "IdCliente", "IdDireccion"}
+				    )
+				in
+				    #"Expanded dVentas"
+
+	annotation Synonyms = Ventas,Hechos ventas,Facturación,Transacciones de ventas
+
+	annotation PBI_NavigationStepName = Navegación
+
+	annotation PBI_ResultType = Table
+

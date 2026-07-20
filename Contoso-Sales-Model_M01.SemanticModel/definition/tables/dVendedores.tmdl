@@ -1,0 +1,58 @@
+/// Dimensión de vendedores con identificador y nombre del comercial.
+table dVendedores
+	lineageTag: 81215117-b127-490a-a69d-ec6c3d37ec90
+
+	/// Identificador único del vendedor.
+	column IdVendedor
+		dataType: int64
+		formatString: 0
+		lineageTag: 63b4aeb3-f0d9-430e-ac1e-582db1634d1c
+		summarizeBy: none
+		sourceColumn: IdVendedor
+
+		annotation SummarizationSetBy = Automatic
+
+	/// Nombre del vendedor o representante comercial.
+	column Vendedor
+		dataType: string
+		lineageTag: 237ae13f-c4a8-4da2-babd-cf145544b6ba
+		summarizeBy: none
+		sourceColumn: Vendedor
+
+		annotation SummarizationSetBy = Automatic
+
+	partition dVendedores = m
+		mode: import
+		queryGroup: Dimensiones
+		source =
+				let
+				    // Carga la tabla de vendedores desde el libro de Excel.
+				    Source = Excel.Workbook(
+				        File.Contents(
+				            "C:\Users\USER\OneDrive\Documentos\JOSE DAVID 2023\Power_Platform\Inteligencia_Artificial\Laboratorio-de-Datos.xlsx.xlsx"
+				        ),
+				        null,
+				        true
+				    ),
+				    xerppasm_Vendedor_Table = Source{[Item = "xerppasm_Vendedor", Kind = "Table"]}[Data],
+				    // Conserva solo las columnas necesarias para la dimensión final.
+				    #"Selected Columns" = Table.SelectColumns(
+				        xerppasm_Vendedor_Table, {"xerppasm_idvendedor", "xerppasm_nombrevendedor"}
+				    ),
+				    // Aplica tipos de datos a los campos que se mantienen en el modelo.
+				    #"Changed Type" = Table.TransformColumnTypes(
+				        #"Selected Columns", {{"xerppasm_idvendedor", Int64.Type}, {"xerppasm_nombrevendedor", type text}}
+				    ),
+				    // Renombra las columnas a nombres de negocio legibles.
+				    #"Renamed Columns" = Table.RenameColumns(
+				        #"Changed Type", {{"xerppasm_idvendedor", "IdVendedor"}, {"xerppasm_nombrevendedor", "Vendedor"}}
+				    )
+				in
+				    #"Renamed Columns"
+
+	annotation Synonyms = Vendedores,Comercial,Responsable de venta,Fuerza de ventas
+
+	annotation PBI_NavigationStepName = Navegación
+
+	annotation PBI_ResultType = Table
+

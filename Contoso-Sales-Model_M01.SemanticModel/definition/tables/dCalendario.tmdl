@@ -1,0 +1,158 @@
+/// Dimensión calendario fiscal alineada a año financiero que inicia en febrero.
+table dCalendario
+	lineageTag: 20d2cdaa-8178-4e04-836e-708d65fae50f
+	dataCategory: Time
+
+	/// Fecha del día en la dimensión de calendario.
+	column Date
+		isUnique
+		formatString: dd/MM/yyyy
+		lineageTag: 2f9159e0-de9f-4411-ae75-f2408ee52fd6
+		isNameInferred
+		sourceColumn: [Date]
+
+	/// Número de día del mes.
+	column Day
+		lineageTag: 41eed90f-0dea-49db-9d39-805a1e9a66bd
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Day]
+
+	/// Número de mes del año.
+	column Month
+		lineageTag: 28327171-d5e9-4b7d-9abb-dc05c45c2346
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Month]
+
+	/// Nombre del mes en el calendario.
+	column 'Month Name'
+		lineageTag: a1bf4fba-5ada-4172-a965-84b48917193a
+		isNameInferred
+		sourceColumn: [Month Name]
+		sortByColumn: Month
+
+	/// Trimestre del año calendario.
+	column Quarter
+		lineageTag: 07730b44-b54d-41bb-b852-cab88fe5f002
+		isNameInferred
+		sourceColumn: [Quarter]
+
+	/// Año calendario.
+	column Year
+		lineageTag: 74854a4b-a67c-4514-85a8-b174c84fff7f
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Year]
+
+	/// Año fiscal que comienza en febrero.
+	column 'Fiscal Year'
+		lineageTag: abac81e4-a14d-4225-a8fb-cd41f79d31f4
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Fiscal Year]
+
+	/// Número de mes dentro del año fiscal.
+	column 'Fiscal Month'
+		lineageTag: c3490ae8-9e39-460b-b1cf-291d33b9f3bc
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Fiscal Month]
+
+	/// Nombre del mes dentro del año fiscal.
+	column 'Fiscal Month Name'
+		lineageTag: b004fef8-64f5-4f85-b495-cc6da7b142fc
+		isNameInferred
+		sourceColumn: [Fiscal Month Name]
+		sortByColumn: 'Fiscal Month'
+
+	/// Trimestre dentro del año fiscal.
+	column 'Fiscal Quarter'
+		lineageTag: 1122af25-1291-4045-8f14-81e67db9100d
+		isNameInferred
+		sourceColumn: [Fiscal Quarter]
+
+	/// Etiqueta de año y mes en formato año-mes.
+	column Year-Month
+		lineageTag: fecf8b6d-a5e6-45f0-a669-477385671a16
+		isNameInferred
+		sourceColumn: [Year-Month]
+
+	/// Número de día de la semana.
+	column Weekday
+		lineageTag: 5f40f020-f0ba-4c62-9702-233d42c510f7
+		summarizeBy: none
+		isNameInferred
+		sourceColumn: [Weekday]
+
+	/// Nombre del día de la semana.
+	column 'Weekday Name'
+		lineageTag: 5a191979-ca8f-450b-a819-7918f8200716
+		isNameInferred
+		sourceColumn: [Weekday Name]
+		sortByColumn: Weekday
+
+	/// Jerarquía de calendario natural.
+	hierarchy Calendario
+		lineageTag: 1beb8aba-90ef-4181-85e3-5ef0d24c68a9
+
+		level Year
+			lineageTag: cc6b49ed-bf88-4962-876a-67288c2f4f2d
+			column: Year
+
+		level Quarter
+			lineageTag: 5166d101-784a-4091-8900-cd38712d3d9c
+			column: Quarter
+
+		level 'Month Name'
+			lineageTag: cf0aea63-8615-45d7-8f46-25ad5900f1ce
+			column: 'Month Name'
+
+		level Date
+			lineageTag: bfb7728f-bc18-4291-a12d-b39cedcb02c2
+			column: Date
+
+	/// Jerarquía de calendario fiscal.
+	hierarchy Fiscal
+		lineageTag: 474e49ff-a37e-4de9-a4df-cf1326352609
+
+		level 'Fiscal Year'
+			lineageTag: 8da349b4-2be1-427e-8313-fa33f40f3138
+			column: 'Fiscal Year'
+
+		level 'Fiscal Quarter'
+			lineageTag: 5ffbd121-9778-4418-b07e-477dd7d3b6a5
+			column: 'Fiscal Quarter'
+
+		level 'Fiscal Month Name'
+			lineageTag: b72f536a-4e68-467c-8991-fc40f0b8abf8
+			column: 'Fiscal Month Name'
+
+		level Date
+			lineageTag: b4e0e6d7-5e25-4bc1-b2f7-7a307493dc4b
+			column: Date
+
+	partition dCalendario = calculated
+		mode: import
+		source =
+				VAR MinDate = MIN ( fVentas[Fecha] )
+				VAR MaxDate = MAX ( fVentas[Fecha] )
+				RETURN
+				ADDCOLUMNS (
+				    CALENDAR ( MinDate, MaxDate ),
+				    "Day", DAY ( [Date] ),
+				    "Month", MONTH ( [Date] ),
+				    "Month Name", FORMAT ( [Date], "MMMM" ),
+				    "Quarter", "Q" & FORMAT ( [Date], "Q" ),
+				    "Year", YEAR ( [Date] ),
+				    "Fiscal Year", YEAR ( EDATE ( [Date], -1 ) ),
+				    "Fiscal Month", MONTH ( EDATE ( [Date], -1 ) ),
+				    "Fiscal Month Name", FORMAT ( EDATE ( [Date], -1 ), "MMMM" ),
+				    "Fiscal Quarter", "Q" & FORMAT ( ROUNDUP ( MONTH ( EDATE ( [Date], -1 ) ) / 3, 0 ), "0" ),
+				    "Year-Month", FORMAT ( [Date], "YYYY-MM" ),
+				    "Weekday", WEEKDAY ( [Date], 2 ),
+				    "Weekday Name", FORMAT ( [Date], "dddd" )
+				)
+
+	annotation Synonyms = Calendario fiscal,Fecha,Tiempo,Dimensión tiempo
+

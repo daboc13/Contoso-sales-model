@@ -1,0 +1,796 @@
+[xerppasm_color],[xerppasm_costeestandar],[xerppasm_costeestandar_base],[xerppasm_familia],[xerppasm_foto],[xerppasm_idempresa],[xerppasm_idfamilia],[xerppasm_idmodelo],[xerppasm_idproducto],[xerppasm_idproveedor],[xerppasm_idsubfamilia],[xerppasm_modelo],[xerppasm_nombreproducto],[xerppasm_nombreproveedor],[xerppasm_peso],[xerppasm_productosid],[xerppasm_pulista],[xerppasm_pulista_base],[xerppasm_subfamilia],[xerppasm_tamano]
+Negro,12076134,12076134,Bicicleta y Marco,,,,,166,,,,Marco HL carretera,,,513b3d6b-d348-ea11-a812-000d3a2d5798,,,componentes,48
+Negro,12076134,12076134,Bicicleta y Marco,,,,,180,,,,Marco HL carretera,,,693b3d6b-d348-ea11-a812-000d3a2d5798,,,componentes,62
+Negro,12076134,12076134,Bicicleta y Marco,,,,,266,,,,Marco HL carretera,,,063c3d6b-d348-ea11-a812-000d3a2d5798,,,componentes,44
+Negro,12076134,12076134,Bicicleta y Marco,,,,,60,,,,Marco HL carretera,,,bf3a3d6b-d348-ea11-a812-000d3a2d5798,,,componentes,52
+rojo,12076134,12076134,Bicicleta y Marco,,,,,148,,,,Marco HL carretera,,,3a3b3d6b-d348-ea11-a812-000d3a2d5798,,,componentes,62
+rojo,12076134,12076134,Bicicleta y Marco,,,,,185,,,,Marco HL carretera,,,7b3b3d6b-d348-ea11-a812-000d3a2d5798,,,componentes,44
+rojo,12076134,12076134,Bicicleta y Marco,,,,,191,,,,Marco HL carretera,,,843b3d6b-d348-ea11-a812-000d3a2d5798,,,componentes,52
+rojo,12076134,12076134,Bicicleta y Marco,,,,,284,,,,Marco HL carretera,,,243c3d6b-d348-ea11-a812-000d3a2d5798,,,componentes,56
+rojo,12076134,12076134,Bicicleta y Marco,,,,,47,,,,Marco HL carretera,,,9e3a3d6b-d348-ea11-a812-000d3a2d5798,,,componentes,58
+Plata,11308976,11308976,Bicicleta y Marco,,,,,167,,,,Frame HL de Mtn,,,563b3d6b-d348-ea11-a812-000d3a2d5798,,,componentes,38
+Plata,11308976,11308976,Bicicleta y Marco,,,,,269,,,,Frame HL de Mtn,,,083c3d6b-d348-ea11-a812-000d3a2d5798,,,componentes,44
+Plata,11308976,11308976,Bicicleta y Marco,,,,,276,,,,Frame HL de Mtn,,,143c3d6b-d348-ea11-a812-000d3a2d5798,,,componentes,46
+Plata,11308976,11308976,Bicicleta y Marco,,,,,59,,,,Frame HL de Mtn,,,ab3a3d6b-d348-ea11-a812-000d3a2d5798,,,componentes,48
+Plata,11308976,11308976,Bicicleta y Marco,,,,,68,,,,Frame HL de Mtn,,,be3a3d6b-d348-ea11-a812-000d3a2d5798,,,componentes,42
+Negro,11185485,11185485,Bicicleta y Marco,,,,,140,,,,Frame HL de Mtn,,,243b3d6b-d348-ea11-a812-000d3a2d5798,,,componentes,38
+Negro,11185485,11185485,Bicicleta y Marco,,,,,241,,,,Frame HL de Mtn,,,e13b3d6b-d348-ea11-a812-000d3a2d5798,,,componentes,48
+Negro,11185485,11185485,Bicicleta y Marco,,,,,262,,,,Frame HL de Mtn,,,013c3d6b-d348-ea11-a812-000d3a2d5798,,,componentes,42
+Negro,11185485,11185485,Bicicleta y Marco,,,,,267,,,,Frame HL de Mtn,,,023c3d6b-d348-ea11-a812-000d3a2d5798,,,componentes,44
+Negro,11185485,11185485,Bicicleta y Marco,,,,,277,,,,Frame HL de Mtn,,,1a3c3d6b-d348-ea11-a812-000d3a2d5798,,,componentes,46
+Amarillo,8617563,8617563,Bicicleta y Marco,,,,,103,,,,Frame Touring HL,,,f63a3d6b-d348-ea11-a812-000d3a2d5798,,,componentes,60
+Amarillo,8617563,8617563,Bicicleta y Marco,,,,,110,,,,Frame Touring HL,,,fd3a3d6b-d348-ea11-a812-000d3a2d5798,,,componentes,54
+Amarillo,8617563,8617563,Bicicleta y Marco,,,,,288,,,,Frame Touring HL,,,273c3d6b-d348-ea11-a812-000d3a2d5798,,,componentes,50
+Amarillo,8617563,8617563,Bicicleta y Marco,,,,,52,,,,Frame Touring HL,,,b23a3d6b-d348-ea11-a812-000d3a2d5798,,,componentes,46
+Azul,8617563,8617563,Bicicleta y Marco,,,,,161,,,,Frame Touring HL,,,463b3d6b-d348-ea11-a812-000d3a2d5798,,,componentes,54
+Azul,8617563,8617563,Bicicleta y Marco,,,,,170,,,,Frame Touring HL,,,593b3d6b-d348-ea11-a812-000d3a2d5798,,,componentes,60
+Azul,8617563,8617563,Bicicleta y Marco,,,,,199,,,,Frame Touring HL,,,933b3d6b-d348-ea11-a812-000d3a2d5798,,,componentes,46
+Azul,8617563,8617563,Bicicleta y Marco,,,,,219,,,,Frame Touring HL,,,b83b3d6b-d348-ea11-a812-000d3a2d5798,,,componentes,50
+Amarillo,5017986,5017986,Bicicleta y Marco,,,,,118,,,,ML carretera Frame-W,,,093b3d6b-d348-ea11-a812-000d3a2d5798,,,componentes,44
+Amarillo,5017986,5017986,Bicicleta y Marco,,,,,144,,,,ML carretera Frame-W,,,343b3d6b-d348-ea11-a812-000d3a2d5798,,,componentes,48
+Amarillo,5017986,5017986,Bicicleta y Marco,,,,,217,,,,ML carretera Frame-W,,,b53b3d6b-d348-ea11-a812-000d3a2d5798,,,componentes,42
+Amarillo,5017986,5017986,Bicicleta y Marco,,,,,245,,,,ML carretera Frame-W,,,e53b3d6b-d348-ea11-a812-000d3a2d5798,,,componentes,38
+Amarillo,5017986,5017986,Bicicleta y Marco,,,,,264,,,,ML carretera Frame-W,,,033c3d6b-d348-ea11-a812-000d3a2d5798,,,componentes,40
+rojo,5017986,5017986,Bicicleta y Marco,,,,,155,,,,Marco ML carretera,,,3c3b3d6b-d348-ea11-a812-000d3a2d5798,,,componentes,60
+rojo,5017986,5017986,Bicicleta y Marco,,,,,187,,,,Marco ML carretera,,,7e3b3d6b-d348-ea11-a812-000d3a2d5798,,,componentes,52
+rojo,5017986,5017986,Bicicleta y Marco,,,,,193,,,,Marco ML carretera,,,893b3d6b-d348-ea11-a812-000d3a2d5798,,,componentes,48
+rojo,5017986,5017986,Bicicleta y Marco,,,,,248,,,,Marco ML carretera,,,ed3b3d6b-d348-ea11-a812-000d3a2d5798,,,componentes,44
+rojo,5017986,5017986,Bicicleta y Marco,,,,,94,,,,Marco ML carretera,,,e43a3d6b-d348-ea11-a812-000d3a2d5798,,,componentes,58
+Plata,3017578,3017578,Bicicleta y Marco,,,,,220,,,,ML MTN Frame-W,,,c33b3d6b-d348-ea11-a812-000d3a2d5798,,,componentes,38
+Plata,3017578,3017578,Bicicleta y Marco,,,,,25,,,,ML MTN Frame-W,,,873a3d6b-d348-ea11-a812-000d3a2d5798,,,componentes,40
+Plata,3017578,3017578,Bicicleta y Marco,,,,,260,,,,ML MTN Frame-W,,,fe3b3d6b-d348-ea11-a812-000d3a2d5798,,,componentes,46
+Plata,3017578,3017578,Bicicleta y Marco,,,,,268,,,,ML MTN Frame-W,,,053c3d6b-d348-ea11-a812-000d3a2d5798,,,componentes,42
+Negro,2890523,2890523,Bicicleta y Marco,,,,,122,,,,Marco ML MTN,,,163b3d6b-d348-ea11-a812-000d3a2d5798,,,componentes,38
+Negro,2890523,2890523,Bicicleta y Marco,,,,,70,,,,Marco ML MTN,,,c13a3d6b-d348-ea11-a812-000d3a2d5798,,,componentes,40
+Negro,2890523,2890523,Bicicleta y Marco,,,,,85,,,,Marco ML MTN,,,e23a3d6b-d348-ea11-a812-000d3a2d5798,,,componentes,44
+Negro,2890523,2890523,Bicicleta y Marco,,,,,98,,,,Marco ML MTN,,,e73a3d6b-d348-ea11-a812-000d3a2d5798,,,componentes,48
+Amarillo,2862077,2862077,Bicicleta y Marco,,,,,109,,,,Marco Touring LL,,,fe3a3d6b-d348-ea11-a812-000d3a2d5798,,,componentes,44
+Amarillo,2862077,2862077,Bicicleta y Marco,,,,,163,,,,Marco Touring LL,,,493b3d6b-d348-ea11-a812-000d3a2d5798,,,componentes,50
+Amarillo,2862077,2862077,Bicicleta y Marco,,,,,210,,,,Marco Touring LL,,,ae3b3d6b-d348-ea11-a812-000d3a2d5798,,,componentes,58
+Amarillo,2862077,2862077,Bicicleta y Marco,,,,,261,,,,Marco Touring LL,,,f93b3d6b-d348-ea11-a812-000d3a2d5798,,,componentes,54
+Amarillo,2862077,2862077,Bicicleta y Marco,,,,,86,,,,Marco Touring LL,,,d93a3d6b-d348-ea11-a812-000d3a2d5798,,,componentes,62
+Azul,2862077,2862077,Bicicleta y Marco,,,,,146,,,,Marco Touring LL,,,373b3d6b-d348-ea11-a812-000d3a2d5798,,,componentes,58
+Azul,2862077,2862077,Bicicleta y Marco,,,,,152,,,,Marco Touring LL,,,363b3d6b-d348-ea11-a812-000d3a2d5798,,,componentes,54
+Azul,2862077,2862077,Bicicleta y Marco,,,,,228,,,,Marco Touring LL,,,c43b3d6b-d348-ea11-a812-000d3a2d5798,,,componentes,44
+Azul,2862077,2862077,Bicicleta y Marco,,,,,54,,,,Marco Touring LL,,,b53a3d6b-d348-ea11-a812-000d3a2d5798,,,componentes,50
+Azul,2862077,2862077,Bicicleta y Marco,,,,,81,,,,Marco Touring LL,,,da3a3d6b-d348-ea11-a812-000d3a2d5798,,,componentes,62
+Negro,2844788,2844788,Bicicleta y Marco,,,,,125,,,,Marco LL Camino,,,1b3b3d6b-d348-ea11-a812-000d3a2d5798,,,componentes,58
+Negro,2844788,2844788,Bicicleta y Marco,,,,,205,,,,Marco LL Camino,,,9a3b3d6b-d348-ea11-a812-000d3a2d5798,,,componentes,52
+Negro,2844788,2844788,Bicicleta y Marco,,,,,213,,,,Marco LL Camino,,,b33b3d6b-d348-ea11-a812-000d3a2d5798,,,componentes,44
+Negro,2844788,2844788,Bicicleta y Marco,,,,,240,,,,Marco LL Camino,,,e43b3d6b-d348-ea11-a812-000d3a2d5798,,,componentes,62
+Negro,2844788,2844788,Bicicleta y Marco,,,,,295,,,,Marco LL Camino,,,283c3d6b-d348-ea11-a812-000d3a2d5798,,,componentes,60
+Negro,2844788,2844788,Bicicleta y Marco,,,,,5,,,,Marco LL Camino,,,5a3a3d6b-d348-ea11-a812-000d3a2d5798,,,componentes,48
+rojo,2844788,2844788,Bicicleta y Marco,,,,,121,,,,Marco LL Camino,,,103b3d6b-d348-ea11-a812-000d3a2d5798,,,componentes,58
+rojo,2844788,2844788,Bicicleta y Marco,,,,,235,,,,Marco LL Camino,,,d43b3d6b-d348-ea11-a812-000d3a2d5798,,,componentes,60
+rojo,2844788,2844788,Bicicleta y Marco,,,,,250,,,,Marco LL Camino,,,f13b3d6b-d348-ea11-a812-000d3a2d5798,,,componentes,52
+rojo,2844788,2844788,Bicicleta y Marco,,,,,290,,,,Marco LL Camino,,,2a3c3d6b-d348-ea11-a812-000d3a2d5798,,,componentes,44
+rojo,2844788,2844788,Bicicleta y Marco,,,,,291,,,,Marco LL Camino,,,233c3d6b-d348-ea11-a812-000d3a2d5798,,,componentes,62
+rojo,2844788,2844788,Bicicleta y Marco,,,,,39,,,,Marco LL Camino,,,953a3d6b-d348-ea11-a812-000d3a2d5798,,,componentes,48
+Plata,2188446,2188446,Bicicleta y Marco,,,,,13,,,,Marco LL MTN,,,753a3d6b-d348-ea11-a812-000d3a2d5798,,,componentes,52
+Plata,2188446,2188446,Bicicleta y Marco,,,,,138,,,,Marco LL MTN,,,223b3d6b-d348-ea11-a812-000d3a2d5798,,,componentes,40
+Plata,2188446,2188446,Bicicleta y Marco,,,,,157,,,,Marco LL MTN,,,403b3d6b-d348-ea11-a812-000d3a2d5798,,,componentes,44
+Plata,2188446,2188446,Bicicleta y Marco,,,,,179,,,,Marco LL MTN,,,6a3b3d6b-d348-ea11-a812-000d3a2d5798,,,componentes,48
+Plata,2188446,2188446,Bicicleta y Marco,,,,,289,,,,Marco LL MTN,,,213c3d6b-d348-ea11-a812-000d3a2d5798,,,componentes,42
+Negro,207026,207026,Bicicleta y Marco,,,,,171,,,,Marco LL MTN,,,5c3b3d6b-d348-ea11-a812-000d3a2d5798,,,componentes,48
+Negro,207026,207026,Bicicleta y Marco,,,,,265,,,,Marco LL MTN,,,003c3d6b-d348-ea11-a812-000d3a2d5798,,,componentes,44
+Negro,207026,207026,Bicicleta y Marco,,,,,38,,,,Marco LL MTN,,,993a3d6b-d348-ea11-a812-000d3a2d5798,,,componentes,40
+Negro,207026,207026,Bicicleta y Marco,,,,,51,,,,Marco LL MTN,,,a23a3d6b-d348-ea11-a812-000d3a2d5798,,,componentes,52
+Negro,207026,207026,Bicicleta y Marco,,,,,77,,,,Marco LL MTN,,,d03a3d6b-d348-ea11-a812-000d3a2d5798,,,componentes,42
+,3091425,3091425,General,,,,,114,,,,Rueda trasera carretera HL,,,043b3d6b-d348-ea11-a812-000d3a2d5798,,,componentes,
+,2857659,2857659,General,,,,,216,,,,HL Rueda delantera carretera,,,be3b3d6b-d348-ea11-a812-000d3a2d5798,,,componentes,
+,2833027,2833027,General,,,,,177,,,,Rueda trasera de Mtn HL,,,673b3d6b-d348-ea11-a812-000d3a2d5798,,,componentes,
+,2599261,2599261,General,,,,,28,,,,HL Rueda delantera de Mtn,,,7a3a3d6b-d348-ea11-a812-000d3a2d5798,,,componentes,
+,2384283,2384283,General,,,,,142,,,,Rueda trasera carretera ML,,,313b3d6b-d348-ea11-a812-000d3a2d5798,,,componentes,
+,2150517,2150517,General,,,,,7,,,,ML rueda delantera carretera,,,5f3a3d6b-d348-ea11-a812-000d3a2d5798,,,componentes,
+,2121297,2121297,General,,,,,93,,,,La rueda trasera gira,,,ee3a3d6b-d348-ea11-a812-000d3a2d5798,,,componentes,
+,2049868,2049868,General,,,,,43,,,,ML Bielas,,,9f3a3d6b-d348-ea11-a812-000d3a2d5798,,,componentes,
+,2043504,2043504,General,,,,,18,,,,Rueda trasera de Mtn ML,,,6b3a3d6b-d348-ea11-a812-000d3a2d5798,,,componentes,
+,1887531,1887531,General,,,,,42,,,,Gira la rueda delantera,,,9d3a3d6b-d348-ea11-a812-000d3a2d5798,,,componentes,
+,1868049,1868049,General,,,,,173,,,,HL Tenedor,,,603b3d6b-d348-ea11-a812-000d3a2d5798,,,componentes,
+,1809738,1809738,General,,,,,223,,,,ML rueda delantera de Mtn,,,bf3b3d6b-d348-ea11-a812-000d3a2d5798,,,componentes,
+,1428489,1428489,General,,,,,229,,,,ML Tenedor,,,d23b3d6b-d348-ea11-a812-000d3a2d5798,,,componentes,
+,1402516,1402516,General,,,,,117,,,,LL Bielas,,,083b3d6b-d348-ea11-a812-000d3a2d5798,,,componentes,
+,1206511,1206511,General,,,,,234,,,,LL Tenedor,,,d13b3d6b-d348-ea11-a812-000d3a2d5798,,,componentes,
+,1024532,1024532,General,,,,,227,,,,HL Headset,,,d03b3d6b-d348-ea11-a812-000d3a2d5798,,,componentes,
+,979696,979696,General,,,,,230,,,,Cambio trasero,,,c73b3d6b-d348-ea11-a812-000d3a2d5798,,,componentes,
+,974588,974588,General,,,,,293,,,,Rueda trasera carretera LL,,,253c3d6b-d348-ea11-a812-000d3a2d5798,,,componentes,
+,943977,943977,General,,,,,153,,,,HL pedalier,,,393b3d6b-d348-ea11-a812-000d3a2d5798,,,componentes,
+,925598,925598,General,,,,,10,,,,HL Manillares de carretera,,,613a3d6b-d348-ea11-a812-000d3a2d5798,,,componentes,
+,786635,786635,General,,,,,45,,,,ML pedalier,,,9c3a3d6b-d348-ea11-a812-000d3a2d5798,,,componentes,
+,759696,759696,General,,,,,90,,,,Rueda trasera de Mtn LL,,,de3a3d6b-d348-ea11-a812-000d3a2d5798,,,componentes,
+,740822,740822,General,,,,,50,,,,LL rueda delantera carretera,,,af3a3d6b-d348-ea11-a812-000d3a2d5798,,,componentes,
+,737958,737958,General,,,,,190,,,,Desviador,,,783b3d6b-d348-ea11-a812-000d3a2d5798,,,componentes,
+,704723,704723,General,,,,,84,,,,Manillares de rotación HL,,,d63a3d6b-d348-ea11-a812-000d3a2d5798,,,componentes,
+,476536,476536,General,,,,,272,,,,ML MTN Manillares,,,0d3c3d6b-d348-ea11-a812-000d3a2d5798,,,componentes,
+,476536,476536,General,,,,,61,,,,ML Manillares de carretera,,,ae3a3d6b-d348-ea11-a812-000d3a2d5798,,,componentes,
+,447966,447966,General,,,,,137,,,,HL Touring asiento / Saddle,,,2c3b3d6b-d348-ea11-a812-000d3a2d5798,,,componentes,
+,447966,447966,General,,,,,198,,,,HL de Mtn asiento / Saddle,,,813b3d6b-d348-ea11-a812-000d3a2d5798,,,componentes,
+,447966,447966,General,,,,,63,,,,Asiento HL carretera / silla,,,b43a3d6b-d348-ea11-a812-000d3a2d5798,,,componentes,
+,419502,419502,General,,,,,113,,,,LL pedalier,,,033b3d6b-d348-ea11-a812-000d3a2d5798,,,componentes,
+,354709,354709,General,,,,,46,,,,Los manillares de rotación LL,,,a33a3d6b-d348-ea11-a812-000d3a2d5798,,,componentes,
+,333081,333081,General,,,,,192,,,,ML MTN asiento / silla,,,7a3b3d6b-d348-ea11-a812-000d3a2d5798,,,componentes,
+,333081,333081,General,,,,,206,,,,Asiento ML carretera / silla,,,8f3b3d6b-d348-ea11-a812-000d3a2d5798,,,componentes,
+,333081,333081,General,,,,,285,,,,ML Touring asiento / silla,,,1c3c3d6b-d348-ea11-a812-000d3a2d5798,,,componentes,
+,323668,323668,General,,,,,78,,,,HL Bielas,,,d53a3d6b-d348-ea11-a812-000d3a2d5798,,,componentes,
+,280919,280919,General,,,,,182,,,,LL Headset,,,6c3b3d6b-d348-ea11-a812-000d3a2d5798,,,componentes,
+,230791,230791,General,,,,,226,,,,LL MTN asiento / silla,,,cd3b3d6b-d348-ea11-a812-000d3a2d5798,,,componentes,
+,230791,230791,General,,,,,236,,,,Asiento LL carretera / silla,,,d93b3d6b-d348-ea11-a812-000d3a2d5798,,,componentes,
+,230791,230791,General,,,,,247,,,,LL Touring asiento / silla,,,e63b3d6b-d348-ea11-a812-000d3a2d5798,,,componentes,
+,84021,84021,General,,,,,257,,,,ML Headset,,,f23b3d6b-d348-ea11-a812-000d3a2d5798,,,componentes,
+,52593,52593,General,,,,,175,,,,LL rueda delantera de Mtn,,,653b3d6b-d348-ea11-a812-000d3a2d5798,,,componentes,
+,34278,34278,General,,,,,279,,,,LL Manillares de carretera,,,163c3d6b-d348-ea11-a812-000d3a2d5798,,,componentes,
+,34278,34278,General,,,,,80,,,,LL MTN Manillares,,,d73a3d6b-d348-ea11-a812-000d3a2d5798,,,componentes,
+,16026,16026,General,,,,,22,,,,Cadena,,,713a3d6b-d348-ea11-a812-000d3a2d5798,,,componentes,
+,399227,399227,General,,,,,116,,,,De hidratación -70 oz,,,073b3d6b-d348-ea11-a812-000d3a2d5798,,,Ropa y accesorios,70
+Azul,252103,252103,General,,,,,225,,,,Sport-100 casco,,,c23b3d6b-d348-ea11-a812-000d3a2d5798,,,Ropa y accesorios,
+Negro,252103,252103,General,,,,,133,,,,Sport-100 casco,,,233b3d6b-d348-ea11-a812-000d3a2d5798,,,Ropa y accesorios,
+rojo,252103,252103,General,,,,,237,,,,Sport-100 casco,,,da3b3d6b-d348-ea11-a812-000d3a2d5798,,,Ropa y accesorios,
+,1110615,1110615,General,,,,,128,,,,Todos los fines de soporte de la bici,,,153b3d6b-d348-ea11-a812-000d3a2d5798,,,Ropa y accesorios,
+,928125,928125,General,,,,,256,,,,"Touring-Alforjas, gran",,,f83b3d6b-d348-ea11-a812-000d3a2d5798,,,Ropa y accesorios,
+,890553,890553,unidad de par,,,,,104,,,,Frenos traseros,,,f53a3d6b-d348-ea11-a812-000d3a2d5798,,,Ropa y accesorios,
+,835386,835386,unidad de par,,,,,102,,,,Los frenos delanteros,,,f23a3d6b-d348-ea11-a812-000d3a2d5798,,,Ropa y accesorios,
+,677238,677238,unidad de par,,,,,197,,,,Pedal Touring,,,903b3d6b-d348-ea11-a812-000d3a2d5798,,,Ropa y accesorios,
+,677238,677238,unidad de par,,,,,203,,,,Pedal HL carretera,,,8d3b3d6b-d348-ea11-a812-000d3a2d5798,,,Ropa y accesorios,
+,677238,677238,unidad de par,,,,,211,,,,Pedal HL Montaña,,,b13b3d6b-d348-ea11-a812-000d3a2d5798,,,Ropa y accesorios,
+,584035,584035,Ropa,,,,,105,,,,babero corto de hombres,,,f93a3d6b-d348-ea11-a812-000d3a2d5798,,,Ropa y accesorios,
+,584035,584035,Ropa,,,,,159,,,,babero corto de hombres,,,483b3d6b-d348-ea11-a812-000d3a2d5798,,,Ropa y accesorios,
+,584035,584035,Ropa,,,,,263,,,,babero corto de hombres,,,fd3b3d6b-d348-ea11-a812-000d3a2d5798,,,Ropa y accesorios,
+,519197,519197,unidad de par,,,,,101,,,,Pedal ML Montaña,,,f03a3d6b-d348-ea11-a812-000d3a2d5798,,,Ropa y accesorios,
+,519197,519197,unidad de par,,,,,172,,,,Pedal carretera ML,,,5a3b3d6b-d348-ea11-a812-000d3a2d5798,,,Ropa y accesorios,
+,511432,511432,Ropa,,,,,139,,,,medias de las mujeres,,,2e3b3d6b-d348-ea11-a812-000d3a2d5798,,,Ropa y accesorios,
+,511432,511432,Ropa,,,,,26,,,,medias de las mujeres,,,763a3d6b-d348-ea11-a812-000d3a2d5798,,,Ropa y accesorios,
+,511432,511432,Ropa,,,,,282,,,,medias de las mujeres,,,223c3d6b-d348-ea11-a812-000d3a2d5798,,,Ropa y accesorios,
+,469633,469633,Ropa,,,,,242,,,,pantalones cortos de montaña de las mujeres,,,e73b3d6b-d348-ea11-a812-000d3a2d5798,,,Ropa y accesorios,
+,469633,469633,Ropa,,,,,275,,,,pantalones cortos de montaña de las mujeres,,,0f3c3d6b-d348-ea11-a812-000d3a2d5798,,,Ropa y accesorios,
+,469633,469633,Ropa,,,,,30,,,,pantalones cortos de montaña de las mujeres,,,7e3a3d6b-d348-ea11-a812-000d3a2d5798,,,Ropa y accesorios,
+,436563,436563,Ropa,,,,,141,,,,clásico chaleco,,,263b3d6b-d348-ea11-a812-000d3a2d5798,,,Ropa y accesorios,
+,436563,436563,Ropa,,,,,27,,,,clásico chaleco,,,893a3d6b-d348-ea11-a812-000d3a2d5798,,,Ropa y accesorios,
+,436563,436563,Ropa,,,,,294,,,,clásico chaleco,,,ef813571-d348-ea11-a812-000d3a2d5798,,,Ropa y accesorios,
+,402533,402533,Ropa,,,,,214,,,,cortocircuitos de los deportes de los hombres,,,b63b3d6b-d348-ea11-a812-000d3a2d5798,,,Ropa y accesorios,
+,402533,402533,Ropa,,,,,271,,,,cortocircuitos de los deportes de los hombres,,,0a3c3d6b-d348-ea11-a812-000d3a2d5798,,,Ropa y accesorios,
+,402533,402533,Ropa,,,,,67,,,,Hombres pantalón corto,,,c63a3d6b-d348-ea11-a812-000d3a2d5798,,,Ropa y accesorios,
+,402533,402533,Ropa,,,,,87,,,,cortocircuitos de los deportes de los hombres,,,e63a3d6b-d348-ea11-a812-000d3a2d5798,,,Ropa y accesorios,
+,359303,359303,Ropa,,,,,231,,,,maillot de manga corta clásica,,,d63b3d6b-d348-ea11-a812-000d3a2d5798,,,Ropa y accesorios,
+,359303,359303,Ropa,,,,,41,,,,maillot de manga corta clásica,,,9b3a3d6b-d348-ea11-a812-000d3a2d5798,,,Ropa y accesorios,
+,359303,359303,Ropa,,,,,44,,,,maillot de manga corta clásica,,,a13a3d6b-d348-ea11-a812-000d3a2d5798,,,Ropa y accesorios,
+,359303,359303,Ropa,,,,,76,,,,maillot de manga corta clásica,,,d13a3d6b-d348-ea11-a812-000d3a2d5798,,,Ropa y accesorios,
+,338577,338577,unidad de par,,,,,160,,,,Pedal LL Montaña,,,4c3b3d6b-d348-ea11-a812-000d3a2d5798,,,Ropa y accesorios,
+,338577,338577,unidad de par,,,,,178,,,,Pedal carretera LL,,,683b3d6b-d348-ea11-a812-000d3a2d5798,,,Ropa y accesorios,
+,332683,332683,Ropa,,,,,100,,,,de manga larga jersey de logotipo,,,ed3a3d6b-d348-ea11-a812-000d3a2d5798,,,Ropa y accesorios,
+,332683,332683,Ropa,,,,,108,,,,de manga larga jersey de logotipo,,,fb3a3d6b-d348-ea11-a812-000d3a2d5798,,,Ropa y accesorios,
+,332683,332683,Ropa,,,,,218,,,,de manga larga jersey de logotipo,,,c03b3d6b-d348-ea11-a812-000d3a2d5798,,,Ropa y accesorios,
+,332683,332683,Ropa,,,,,64,,,,de manga larga jersey de logotipo,,,b73a3d6b-d348-ea11-a812-000d3a2d5798,,,Ropa y accesorios,
+,329102,329102,General,,,,,83,,,,Faros - resistente a la intemperie,,,e03a3d6b-d348-ea11-a812-000d3a2d5798,,,Ropa y accesorios,
+,263725,263725,General,,,,,156,,,,HL montaña de neumáticos,,,443b3d6b-d348-ea11-a812-000d3a2d5798,,,Ropa y accesorios,
+,255952,255952,General,,,,,48,,,,- faros de doble haz,,,ac3a3d6b-d348-ea11-a812-000d3a2d5798,,,Ropa y accesorios,
+,250734,250734,unidad de par,,,,,14,,,,Guantes-dedo lleno,,,653a3d6b-d348-ea11-a812-000d3a2d5798,,,Ropa y accesorios,
+,250734,250734,unidad de par,,,,,215,,,,Guantes-dedo lleno,,,bb3b3d6b-d348-ea11-a812-000d3a2d5798,,,Ropa y accesorios,
+,250734,250734,unidad de par,,,,,251,,,,Guantes-dedo lleno,,,eb3b3d6b-d348-ea11-a812-000d3a2d5798,,,Ropa y accesorios,
+,245641,245641,General,,,,,255,,,,HL carretera de neumáticos,,,f03b3d6b-d348-ea11-a812-000d3a2d5798,,,Ropa y accesorios,
+,225975,225975,General,,,,,174,,,,ML montaña de neumáticos,,,5d3b3d6b-d348-ea11-a812-000d3a2d5798,,,Ropa y accesorios,
+,186925,186925,General,,,,,58,,,,bomba de montaña,,,bc3a3d6b-d348-ea11-a812-000d3a2d5798,,,Ropa y accesorios,
+,161927,161927,General,,,,,207,,,,LL Camino de Neumáticos,,,9d3b3d6b-d348-ea11-a812-000d3a2d5798,,,Ropa y accesorios,
+,161634,161634,unidad de par,,,,,129,,,,Guantes medio dedo,,,1f3b3d6b-d348-ea11-a812-000d3a2d5798,,,Ropa y accesorios,
+,161634,161634,unidad de par,,,,,202,,,,Guantes medio dedo,,,953b3d6b-d348-ea11-a812-000d3a2d5798,,,Ropa y accesorios,
+,161634,161634,unidad de par,,,,,283,,,,Guantes medio dedo,,,193c3d6b-d348-ea11-a812-000d3a2d5798,,,Ropa y accesorios,
+,157157,157157,unidad de par,,,,,281,,,,conjunto de guardabarros - montaña,,,173c3d6b-d348-ea11-a812-000d3a2d5798,,,Ropa y accesorios,
+,149525,149525,General,,,,,9,,,,Minibomba,,,623a3d6b-d348-ea11-a812-000d3a2d5798,,,Ropa y accesorios,
+,102337,102337,General,,,,,254,,,,Las luces traseras - batería,,,f53b3d6b-d348-ea11-a812-000d3a2d5798,,,Ropa y accesorios,
+,64268,64268,unidad de par,,,,,20,,,,Calcetines de bicicletas de montaña,,,6f3a3d6b-d348-ea11-a812-000d3a2d5798,,,Ropa y accesorios,
+,64268,64268,unidad de par,,,,,233,,,,Calcetines de bicicletas de montaña,,,ce3b3d6b-d348-ea11-a812-000d3a2d5798,,,Ropa y accesorios,
+,60817,60817,unidad de par,,,,,112,,,,Calcetines de carreras,,,003b3d6b-d348-ea11-a812-000d3a2d5798,,,Ropa y accesorios,
+,60817,60817,unidad de par,,,,,49,,,,Calcetines de carreras,,,a03a3d6b-d348-ea11-a812-000d3a2d5798,,,Ropa y accesorios,
+,56405,56405,General,,,,,186,,,,lavado de bicicletas - disolvedor,,,733b3d6b-d348-ea11-a812-000d3a2d5798,,,Ropa y accesorios,
+,30065,30065,General,,,,,111,,,,Tubo neumático todoterreno,,,013b3d6b-d348-ea11-a812-000d3a2d5798,,,Ropa y accesorios,
+,21844,21844,General,,,,,19,,,,Touring Tire,,,7f3a3d6b-d348-ea11-a812-000d3a2d5798,,,Ropa y accesorios,
+,18425,18425,General,,,,,164,,,,cable Lock,,,523b3d6b-d348-ea11-a812-000d3a2d5798,,,Ropa y accesorios,
+,17255,17255,General,,,,,244,,,,kit de parches con 8 parches,,,e93b3d6b-d348-ea11-a812-000d3a2d5798,,,Ropa y accesorios,
+,8316,8316,General,,,,,123,,,,portaequipajes para enganche - 4 bici,,,183b3d6b-d348-ea11-a812-000d3a2d5798,,,Ropa y accesorios,
+,7033,7033,General,,,,,253,,,,jaula de la botella de montaña,,,ee3b3d6b-d348-ea11-a812-000d3a2d5798,,,Ropa y accesorios,
+,6329,6329,General,,,,,165,,,,Camino jaula de la botella,,,4d3b3d6b-d348-ea11-a812-000d3a2d5798,,,Ropa y accesorios,
+,5884,5884,Ropa,,,,,176,,,,camdem AWC,,,643b3d6b-d348-ea11-a812-000d3a2d5798,,,Ropa y accesorios,
+,3513,3513,General,,,,,99,,,,botella de agua de 30 oz,,,ea3a3d6b-d348-ea11-a812-000d3a2d5798,,,Ropa y accesorios,
+,1883,1883,General,,,,,35,,,,ML carretera de neumáticos,,,963a3d6b-d348-ea11-a812-000d3a2d5798,,,Ropa y accesorios,
+,1883,1883,General,,,,,97,,,,LL montaña de neumáticos,,,f43a3d6b-d348-ea11-a812-000d3a2d5798,,,Ropa y accesorios,
+,376,376,General,,,,,158,,,,Touring tubo de neumático,,,433b3d6b-d348-ea11-a812-000d3a2d5798,,,Ropa y accesorios,
+,376,376,General,,,,,252,,,,Tubo de montaña de neumáticos,,,f33b3d6b-d348-ea11-a812-000d3a2d5798,,,Ropa y accesorios,
+,27008782,27008782,Bicicleta y Marco,,,,,106,,,,Carretera-150 Rojo,,,f83a3d6b-d348-ea11-a812-000d3a2d5798,,,bicicletas de carretera,44
+rojo,27008782,27008782,Bicicleta y Marco,,,,,135,,,,Carretera-150,,,293b3d6b-d348-ea11-a812-000d3a2d5798,,,bicicletas de carretera,48
+rojo,27008782,27008782,Bicicleta y Marco,,,,,136,,,,Carretera-150,,,203b3d6b-d348-ea11-a812-000d3a2d5798,,,bicicletas de carretera,52
+rojo,27008782,27008782,Bicicleta y Marco,,,,,154,,,,Carretera-150,,,413b3d6b-d348-ea11-a812-000d3a2d5798,,,bicicletas de carretera,62
+rojo,27008782,27008782,Bicicleta y Marco,,,,,239,,,,Carretera-150,,,dd3b3d6b-d348-ea11-a812-000d3a2d5798,,,bicicletas de carretera,56
+Plata,25411525,25411525,Bicicleta y Marco,,,,,132,,,,Montaña-100,,,1c3b3d6b-d348-ea11-a812-000d3a2d5798,,,Bicicletas de montaña,44
+Plata,25411525,25411525,Bicicleta y Marco,,,,,23,,,,Montaña-100,,,843a3d6b-d348-ea11-a812-000d3a2d5798,,,Bicicletas de montaña,38
+Plata,25411525,25411525,Bicicleta y Marco,,,,,232,,,,Montaña-100,,,cc3b3d6b-d348-ea11-a812-000d3a2d5798,,,Bicicletas de montaña,42
+Plata,25411525,25411525,Bicicleta y Marco,,,,,31,,,,Montaña-100,,,8f3a3d6b-d348-ea11-a812-000d3a2d5798,,,Bicicletas de montaña,48
+,25224675,25224675,Bicicleta y Marco,,,,,124,,,,Montaña-100,,,123b3d6b-d348-ea11-a812-000d3a2d5798,,,Bicicletas de montaña,44
+Negro,25224675,25224675,Bicicleta y Marco,,,,,130,,,,Montaña-100,,,193b3d6b-d348-ea11-a812-000d3a2d5798,,,Bicicletas de montaña,42
+Negro,25224675,25224675,Bicicleta y Marco,,,,,212,,,,Montaña-100,,,b23b3d6b-d348-ea11-a812-000d3a2d5798,,,Bicicletas de montaña,38
+Negro,25224675,25224675,Bicicleta y Marco,,,,,259,,,,Montaña-100,,,f63b3d6b-d348-ea11-a812-000d3a2d5798,,,Bicicletas de montaña,48
+Negro,18442406,18442406,Bicicleta y Marco,,,,,150,,,,Carretera-250,,,3d3b3d6b-d348-ea11-a812-000d3a2d5798,,,bicicletas de carretera,52
+Negro,18442406,18442406,Bicicleta y Marco,,,,,17,,,,Carretera-250,,,7b3a3d6b-d348-ea11-a812-000d3a2d5798,,,bicicletas de carretera,58
+Negro,18442406,18442406,Bicicleta y Marco,,,,,188,,,,Carretera-250,,,753b3d6b-d348-ea11-a812-000d3a2d5798,,,bicicletas de carretera,48
+Negro,18442406,18442406,Bicicleta y Marco,,,,,200,,,,Carretera-250,,,853b3d6b-d348-ea11-a812-000d3a2d5798,,,bicicletas de carretera,44
+rojo,18442406,18442406,Bicicleta y Marco,,,,,292,,,,Carretera-250,,,2d3c3d6b-d348-ea11-a812-000d3a2d5798,,,bicicletas de carretera,48
+rojo,18442406,18442406,Bicicleta y Marco,,,,,65,,,,Carretera-250,,,c33a3d6b-d348-ea11-a812-000d3a2d5798,,,bicicletas de carretera,58
+rojo,18442406,18442406,Bicicleta y Marco,,,,,92,,,,Carretera-250,,,e13a3d6b-d348-ea11-a812-000d3a2d5798,,,bicicletas de carretera,52
+Amarillo,18171382,18171382,Bicicleta y Marco,,,,,183,,,,Touring-1000,,,723b3d6b-d348-ea11-a812-000d3a2d5798,,,bicicletas de paseo,46
+Amarillo,18171382,18171382,Bicicleta y Marco,,,,,201,,,,Touring-1000,,,873b3d6b-d348-ea11-a812-000d3a2d5798,,,bicicletas de paseo,54
+Amarillo,18171382,18171382,Bicicleta y Marco,,,,,36,,,,Touring-1000,,,853a3d6b-d348-ea11-a812-000d3a2d5798,,,bicicletas de paseo,50
+Amarillo,18171382,18171382,Bicicleta y Marco,,,,,71,,,,Touring-1000,,,ca3a3d6b-d348-ea11-a812-000d3a2d5798,,,bicicletas de paseo,60
+Azul,18171382,18171382,Bicicleta y Marco,,,,,107,,,,Touring-1000,,,fc3a3d6b-d348-ea11-a812-000d3a2d5798,,,bicicletas de paseo,46
+Azul,18171382,18171382,Bicicleta y Marco,,,,,149,,,,Touring-1000,,,2f3b3d6b-d348-ea11-a812-000d3a2d5798,,,bicicletas de paseo,60
+Azul,18171382,18171382,Bicicleta y Marco,,,,,208,,,,Touring-1000,,,923b3d6b-d348-ea11-a812-000d3a2d5798,,,bicicletas de paseo,50
+Azul,18171382,18171382,Bicicleta y Marco,,,,,273,,,,Touring-1000,,,0c3c3d6b-d348-ea11-a812-000d3a2d5798,,,bicicletas de paseo,54
+Plata,17339605,17339605,Bicicleta y Marco,,,,,127,,,,Montaña-200,,,1d3b3d6b-d348-ea11-a812-000d3a2d5798,,,Bicicletas de montaña,46
+Plata,17339605,17339605,Bicicleta y Marco,,,,,224,,,,Montaña-200,,,c93b3d6b-d348-ea11-a812-000d3a2d5798,,,Bicicletas de montaña,38
+Plata,17339605,17339605,Bicicleta y Marco,,,,,79,,,,Montaña-200,,,d33a3d6b-d348-ea11-a812-000d3a2d5798,,,Bicicletas de montaña,42
+Negro,17152755,17152755,Bicicleta y Marco,,,,,119,,,,Montaña-200,,,0f3b3d6b-d348-ea11-a812-000d3a2d5798,,,Bicicletas de montaña,42
+Negro,17152755,17152755,Bicicleta y Marco,,,,,145,,,,Montaña-200,,,2b3b3d6b-d348-ea11-a812-000d3a2d5798,,,Bicicletas de montaña,38
+Negro,17152755,17152755,Bicicleta y Marco,,,,,32,,,,Montaña-200,,,803a3d6b-d348-ea11-a812-000d3a2d5798,,,Bicicletas de montaña,46
+Amarillo,12839073,12839073,Bicicleta y Marco,,,,,29,,,,Carretera-350-W,,,8b3a3d6b-d348-ea11-a812-000d3a2d5798,,,bicicletas de carretera,42
+Amarillo,12839073,12839073,Bicicleta y Marco,,,,,34,,,,Carretera-350-W,,,823a3d6b-d348-ea11-a812-000d3a2d5798,,,bicicletas de carretera,44
+Amarillo,12839073,12839073,Bicicleta y Marco,,,,,69,,,,Carretera-350-W,,,c83a3d6b-d348-ea11-a812-000d3a2d5798,,,bicicletas de carretera,48
+Amarillo,12839073,12839073,Bicicleta y Marco,,,,,88,,,,Carretera-350-W,,,db3a3d6b-d348-ea11-a812-000d3a2d5798,,,bicicletas de carretera,40
+rojo,11004909,11004909,Bicicleta y Marco,,,,,120,,,,Carretera-450,,,0e3b3d6b-d348-ea11-a812-000d3a2d5798,,,bicicletas de carretera,58
+rojo,11004909,11004909,Bicicleta y Marco,,,,,131,,,,Carretera-450,,,213b3d6b-d348-ea11-a812-000d3a2d5798,,,bicicletas de carretera,52
+rojo,11004909,11004909,Bicicleta y Marco,,,,,194,,,,Carretera-450,,,7c3b3d6b-d348-ea11-a812-000d3a2d5798,,,bicicletas de carretera,44
+rojo,11004909,11004909,Bicicleta y Marco,,,,,278,,,,Carretera-450,,,1d3c3d6b-d348-ea11-a812-000d3a2d5798,,,bicicletas de carretera,48
+rojo,11004909,11004909,Bicicleta y Marco,,,,,82,,,,Carretera-450,,,dd3a3d6b-d348-ea11-a812-000d3a2d5798,,,bicicletas de carretera,60
+Azul,9259587,9259587,Bicicleta y Marco,,,,,15,,,,Touring-2000,,,793a3d6b-d348-ea11-a812-000d3a2d5798,,,bicicletas de paseo,50
+Azul,9259587,9259587,Bicicleta y Marco,,,,,196,,,,Touring-2000,,,7f3b3d6b-d348-ea11-a812-000d3a2d5798,,,bicicletas de paseo,46
+Azul,9259587,9259587,Bicicleta y Marco,,,,,204,,,,Touring-2000,,,983b3d6b-d348-ea11-a812-000d3a2d5798,,,bicicletas de paseo,54
+Azul,9259587,9259587,Bicicleta y Marco,,,,,238,,,,Touring-2000,,,e23b3d6b-d348-ea11-a812-000d3a2d5798,,,bicicletas de paseo,60
+Amarillo,8457459,8457459,Bicicleta y Marco,,,,,11,,,,Carretera-550-W,,,723a3d6b-d348-ea11-a812-000d3a2d5798,,,bicicletas de carretera,38
+Amarillo,8457459,8457459,Bicicleta y Marco,,,,,189,,,,Carretera-550-W,,,803b3d6b-d348-ea11-a812-000d3a2d5798,,,bicicletas de carretera,42
+Amarillo,8457459,8457459,Bicicleta y Marco,,,,,280,,,,Carretera-550-W,,,203c3d6b-d348-ea11-a812-000d3a2d5798,,,bicicletas de carretera,44
+Amarillo,8457459,8457459,Bicicleta y Marco,,,,,55,,,,Carretera-550-W,,,a63a3d6b-d348-ea11-a812-000d3a2d5798,,,bicicletas de carretera,40
+Amarillo,8457459,8457459,Bicicleta y Marco,,,,,75,,,,Carretera-550-W,,,cd3a3d6b-d348-ea11-a812-000d3a2d5798,,,bicicletas de carretera,48
+Negro,8071845,8071845,Bicicleta y Marco,,,,,168,,,,Montaña-300,,,553b3d6b-d348-ea11-a812-000d3a2d5798,,,Bicicletas de montaña,48
+Negro,8071845,8071845,Bicicleta y Marco,,,,,246,,,,Montaña-300,,,ea3b3d6b-d348-ea11-a812-000d3a2d5798,,,Bicicletas de montaña,38
+Negro,8071845,8071845,Bicicleta y Marco,,,,,274,,,,Montaña-300,,,103c3d6b-d348-ea11-a812-000d3a2d5798,,,Bicicletas de montaña,44
+Negro,8071845,8071845,Bicicleta y Marco,,,,,8,,,,Montaña-300,,,5e3a3d6b-d348-ea11-a812-000d3a2d5798,,,Bicicletas de montaña,40
+Negro,5910009,5910009,Bicicleta y Marco,,,,,12,,,,Carretera-650,,,643a3d6b-d348-ea11-a812-000d3a2d5798,,,bicicletas de carretera,62
+Negro,5910009,5910009,Bicicleta y Marco,,,,,147,,,,Carretera-650,,,2d3b3d6b-d348-ea11-a812-000d3a2d5798,,,bicicletas de carretera,60
+Negro,5910009,5910009,Bicicleta y Marco,,,,,181,,,,Carretera-650,,,6d3b3d6b-d348-ea11-a812-000d3a2d5798,,,bicicletas de carretera,52
+Negro,5910009,5910009,Bicicleta y Marco,,,,,40,,,,Carretera-650,,,983a3d6b-d348-ea11-a812-000d3a2d5798,,,bicicletas de carretera,58
+Negro,5910009,5910009,Bicicleta y Marco,,,,,72,,,,Carretera-650,,,c43a3d6b-d348-ea11-a812-000d3a2d5798,,,bicicletas de carretera,44
+Negro,5910009,5910009,Bicicleta y Marco,,,,,73,,,,Carretera-650,,,cc3a3d6b-d348-ea11-a812-000d3a2d5798,,,bicicletas de carretera,48
+rojo,5910009,5910009,Bicicleta y Marco,,,,,151,,,,Carretera-650,,,333b3d6b-d348-ea11-a812-000d3a2d5798,,,bicicletas de carretera,62
+rojo,5910009,5910009,Bicicleta y Marco,,,,,184,,,,Carretera-650,,,713b3d6b-d348-ea11-a812-000d3a2d5798,,,bicicletas de carretera,58
+rojo,5910009,5910009,Bicicleta y Marco,,,,,249,,,,Carretera-650,,,e83b3d6b-d348-ea11-a812-000d3a2d5798,,,bicicletas de carretera,52
+rojo,5910009,5910009,Bicicleta y Marco,,,,,270,,,,Carretera-650,,,093c3d6b-d348-ea11-a812-000d3a2d5798,,,bicicletas de carretera,44
+rojo,5910009,5910009,Bicicleta y Marco,,,,,89,,,,Carretera-650,,,e83a3d6b-d348-ea11-a812-000d3a2d5798,,,bicicletas de carretera,60
+rojo,5910009,5910009,Bicicleta y Marco,,,,,91,,,,Carretera-650,,,eb3a3d6b-d348-ea11-a812-000d3a2d5798,,,bicicletas de carretera,48
+Plata,5751168,5751168,Bicicleta y Marco,,,,,221,,,,Montaña-400-W,,,bc3b3d6b-d348-ea11-a812-000d3a2d5798,,,Bicicletas de montaña,38
+Plata,5751168,5751168,Bicicleta y Marco,,,,,243,,,,Montaña-400-W,,,e33b3d6b-d348-ea11-a812-000d3a2d5798,,,Bicicletas de montaña,46
+Plata,5751168,5751168,Bicicleta y Marco,,,,,287,,,,Montaña-400-W,,,263c3d6b-d348-ea11-a812-000d3a2d5798,,,Bicicletas de montaña,42
+Plata,5751168,5751168,Bicicleta y Marco,,,,,62,,,,Montaña-400-W,,,b13a3d6b-d348-ea11-a812-000d3a2d5798,,,Bicicletas de montaña,40
+Amarillo,5658192,5658192,Bicicleta y Marco,,,,,126,,,,Touring-3000,,,133b3d6b-d348-ea11-a812-000d3a2d5798,,,bicicletas de paseo,54
+Amarillo,5658192,5658192,Bicicleta y Marco,,,,,21,,,,Touring-3000,,,813a3d6b-d348-ea11-a812-000d3a2d5798,,,bicicletas de paseo,44
+Amarillo,5658192,5658192,Bicicleta y Marco,,,,,258,,,,Touring-3000,,,fc3b3d6b-d348-ea11-a812-000d3a2d5798,,,bicicletas de paseo,58
+Amarillo,5658192,5658192,Bicicleta y Marco,,,,,286,,,,Touring-3000,,,1e3c3d6b-d348-ea11-a812-000d3a2d5798,,,bicicletas de paseo,50
+Amarillo,5658192,5658192,Bicicleta y Marco,,,,,95,,,,Touring-3000,,,f13a3d6b-d348-ea11-a812-000d3a2d5798,,,bicicletas de paseo,62
+Azul,5658192,5658192,Bicicleta y Marco,,,,,143,,,,Touring-3000,,,283b3d6b-d348-ea11-a812-000d3a2d5798,,,bicicletas de paseo,54
+Azul,5658192,5658192,Bicicleta y Marco,,,,,169,,,,Touring-3000,,,583b3d6b-d348-ea11-a812-000d3a2d5798,,,bicicletas de paseo,62
+Azul,5658192,5658192,Bicicleta y Marco,,,,,209,,,,Touring-3000,,,9e3b3d6b-d348-ea11-a812-000d3a2d5798,,,bicicletas de paseo,50
+Azul,5658192,5658192,Bicicleta y Marco,,,,,24,,,,Touring-3000,,,733a3d6b-d348-ea11-a812-000d3a2d5798,,,bicicletas de paseo,58
+Azul,5658192,5658192,Bicicleta y Marco,,,,,57,,,,Touring-3000,,,a83a3d6b-d348-ea11-a812-000d3a2d5798,,,bicicletas de paseo,44
+Plata,4222735,4222735,Bicicleta y Marco,,,,,134,,,,Montaña-500,,,1e3b3d6b-d348-ea11-a812-000d3a2d5798,,,Bicicletas de montaña,52
+Plata,4222735,4222735,Bicicleta y Marco,,,,,162,,,,Montaña-500,,,4e3b3d6b-d348-ea11-a812-000d3a2d5798,,,Bicicletas de montaña,48
+Plata,4222735,4222735,Bicicleta y Marco,,,,,37,,,,Montaña-500,,,923a3d6b-d348-ea11-a812-000d3a2d5798,,,Bicicletas de montaña,42
+Plata,4222735,4222735,Bicicleta y Marco,,,,,6,,,,Montaña-500,,,593a3d6b-d348-ea11-a812-000d3a2d5798,,,Bicicletas de montaña,44
+Plata,4222735,4222735,Bicicleta y Marco,,,,,96,,,,Montaña-500,,,e53a3d6b-d348-ea11-a812-000d3a2d5798,,,Bicicletas de montaña,40
+Negro,4075845,4075845,Bicicleta y Marco,,,,,115,,,,Carretera-750,,,063b3d6b-d348-ea11-a812-000d3a2d5798,,,bicicletas de carretera,44
+Negro,4075845,4075845,Bicicleta y Marco,,,,,33,,,,Carretera-750,,,933a3d6b-d348-ea11-a812-000d3a2d5798,,,bicicletas de carretera,48
+Negro,4075845,4075845,Bicicleta y Marco,,,,,66,,,,Carretera-750,,,bb3a3d6b-d348-ea11-a812-000d3a2d5798,,,bicicletas de carretera,58
+Negro,4075845,4075845,Bicicleta y Marco,,,,,74,,,,Carretera-750,,,ce3a3d6b-d348-ea11-a812-000d3a2d5798,,,bicicletas de carretera,52
+Negro,4035885,4035885,Bicicleta y Marco,,,,,16,,,,Montaña-500,,,673a3d6b-d348-ea11-a812-000d3a2d5798,,,Bicicletas de montaña,42
+Negro,4035885,4035885,Bicicleta y Marco,,,,,195,,,,Montaña-500,,,8e3b3d6b-d348-ea11-a812-000d3a2d5798,,,Bicicletas de montaña,40
+Negro,4035885,4035885,Bicicleta y Marco,,,,,222,,,,Montaña-500,,,c53b3d6b-d348-ea11-a812-000d3a2d5798,,,Bicicletas de montaña,48
+Negro,4035885,4035885,Bicicleta y Marco,,,,,53,,,,Montaña-500,,,a43a3d6b-d348-ea11-a812-000d3a2d5798,,,Bicicletas de montaña,44
+Negro,4035885,4035885,Bicicleta y Marco,,,,,56,,,,Montaña-500,,,b93a3d6b-d348-ea11-a812-000d3a2d5798,,,Bicicletas de montaña,52
+rojo,18442406,18442406,Bicicleta y Marco,,1,,,2,,,,Carretera-250,,,97ed987e-68b8-e911-a835-000d3a28963a,0,0,bicicletas de carretera,44
+Negro,12076134,12076134,Bicicleta y Marco,,1,,,1,,,,Marco HL carretera,,,99ed987e-68b8-e911-a835-000d3a28963a,0,0,componentes,58
+rojo,12076134,12076134,Bicicleta y Marco,,1,,,4,,,,Marco HL carretera,,,9fed987e-68b8-e911-a835-000d3a28963a,0,0,componentes,48
+,925598,925598,General,,1,,,3,,,,HL de Mtn Manillares,,,a2ed987e-68b8-e911-a835-000d3a28963a,0,0,componentes,
+Silver,0,0,,,1,,,332,,,,FH-2981 Freewheel,,,298e9e84-68b8-e911-a835-000d3a28963a,0,0,,
+Black,0,0,,,1,,,317,,,,CA-5965 LL Crankarm,,,a3ed987e-68b8-e911-a835-000d3a28963a,0,0,,
+Black,0,0,,,1,,,318,,,,CA-6738 ML Crankarm,,,2d8c9e84-68b8-e911-a835-000d3a28963a,0,0,,
+Black,0,0,,,1,,,319,,,,CA-7457 HL Crankarm,,,278c9e84-68b8-e911-a835-000d3a28963a,0,0,,
+Black,0,0,,,1,,,322,,,,CR-7833 Chainring,,,398c9e84-68b8-e911-a835-000d3a28963a,0,0,,
+Silver,0,0,,,1,,,320,,,,CB-2903 Chainring Bolts,,,348c9e84-68b8-e911-a835-000d3a28963a,0,0,,
+Silver,0,0,,,1,,,321,,,,CN-6137 Chainring Nut,,,328c9e84-68b8-e911-a835-000d3a28963a,0,0,,
+Silver,0,0,,,1,,,351,,,,FC-3982 Front Derailleur Cage,,,c18b9e84-68b8-e911-a835-000d3a28963a,0,0,,
+Silver,0,0,,,1,,,352,,,,FL-2301 Front Derailleur Linkage,,,bf8b9e84-68b8-e911-a835-000d3a28963a,0,0,,
+Silver,0,0,,,1,,,461,,,,LR-2398 Lock Ring,,,ddf0987e-68b8-e911-a835-000d3a28963a,0,0,,
+Silver,0,0,,,1,,,679,,,,RC-0291 Rear Derailleur Cage,,,deef987e-68b8-e911-a835-000d3a28963a,0,0,,
+,0,0,,,1,,,316,,,,BL-2036 Blade,,,a9ed987e-68b8-e911-a835-000d3a28963a,0,0,,
+,0,0,,,1,,,323,,,,CR-9981 Crown Race,,,368c9e84-68b8-e911-a835-000d3a28963a,0,0,,
+,0,0,,,1,,,324,,,,CS-2812 Chain Stays,,,128c9e84-68b8-e911-a835-000d3a28963a,0,0,,
+,0,0,,,1,,,325,,,,DC-8732 Decal 1,,,198c9e84-68b8-e911-a835-000d3a28963a,0,0,,
+,0,0,,,1,,,326,,,,DC-9824 Decal 2,,,1a8c9e84-68b8-e911-a835-000d3a28963a,0,0,,
+,0,0,,,1,,,327,,,,DT-2377 Down Tube,,,1b8c9e84-68b8-e911-a835-000d3a28963a,0,0,,
+,0,0,,,1,,,328,,,,EC-M092 Mountain End Caps,,,228c9e84-68b8-e911-a835-000d3a28963a,0,0,,
+,0,0,,,1,,,329,,,,EC-R098 Road End Caps,,,208c9e84-68b8-e911-a835-000d3a28963a,0,0,,
+,0,0,,,1,,,330,,,,EC-T209 Touring End Caps,,,f28b9e84-68b8-e911-a835-000d3a28963a,0,0,,
+,0,0,,,1,,,331,,,,FE-3760 Fork End,,,f68b9e84-68b8-e911-a835-000d3a28963a,0,0,,
+,0,0,,,1,,,341,,,,FW-1000 Flat Washer 1,,,f98b9e84-68b8-e911-a835-000d3a28963a,0,0,,
+,0,0,,,1,,,342,,,,FW-1200 Flat Washer 6,,,078c9e84-68b8-e911-a835-000d3a28963a,0,0,,
+,0,0,,,1,,,343,,,,FW-1400 Flat Washer 2,,,088c9e84-68b8-e911-a835-000d3a28963a,0,0,,
+,0,0,,,1,,,344,,,,FW-3400 Flat Washer 9,,,0d8c9e84-68b8-e911-a835-000d3a28963a,0,0,,
+,0,0,,,1,,,345,,,,FW-3800 Flat Washer 4,,,de8b9e84-68b8-e911-a835-000d3a28963a,0,0,,
+,0,0,,,1,,,346,,,,FW-5160 Flat Washer 3,,,d98b9e84-68b8-e911-a835-000d3a28963a,0,0,,
+,0,0,,,1,,,347,,,,FW-5800 Flat Washer 8,,,e58b9e84-68b8-e911-a835-000d3a28963a,0,0,,
+,0,0,,,1,,,348,,,,FW-7160 Flat Washer 5,,,df8b9e84-68b8-e911-a835-000d3a28963a,0,0,,
+,0,0,,,1,,,349,,,,FW-9160 Flat Washer 7,,,eb8b9e84-68b8-e911-a835-000d3a28963a,0,0,,
+,0,0,,,1,,,350,,,,FC-3654 Fork Crown,,,f18b9e84-68b8-e911-a835-000d3a28963a,0,0,,
+,0,0,,,1,,,355,,,,GP-0982 Guide Pulley,,,c88b9e84-68b8-e911-a835-000d3a28963a,0,0,,
+,0,0,,,1,,,356,,,,GT-0820 LL Grip Tape,,,c78b9e84-68b8-e911-a835-000d3a28963a,0,0,,
+,0,0,,,1,,,357,,,,GT-1209 ML Grip Tape,,,d58b9e84-68b8-e911-a835-000d3a28963a,0,0,,
+,0,0,,,1,,,358,,,,GT-2908 HL Grip Tape,,,cc8b9e84-68b8-e911-a835-000d3a28963a,0,0,,
+,0,0,,,1,,,359,,,,HJ-1213 Thin-Jam Hex Nut 9,,,9b8b9e84-68b8-e911-a835-000d3a28963a,0,0,,
+,0,0,,,1,,,360,,,,HJ-1220 Thin-Jam Hex Nut 10,,,a58b9e84-68b8-e911-a835-000d3a28963a,0,0,,
+,0,0,,,1,,,361,,,,HJ-1420 Thin-Jam Hex Nut 1,,,b08b9e84-68b8-e911-a835-000d3a28963a,0,0,,
+,0,0,,,1,,,362,,,,HJ-1428 Thin-Jam Hex Nut 2,,,ac8b9e84-68b8-e911-a835-000d3a28963a,0,0,,
+,0,0,,,1,,,363,,,,HJ-3410 Thin-Jam Hex Nut 15,,,b68b9e84-68b8-e911-a835-000d3a28963a,0,0,,
+,0,0,,,1,,,364,,,,HJ-3416 Thin-Jam Hex Nut 16,,,b58b9e84-68b8-e911-a835-000d3a28963a,0,0,,
+,0,0,,,1,,,365,,,,HJ-3816 Thin-Jam Hex Nut 5,,,928b9e84-68b8-e911-a835-000d3a28963a,0,0,,
+,0,0,,,1,,,366,,,,HJ-3824 Thin-Jam Hex Nut 6,,,998b9e84-68b8-e911-a835-000d3a28963a,0,0,,
+,0,0,,,1,,,367,,,,HJ-5161 Thin-Jam Hex Nut 3,,,8e8b9e84-68b8-e911-a835-000d3a28963a,0,0,,
+,0,0,,,1,,,368,,,,HJ-5162 Thin-Jam Hex Nut 4,,,a38b9e84-68b8-e911-a835-000d3a28963a,0,0,,
+,0,0,,,1,,,369,,,,HJ-5811 Thin-Jam Hex Nut 13,,,958b9e84-68b8-e911-a835-000d3a28963a,0,0,,
+,0,0,,,1,,,370,,,,HJ-5818 Thin-Jam Hex Nut 14,,,a88b9e84-68b8-e911-a835-000d3a28963a,0,0,,
+,0,0,,,1,,,371,,,,HJ-7161 Thin-Jam Hex Nut 7,,,768b9e84-68b8-e911-a835-000d3a28963a,0,0,,
+,0,0,,,1,,,372,,,,HJ-7162 Thin-Jam Hex Nut 8,,,718b9e84-68b8-e911-a835-000d3a28963a,0,0,,
+,0,0,,,1,,,373,,,,HJ-9080 Thin-Jam Hex Nut 12,,,828b9e84-68b8-e911-a835-000d3a28963a,0,0,,
+,0,0,,,1,,,374,,,,HJ-9161 Thin-Jam Hex Nut 11,,,818b9e84-68b8-e911-a835-000d3a28963a,0,0,,
+,0,0,,,1,,,375,,,,HN-1024 Hex Nut 5,,,8a8b9e84-68b8-e911-a835-000d3a28963a,0,0,,
+,0,0,,,1,,,376,,,,HN-1032 Hex Nut 6,,,848b9e84-68b8-e911-a835-000d3a28963a,0,0,,
+,0,0,,,1,,,377,,,,HN-1213 Hex Nut 16,,,528b9e84-68b8-e911-a835-000d3a28963a,0,0,,
+,0,0,,,1,,,378,,,,HN-1220 Hex Nut 17,,,5a8b9e84-68b8-e911-a835-000d3a28963a,0,0,,
+,0,0,,,1,,,379,,,,HN-1224 Hex Nut 7,,,5e8b9e84-68b8-e911-a835-000d3a28963a,0,0,,
+,0,0,,,1,,,380,,,,HN-1420 Hex Nut 8,,,638b9e84-68b8-e911-a835-000d3a28963a,0,0,,
+,0,0,,,1,,,381,,,,HN-1428 Hex Nut 9,,,6b8b9e84-68b8-e911-a835-000d3a28963a,0,0,,
+,0,0,,,1,,,382,,,,HN-3410 Hex Nut 22,,,6c8b9e84-68b8-e911-a835-000d3a28963a,0,0,,
+,0,0,,,1,,,383,,,,HN-3416 Hex Nut 23,,,2f8b9e84-68b8-e911-a835-000d3a28963a,0,0,,
+,0,0,,,1,,,384,,,,HN-3816 Hex Nut 12,,,438b9e84-68b8-e911-a835-000d3a28963a,0,0,,
+,0,0,,,1,,,385,,,,HN-3824 Hex Nut 13,,,3c8b9e84-68b8-e911-a835-000d3a28963a,0,0,,
+,0,0,,,1,,,386,,,,HN-4402 Hex Nut 1,,,4b8b9e84-68b8-e911-a835-000d3a28963a,0,0,,
+,0,0,,,1,,,387,,,,HN-5161 Hex Nut 10,,,468b9e84-68b8-e911-a835-000d3a28963a,0,0,,
+,0,0,,,1,,,388,,,,HN-5162 Hex Nut 11,,,598b9e84-68b8-e911-a835-000d3a28963a,0,0,,
+,0,0,,,1,,,389,,,,HN-5400 Hex Nut 2,,,1d8b9e84-68b8-e911-a835-000d3a28963a,0,0,,
+,0,0,,,1,,,390,,,,HN-5811 Hex Nut 20,,,178b9e84-68b8-e911-a835-000d3a28963a,0,0,,
+,0,0,,,1,,,391,,,,HN-5818 Hex Nut 21,,,2c8b9e84-68b8-e911-a835-000d3a28963a,0,0,,
+,0,0,,,1,,,392,,,,HN-6320 Hex Nut 3,,,1e8b9e84-68b8-e911-a835-000d3a28963a,0,0,,
+,0,0,,,1,,,393,,,,HN-7161 Hex Nut 14,,,348b9e84-68b8-e911-a835-000d3a28963a,0,0,,
+,0,0,,,1,,,394,,,,HN-7162 Hex Nut 15,,,2a8b9e84-68b8-e911-a835-000d3a28963a,0,0,,
+,0,0,,,1,,,395,,,,HN-8320 Hex Nut 4,,,ed8a9e84-68b8-e911-a835-000d3a28963a,0,0,,
+,0,0,,,1,,,396,,,,HN-9161 Hex Nut 18,,,f98a9e84-68b8-e911-a835-000d3a28963a,0,0,,
+,0,0,,,1,,,397,,,,HN-9168 Hex Nut 19,,,108b9e84-68b8-e911-a835-000d3a28963a,0,0,,
+,0,0,,,1,,,398,,,,HT-2981 Handlebar Tube,,,048b9e84-68b8-e911-a835-000d3a28963a,0,0,,
+,0,0,,,1,,,399,,,,HT-8019 Head Tube,,,168b9e84-68b8-e911-a835-000d3a28963a,0,0,,
+,0,0,,,1,,,400,,,,HU-6280 LL Hub,,,128b9e84-68b8-e911-a835-000d3a28963a,0,0,,
+,0,0,,,1,,,401,,,,HU-8998 HL Hub,,,ec8a9e84-68b8-e911-a835-000d3a28963a,0,0,,
+,0,0,,,1,,,402,,,,KW-4091 Keyed Washer,,,f38a9e84-68b8-e911-a835-000d3a28963a,0,0,,
+,0,0,,,1,,,403,,,,LE-1000 External Lock Washer 3,,,dc8a9e84-68b8-e911-a835-000d3a28963a,0,0,,
+,0,0,,,1,,,404,,,,LE-1200 External Lock Washer 4,,,ff8a9e84-68b8-e911-a835-000d3a28963a,0,0,,
+,0,0,,,1,,,405,,,,LE-1201 External Lock Washer 9,,,e78a9e84-68b8-e911-a835-000d3a28963a,0,0,,
+,0,0,,,1,,,406,,,,LE-1400 External Lock Washer 5,,,058b9e84-68b8-e911-a835-000d3a28963a,0,0,,
+,0,0,,,1,,,407,,,,LE-3800 External Lock Washer 7,,,c88a9e84-68b8-e911-a835-000d3a28963a,0,0,,
+,0,0,,,1,,,408,,,,LE-5160 External Lock Washer 6,,,c38a9e84-68b8-e911-a835-000d3a28963a,0,0,,
+,0,0,,,1,,,409,,,,LE-6000 External Lock Washer 1,,,d98a9e84-68b8-e911-a835-000d3a28963a,0,0,,
+,0,0,,,1,,,410,,,,LE-7160 External Lock Washer 8,,,ca8a9e84-68b8-e911-a835-000d3a28963a,0,0,,
+,0,0,,,1,,,411,,,,LE-8000 External Lock Washer 2,,,e18a9e84-68b8-e911-a835-000d3a28963a,0,0,,
+,0,0,,,1,,,412,,,,LI-1000 Internal Lock Washer 3,,,d88a9e84-68b8-e911-a835-000d3a28963a,0,0,,
+,0,0,,,1,,,413,,,,LI-1200 Internal Lock Washer 4,,,ac8a9e84-68b8-e911-a835-000d3a28963a,0,0,,
+,0,0,,,1,,,414,,,,LI-1201 Internal Lock Washer 9,,,ad8a9e84-68b8-e911-a835-000d3a28963a,0,0,,
+,0,0,,,1,,,415,,,,LI-1400 Internal Lock Washer 5,,,b38a9e84-68b8-e911-a835-000d3a28963a,0,0,,
+,0,0,,,1,,,416,,,,LI-3800 Internal Lock Washer 7,,,b18a9e84-68b8-e911-a835-000d3a28963a,0,0,,
+,0,0,,,1,,,417,,,,LI-5160 Internal Lock Washer 6,,,c18a9e84-68b8-e911-a835-000d3a28963a,0,0,,
+,0,0,,,1,,,418,,,,LI-5800 Internal Lock Washer 10,,,bb8a9e84-68b8-e911-a835-000d3a28963a,0,0,,
+,0,0,,,1,,,419,,,,LI-6000 Internal Lock Washer 1,,,9ef1987e-68b8-e911-a835-000d3a28963a,0,0,,
+,0,0,,,1,,,420,,,,LI-7160 Internal Lock Washer 8,,,908a9e84-68b8-e911-a835-000d3a28963a,0,0,,
+,0,0,,,1,,,421,,,,LI-8000 Internal Lock Washer 2,,,988a9e84-68b8-e911-a835-000d3a28963a,0,0,,
+,0,0,,,1,,,422,,,,LJ-1213 Thin-Jam Lock Nut 9,,,9d8a9e84-68b8-e911-a835-000d3a28963a,0,0,,
+,0,0,,,1,,,423,,,,LJ-1220 Thin-Jam Lock Nut 10,,,9b8a9e84-68b8-e911-a835-000d3a28963a,0,0,,
+,0,0,,,1,,,424,,,,LJ-1420 Thin-Jam Lock Nut 1,,,9e8a9e84-68b8-e911-a835-000d3a28963a,0,0,,
+,0,0,,,1,,,425,,,,LJ-1428 Thin-Jam Lock Nut 2,,,7cf1987e-68b8-e911-a835-000d3a28963a,0,0,,
+,0,0,,,1,,,426,,,,LJ-3410 Thin-Jam Lock Nut 15,,,87f1987e-68b8-e911-a835-000d3a28963a,0,0,,
+,0,0,,,1,,,427,,,,LJ-3416 Thin-Jam Lock Nut 16,,,86f1987e-68b8-e911-a835-000d3a28963a,0,0,,
+,0,0,,,1,,,428,,,,LJ-3816 Thin-Jam Lock Nut 5,,,94f1987e-68b8-e911-a835-000d3a28963a,0,0,,
+,0,0,,,1,,,429,,,,LJ-3824 Thin-Jam Lock Nut 6,,,97f1987e-68b8-e911-a835-000d3a28963a,0,0,,
+,0,0,,,1,,,430,,,,LJ-5161 Thin-Jam Lock Nut 3,,,9cf1987e-68b8-e911-a835-000d3a28963a,0,0,,
+,0,0,,,1,,,431,,,,LJ-5162 Thin-Jam Lock Nut 4,,,63f1987e-68b8-e911-a835-000d3a28963a,0,0,,
+,0,0,,,1,,,432,,,,LJ-5811 Thin-Jam Lock Nut 13,,,5bf1987e-68b8-e911-a835-000d3a28963a,0,0,,
+,0,0,,,1,,,433,,,,LJ-5818 Thin-Jam Lock Nut 14,,,65f1987e-68b8-e911-a835-000d3a28963a,0,0,,
+,0,0,,,1,,,434,,,,LJ-7161 Thin-Jam Lock Nut 7,,,6ff1987e-68b8-e911-a835-000d3a28963a,0,0,,
+,0,0,,,1,,,435,,,,LJ-7162 Thin-Jam Lock Nut 8,,,6cf1987e-68b8-e911-a835-000d3a28963a,0,0,,
+,0,0,,,1,,,436,,,,LJ-9080 Thin-Jam Lock Nut 12,,,81f1987e-68b8-e911-a835-000d3a28963a,0,0,,
+,0,0,,,1,,,437,,,,LJ-9161 Thin-Jam Lock Nut 11,,,39f1987e-68b8-e911-a835-000d3a28963a,0,0,,
+,0,0,,,1,,,438,,,,LN-1024 Lock Nut 5,,,43f1987e-68b8-e911-a835-000d3a28963a,0,0,,
+,0,0,,,1,,,439,,,,LN-1032 Lock Nut 6,,,53f1987e-68b8-e911-a835-000d3a28963a,0,0,,
+,0,0,,,1,,,440,,,,LN-1213 Lock Nut 16,,,4cf1987e-68b8-e911-a835-000d3a28963a,0,0,,
+,0,0,,,1,,,441,,,,LN-1220 Lock Nut 17,,,58f1987e-68b8-e911-a835-000d3a28963a,0,0,,
+,0,0,,,1,,,442,,,,LN-1224 Lock Nut 7,,,55f1987e-68b8-e911-a835-000d3a28963a,0,0,,
+,0,0,,,1,,,443,,,,LN-1420 Lock Nut 8,,,31f1987e-68b8-e911-a835-000d3a28963a,0,0,,
+,0,0,,,1,,,444,,,,LN-1428 Lock Nut 9,,,25f1987e-68b8-e911-a835-000d3a28963a,0,0,,
+,0,0,,,1,,,445,,,,LN-3410 Lock Nut 22,,,37f1987e-68b8-e911-a835-000d3a28963a,0,0,,
+,0,0,,,1,,,446,,,,LN-3416 Lock Nut 23,,,3df1987e-68b8-e911-a835-000d3a28963a,0,0,,
+,0,0,,,1,,,447,,,,LN-3816 Lock Nut 12,,,32f1987e-68b8-e911-a835-000d3a28963a,0,0,,
+,0,0,,,1,,,448,,,,LN-3824 Lock Nut 13,,,4bf1987e-68b8-e911-a835-000d3a28963a,0,0,,
+,0,0,,,1,,,449,,,,LN-4400 Lock Nut 1,,,15f1987e-68b8-e911-a835-000d3a28963a,0,0,,
+,0,0,,,1,,,450,,,,LN-5161 Lock Nut 10,,,12f1987e-68b8-e911-a835-000d3a28963a,0,0,,
+,0,0,,,1,,,451,,,,LN-5162 Lock Nut 11,,,1df1987e-68b8-e911-a835-000d3a28963a,0,0,,
+,0,0,,,1,,,452,,,,LN-5400 Lock Nut 2,,,18f1987e-68b8-e911-a835-000d3a28963a,0,0,,
+,0,0,,,1,,,453,,,,LN-5811 Lock Nut 20,,,28f1987e-68b8-e911-a835-000d3a28963a,0,0,,
+,0,0,,,1,,,454,,,,LN-5818 Lock Nut 21,,,1ff1987e-68b8-e911-a835-000d3a28963a,0,0,,
+,0,0,,,1,,,455,,,,LN-6320 Lock Nut 3,,,fdf0987e-68b8-e911-a835-000d3a28963a,0,0,,
+,0,0,,,1,,,456,,,,LN-7161 Lock Nut 14,,,f9f0987e-68b8-e911-a835-000d3a28963a,0,0,,
+,0,0,,,1,,,457,,,,LN-7162 Lock Nut 15,,,05f1987e-68b8-e911-a835-000d3a28963a,0,0,,
+,0,0,,,1,,,458,,,,LN-8320 Lock Nut 4,,,00f1987e-68b8-e911-a835-000d3a28963a,0,0,,
+,0,0,,,1,,,459,,,,LN-9080 Lock Nut 19,,,0ef1987e-68b8-e911-a835-000d3a28963a,0,0,,
+,0,0,,,1,,,460,,,,LN-9161 Lock Nut 18,,,08f1987e-68b8-e911-a835-000d3a28963a,0,0,,
+,0,0,,,1,,,462,,,,LR-8520 Lower Head Race,,,def0987e-68b8-e911-a835-000d3a28963a,0,0,,
+,0,0,,,1,,,463,,,,LW-1000 Lock Washer 4,,,e1f0987e-68b8-e911-a835-000d3a28963a,0,0,,
+,0,0,,,1,,,464,,,,LW-1200 Lock Washer 5,,,e3f0987e-68b8-e911-a835-000d3a28963a,0,0,,
+,0,0,,,1,,,465,,,,LW-1201 Lock Washer 10,,,f1f0987e-68b8-e911-a835-000d3a28963a,0,0,,
+,0,0,,,1,,,466,,,,LW-1400 Lock Washer 6,,,eff0987e-68b8-e911-a835-000d3a28963a,0,0,,
+,0,0,,,1,,,467,,,,LW-3400 Lock Washer 13,,,c0f0987e-68b8-e911-a835-000d3a28963a,0,0,,
+,0,0,,,1,,,468,,,,LW-3800 Lock Washer 8,,,caf0987e-68b8-e911-a835-000d3a28963a,0,0,,
+,0,0,,,1,,,469,,,,LW-4000 Lock Washer 1,,,c9f0987e-68b8-e911-a835-000d3a28963a,0,0,,
+,0,0,,,1,,,470,,,,LW-5160 Lock Washer 7,,,d0f0987e-68b8-e911-a835-000d3a28963a,0,0,,
+,0,0,,,1,,,471,,,,LW-5800 Lock Washer 12,,,d2f0987e-68b8-e911-a835-000d3a28963a,0,0,,
+,0,0,,,1,,,472,,,,LW-6000 Lock Washer 2,,,daf0987e-68b8-e911-a835-000d3a28963a,0,0,,
+,0,0,,,1,,,473,,,,LW-7160 Lock Washer 9,,,abf0987e-68b8-e911-a835-000d3a28963a,0,0,,
+,0,0,,,1,,,474,,,,LW-8000 Lock Washer 3,,,b4f0987e-68b8-e911-a835-000d3a28963a,0,0,,
+,0,0,,,1,,,475,,,,LW-9160 Lock Washer 11,,,b8f0987e-68b8-e911-a835-000d3a28963a,0,0,,
+,0,0,,,1,,,476,,,,MA-7075 Metal Angle,,,bdf0987e-68b8-e911-a835-000d3a28963a,0,0,,
+,0,0,,,1,,,477,,,,MB-2024 Metal Bar 1,,,bcf0987e-68b8-e911-a835-000d3a28963a,0,0,,
+,0,0,,,1,,,478,,,,MB-6061 Metal Bar 2,,,c4f0987e-68b8-e911-a835-000d3a28963a,0,0,,
+,0,0,,,1,,,479,,,,MP-2066 Metal Plate 2,,,97f0987e-68b8-e911-a835-000d3a28963a,0,0,,
+,0,0,,,1,,,480,,,,MP-2503 Metal Plate 1,,,9af0987e-68b8-e911-a835-000d3a28963a,0,0,,
+,0,0,,,1,,,481,,,,MP-4960 Metal Plate 3,,,9cf0987e-68b8-e911-a835-000d3a28963a,0,0,,
+,0,0,,,1,,,482,,,,MS-0253 Metal Sheet 2,,,a5f0987e-68b8-e911-a835-000d3a28963a,0,0,,
+,0,0,,,1,,,483,,,,MS-1256 Metal Sheet 3,,,a8f0987e-68b8-e911-a835-000d3a28963a,0,0,,
+,0,0,,,1,,,484,,,,MS-1981 Metal Sheet 7,,,a9f0987e-68b8-e911-a835-000d3a28963a,0,0,,
+,0,0,,,1,,,485,,,,MS-2259 Metal Sheet 4,,,7ff0987e-68b8-e911-a835-000d3a28963a,0,0,,
+,0,0,,,1,,,486,,,,MS-2341 Metal Sheet 5,,,82f0987e-68b8-e911-a835-000d3a28963a,0,0,,
+,0,0,,,1,,,487,,,,MS-2348 Metal Sheet 6,,,83f0987e-68b8-e911-a835-000d3a28963a,0,0,,
+,0,0,,,1,,,488,,,,MS-6061 Metal Sheet 1,,,8af0987e-68b8-e911-a835-000d3a28963a,0,0,,
+,0,0,,,1,,,489,,,,MT-1000 Metal Tread Plate,,,8cf0987e-68b8-e911-a835-000d3a28963a,0,0,,
+,0,0,,,1,,,490,,,,NI-4127 LL Nipple,,,94f0987e-68b8-e911-a835-000d3a28963a,0,0,,
+,0,0,,,1,,,491,,,,NI-9522 HL Nipple,,,60f0987e-68b8-e911-a835-000d3a28963a,0,0,,
+,0,0,,,1,,,492,,,,PA-187B Paint - Black,,,68f0987e-68b8-e911-a835-000d3a28963a,0,0,,
+,0,0,,,1,,,493,,,,PA-361R Paint - Red,,,69f0987e-68b8-e911-a835-000d3a28963a,0,0,,
+,0,0,,,1,,,494,,,,PA-529S Paint - Silver,,,6ff0987e-68b8-e911-a835-000d3a28963a,0,0,,
+,0,0,,,1,,,495,,,,PA-632U Paint - Blue,,,70f0987e-68b8-e911-a835-000d3a28963a,0,0,,
+,0,0,,,1,,,496,,,,PA-823Y Paint - Yellow,,,7df0987e-68b8-e911-a835-000d3a28963a,0,0,,
+,0,0,,,1,,,497,,,,PB-6109 Pinch Bolt,,,47f0987e-68b8-e911-a835-000d3a28963a,0,0,,
+,0,0,,,1,,,504,,,,RA-2345 Cup-Shaped Race,,,52f0987e-68b8-e911-a835-000d3a28963a,0,0,,
+,0,0,,,1,,,505,,,,RA-7490 Cone-Shaped Race,,,50f0987e-68b8-e911-a835-000d3a28963a,0,0,,
+,0,0,,,1,,,506,,,,RF-9198 Reflector,,,5af0987e-68b8-e911-a835-000d3a28963a,0,0,,
+,0,0,,,1,,,523,,,,SD-2342 LL Spindle/Axle,,,08f0987e-68b8-e911-a835-000d3a28963a,0,0,,
+,0,0,,,1,,,524,,,,SD-9872 HL Spindle/Axle,,,16f0987e-68b8-e911-a835-000d3a28963a,0,0,,
+,0,0,,,1,,,525,,,,SH-4562 LL Shell,,,11f0987e-68b8-e911-a835-000d3a28963a,0,0,,
+,0,0,,,1,,,526,,,,SH-9312 HL Shell,,,1bf0987e-68b8-e911-a835-000d3a28963a,0,0,,
+,0,0,,,1,,,527,,,,SK-9283 Spokes,,,e5ef987e-68b8-e911-a835-000d3a28963a,0,0,,
+,0,0,,,1,,,528,,,,SL-0931 Seat Lug,,,f0ef987e-68b8-e911-a835-000d3a28963a,0,0,,
+,0,0,,,1,,,529,,,,SM-9087 Stem,,,f1ef987e-68b8-e911-a835-000d3a28963a,0,0,,
+,0,0,,,1,,,530,,,,SP-2981 Seat Post,,,fcef987e-68b8-e911-a835-000d3a28963a,0,0,,
+,0,0,,,1,,,531,,,,SR-2098 Steerer,,,f7ef987e-68b8-e911-a835-000d3a28963a,0,0,,
+,0,0,,,1,,,532,,,,SS-2985 Seat Stays,,,06f0987e-68b8-e911-a835-000d3a28963a,0,0,,
+,0,0,,,1,,,533,,,,ST-9828 Seat Tube,,,cdef987e-68b8-e911-a835-000d3a28963a,0,0,,
+,0,0,,,1,,,534,,,,TO-2301 Top Tube,,,dcef987e-68b8-e911-a835-000d3a28963a,0,0,,
+,0,0,,,1,,,535,,,,TP-0923 Tension Pulley,,,d8ef987e-68b8-e911-a835-000d3a28963a,0,0,,
+Black,"145,28","145,28",Components,,1,2,125,825,,17,HL Mountain Rear Wheel,RW-M928 HL Mountain Rear Wheel,,,698e9e84-68b8-e911-a835-000d3a28963a,"327,22","327,22",Wheels,
+Black,"133,3","133,3",Components,,1,2,46,817,,17,HL Mountain Front Wheel,FW-M928 HL Mountain Front Wheel,,,368e9e84-68b8-e911-a835-000d3a28963a,"300,22","300,22",Wheels,
+Black,"108,78","108,78",Components,,1,2,43,829,,17,Touring Rear Wheel,RW-T905 Touring Rear Wheel,,,498e9e84-68b8-e911-a835-000d3a28963a,"245,01","245,01",Wheels,
+Black,"104,8","104,8",Components,,1,2,124,824,,17,ML Mountain Rear Wheel,RW-M762 ML Mountain Rear Wheel,,,5e8e9e84-68b8-e911-a835-000d3a28963a,"236,03","236,03",Wheels,
+,"101,89","101,89",Components,,1,2,106,804,,10,HL Fork,FK-9939 HL Fork,,,b38d9e84-68b8-e911-a835-000d3a28963a,"229,49","229,49",Forks,
+Black,"96,8","96,8",Components,,1,2,44,821,,17,Touring Front Wheel,FW-T905 Touring Front Wheel,,,598e9e84-68b8-e911-a835-000d3a28963a,"218,01","218,01",Wheels,
+Black,"92,81","92,81",Components,,1,2,45,816,,17,ML Mountain Front Wheel,FW-M762 ML Mountain Front Wheel,,,348e9e84-68b8-e911-a835-000d3a28963a,"209,03","209,03",Wheels,
+,"145,87","145,87",,,1,,,516,,,,SA-M687 HL Mountain Seat Assembly,,,23f0987e-68b8-e911-a835-000d3a28963a,"196,92","196,92",,
+,"145,87","145,87",,,1,,,519,,,,SA-R522 HL Road Seat Assembly,,,2bf0987e-68b8-e911-a835-000d3a28963a,"196,92","196,92",,
+,"145,87","145,87",,,1,,,522,,,,SA-T872 HL Touring Seat Assembly,,,0bf0987e-68b8-e911-a835-000d3a28963a,"196,92","196,92",,
+,"77,92","77,92",Components,,1,2,105,803,,10,ML Fork,FK-5136 ML Fork,,,a28d9e84-68b8-e911-a835-000d3a28963a,"175,49","175,49",Forks,
+,"59,47","59,47",Accessories,,1,4,122,879,,27,All-Purpose Bike Stand,ST-1401 All-Purpose Bike Stand,,,d7ee987e-68b8-e911-a835-000d3a28963a,159,159,Bike Stands,
+,"65,81","65,81",Components,,1,2,104,802,,10,LL Fork,FK-1639 LL Fork,,,b18d9e84-68b8-e911-a835-000d3a28963a,"148,22","148,22",Forks,
+,"108,99","108,99",,,1,,,515,,,,SA-M237 ML Mountain Seat Assembly,,,19f0987e-68b8-e911-a835-000d3a28963a,"147,14","147,14",,
+,"108,99","108,99",,,1,,,518,,,,SA-R430 ML Road Seat Assembly,,,2df0987e-68b8-e911-a835-000d3a28963a,"147,14","147,14",,
+,"108,99","108,99",,,1,,,521,,,,SA-T612 ML Touring Seat Assembly,,,04f0987e-68b8-e911-a835-000d3a28963a,"147,14","147,14",,
+,"98,77","98,77",,,1,,,514,,,,SA-M198 LL Mountain Seat Assembly,,,4af0987e-68b8-e911-a835-000d3a28963a,"133,34","133,34",,
+,"98,77","98,77",,,1,,,517,,,,SA-R127 LL Road Seat Assembly,,,1ef0987e-68b8-e911-a835-000d3a28963a,"133,34","133,34",,
+,"98,77","98,77",,,1,,,520,,,,SA-T467 LL Touring Seat Assembly,,,33f0987e-68b8-e911-a835-000d3a28963a,"133,34","133,34",,
+Grey,"51,56","51,56",Accessories,,1,4,120,842,,35,Touring-Panniers,"PA-T100 Touring-Panniers, Large",,,03ef987e-68b8-e911-a835-000d3a28963a,125,125,Panniers,
+,"55,38","55,38",Components,,1,2,61,807,,11,HL Headset,HS-3479 HL Headset,,,4aef987e-68b8-e911-a835-000d3a28963a,"124,73","124,73",Headsets,
+,"53,4","53,4",Components,,1,2,55,810,,4,HL Mountain Handlebars,HB-M918 HL Mountain Handlebars,,,54ef987e-68b8-e911-a835-000d3a28963a,"120,27","120,27",Handlebars,
+,"53,4","53,4",Components,,1,2,58,813,,4,HL Road Handlebars,HB-R956 HL Road Handlebars,,,5aef987e-68b8-e911-a835-000d3a28963a,"120,27","120,27",Handlebars,
+,"44,88","44,88",Accessories,,1,4,118,876,,26,Hitch Rack - 4-Bike,RA-H123 Hitch Rack - 4-Bike,,,c5ee987e-68b8-e911-a835-000d3a28963a,120,120,Bike Racks,
+,"45,42","45,42",Components,,1,2,60,806,,11,ML Headset,HS-2451 ML Headset,,,70ef987e-68b8-e911-a835-000d3a28963a,"102,29","102,29",Headsets,
+,"40,66","40,66",Components,,1,2,48,947,,4,HL Touring Handlebars,HB-T928 HL Touring Handlebars,,,feed987e-68b8-e911-a835-000d3a28963a,"91,57","91,57",Handlebars,
+Multi,"37,12","37,12",Clothing,,1,3,12,855,,18,Men's Bib-Shorts,"SB-M891-S Men's Bib-Shorts, S",,,11ef987e-68b8-e911-a835-000d3a28963a,"89,99","89,99",Bib-Shorts,
+Multi,"37,12","37,12",Clothing,,1,3,12,856,,18,Men's Bib-Shorts,"SB-M891-M Men's Bib-Shorts, M",,,e9ee987e-68b8-e911-a835-000d3a28963a,"89,99","89,99",Bib-Shorts,
+Multi,"37,12","37,12",Clothing,,1,3,12,857,,18,Men's Bib-Shorts,"SB-M891-L Men's Bib-Shorts, L",,,edee987e-68b8-e911-a835-000d3a28963a,"89,99","89,99",Bib-Shorts,
+Black,"38,96","38,96",Components,,1,2,123,823,,17,LL Mountain Rear Wheel,RW-M423 LL Mountain Rear Wheel,,,638e9e84-68b8-e911-a835-000d3a28963a,"87,75","87,75",Wheels,
+Silver/Black,"35,96","35,96",Components,,1,2,53,941,,13,Touring Pedal,PD-T852 Touring Pedal,,,a78d9e84-68b8-e911-a835-000d3a28963a,"80,99","80,99",Pedals,
+Black,"30,93","30,93",Clothing,,1,3,38,852,,24,Women's Tights,"TG-W091-S Women's Tights, S",,,0fef987e-68b8-e911-a835-000d3a28963a,"74,99","74,99",Tights,
+Black,"30,93","30,93",Clothing,,1,3,38,853,,24,Women's Tights,"TG-W091-M Women's Tights, M",,,0def987e-68b8-e911-a835-000d3a28963a,"74,99","74,99",Tights,
+Black,"30,93","30,93",Clothing,,1,3,38,854,,24,Women's Tights,"TG-W091-L Women's Tights, L",,,13ef987e-68b8-e911-a835-000d3a28963a,"74,99","74,99",Tights,
+Black,"26,18","26,18",Clothing,,1,3,37,867,,22,Women's Mountain Shorts,"SH-W890-S Women's Mountain Shorts, S",,,8c8e9e84-68b8-e911-a835-000d3a28963a,"69,99","69,99",Shorts,
+Black,"26,18","26,18",Clothing,,1,3,37,868,,22,Women's Mountain Shorts,"SH-W890-M Women's Mountain Shorts, M",,,878e9e84-68b8-e911-a835-000d3a28963a,"69,99","69,99",Shorts,
+Black,"26,18","26,18",Clothing,,1,3,37,869,,22,Women's Mountain Shorts,"SH-W890-L Women's Mountain Shorts, L",,,8f8e9e84-68b8-e911-a835-000d3a28963a,"69,99","69,99",Shorts,
+Blue,"23,75","23,75",Clothing,,1,3,1,864,,25,Classic Vest,"VE-C304-S Classic Vest, S",,,daee987e-68b8-e911-a835-000d3a28963a,"63,5","63,5",Vests,
+Blue,"23,75","23,75",Clothing,,1,3,1,865,,25,Classic Vest,"VE-C304-M Classic Vest, M",,,eaee987e-68b8-e911-a835-000d3a28963a,"63,5","63,5",Vests,
+Blue,"23,75","23,75",Clothing,,1,3,1,866,,25,Classic Vest,"VE-C304-L Classic Vest, L",,,ddee987e-68b8-e911-a835-000d3a28963a,"63,5","63,5",Vests,
+,"27,49","27,49",Components,,1,2,54,809,,4,ML Mountain Handlebars,HB-M763 ML Mountain Handlebars,,,4cef987e-68b8-e911-a835-000d3a28963a,"61,92","61,92",Handlebars,
+,"27,49","27,49",Components,,1,2,57,812,,4,ML Road Handlebars,HB-R720 ML Road Handlebars,,,5fef987e-68b8-e911-a835-000d3a28963a,"61,92","61,92",Handlebars,
+Black,"26,97","26,97",Components,,1,2,42,815,,17,LL Mountain Front Wheel,FW-M423 LL Mountain Front Wheel,,,308e9e84-68b8-e911-a835-000d3a28963a,"60,75","60,75",Wheels,
+Black,"24,75","24,75",Clothing,,1,3,13,841,,22,Men's Sports Shorts,"SH-M897-S Men's Sports Shorts, S",,,8b8e9e84-68b8-e911-a835-000d3a28963a,"59,99","59,99",Shorts,
+Black,"24,75","24,75",Clothing,,1,3,13,849,,22,Men's Sports Shorts,"SH-M897-M Men's Sports Shorts, M",,,988e9e84-68b8-e911-a835-000d3a28963a,"59,99","59,99",Shorts,
+Black,"24,75","24,75",Clothing,,1,3,13,850,,22,Men's Sports Shorts,"SH-M897-L Men's Sports Shorts, L",,,8e8e9e84-68b8-e911-a835-000d3a28963a,"59,99","59,99",Shorts,
+Black,"24,75","24,75",Clothing,,1,3,13,851,,22,Men's Sports Shorts,"SH-M897-X Men's Sports Shorts, XL",,,9a8e9e84-68b8-e911-a835-000d3a28963a,"59,99","59,99",Shorts,
+Yellow,"41,57","41,57",Clothing,,1,3,32,881,,21,Short-Sleeve Classic Jersey,"SJ-0194-S Short-Sleeve Classic Jersey, S",,,7a8e9e84-68b8-e911-a835-000d3a28963a,"53,99","53,99",Jerseys,
+Yellow,"41,57","41,57",Clothing,,1,3,32,882,,21,Short-Sleeve Classic Jersey,"SJ-0194-M Short-Sleeve Classic Jersey, M",,,728e9e84-68b8-e911-a835-000d3a28963a,"53,99","53,99",Jerseys,
+Yellow,"41,57","41,57",Clothing,,1,3,32,883,,21,Short-Sleeve Classic Jersey,"SJ-0194-L Short-Sleeve Classic Jersey, L",,,7e8e9e84-68b8-e911-a835-000d3a28963a,"53,99","53,99",Jerseys,
+Yellow,"41,57","41,57",Clothing,,1,3,32,884,,21,Short-Sleeve Classic Jersey,"SJ-0194-X Short-Sleeve Classic Jersey, XL",,,788e9e84-68b8-e911-a835-000d3a28963a,"53,99","53,99",Jerseys,
+,"23,37","23,37",Components,,1,2,67,916,,15,HL Touring Seat/Saddle,SE-T924 HL Touring Seat/Saddle,,,46ee987e-68b8-e911-a835-000d3a28963a,"52,64","52,64",Saddles,
+,"23,37","23,37",Components,,1,2,81,910,,15,HL Mountain Seat/Saddle 2,SE-M940 HL Mountain Seat/Saddle,,,5fee987e-68b8-e911-a835-000d3a28963a,"52,64","52,64",Saddles,
+,"23,37","23,37",Components,,1,2,84,913,,15,HL Road Seat/Saddle 2,SE-R995 HL Road Seat/Saddle,,,65ee987e-68b8-e911-a835-000d3a28963a,"52,64","52,64",Saddles,
+Multi,"38,49","38,49",Clothing,,1,3,11,713,,21,Long-Sleeve Logo Jersey,"LJ-0192-S Long-Sleeve Logo Jersey, S",,,6d8e9e84-68b8-e911-a835-000d3a28963a,"49,99","49,99",Jerseys,
+Multi,"38,49","38,49",Clothing,,1,3,11,714,,21,Long-Sleeve Logo Jersey,"LJ-0192-M Long-Sleeve Logo Jersey, M",,,6a8e9e84-68b8-e911-a835-000d3a28963a,"49,99","49,99",Jerseys,
+Multi,"38,49","38,49",Clothing,,1,3,11,715,,21,Long-Sleeve Logo Jersey,"LJ-0192-L Long-Sleeve Logo Jersey, L",,,748e9e84-68b8-e911-a835-000d3a28963a,"49,99","49,99",Jerseys,
+Multi,"38,49","38,49",Clothing,,1,3,11,716,,21,Long-Sleeve Logo Jersey,"LJ-0192-X Long-Sleeve Logo Jersey, XL",,,6e8e9e84-68b8-e911-a835-000d3a28963a,"49,99","49,99",Jerseys,
+,"20,46","20,46",Components,,1,2,47,946,,4,LL Touring Handlebars,HB-T721 LL Touring Handlebars,,,eaed987e-68b8-e911-a835-000d3a28963a,"46,09","46,09",Handlebars,
+,"18,56","18,56",Accessories,,1,4,110,848,,33,Headlights - Weatherproof,LT-H903 Headlights - Weatherproof,,,0c8e9e84-68b8-e911-a835-000d3a28963a,"44,99","44,99",Lights,
+,"19,78","19,78",Components,,1,2,52,808,,4,LL Mountain Handlebars,HB-M243 LL Mountain Handlebars,,,f78d9e84-68b8-e911-a835-000d3a28963a,"44,54","44,54",Handlebars,
+,"19,78","19,78",Components,,1,2,56,811,,4,LL Road Handlebars,HB-R504 LL Road Handlebars,,,4eef987e-68b8-e911-a835-000d3a28963a,"44,54","44,54",Handlebars,
+,"17,38","17,38",Components,,1,2,65,915,,15,ML Touring Seat/Saddle,SE-T762 ML Touring Seat/Saddle,,,3dee987e-68b8-e911-a835-000d3a28963a,"39,14","39,14",Saddles,
+,"17,38","17,38",Components,,1,2,80,909,,15,ML Mountain Seat/Saddle 2,SE-M798 ML Mountain Seat/Saddle,,,59ee987e-68b8-e911-a835-000d3a28963a,"39,14","39,14",Saddles,
+,"17,38","17,38",Components,,1,2,83,912,,15,ML Road Seat/Saddle 2,SE-R908 ML Road Seat/Saddle,,,6aee987e-68b8-e911-a835-000d3a28963a,"39,14","39,14",Saddles,
+Black,"15,67","15,67",Clothing,,1,3,3,861,,20,Full-Finger Gloves,"GL-F110-S Full-Finger Gloves, S",,,fdee987e-68b8-e911-a835-000d3a28963a,"37,99","37,99",Gloves,
+Black,"15,67","15,67",Clothing,,1,3,3,862,,20,Full-Finger Gloves,"GL-F110-M Full-Finger Gloves, M",,,d1ee987e-68b8-e911-a835-000d3a28963a,"37,99","37,99",Gloves,
+Black,"15,67","15,67",Clothing,,1,3,3,863,,20,Full-Finger Gloves,"GL-F110-L Full-Finger Gloves, L",,,dfee987e-68b8-e911-a835-000d3a28963a,"37,99","37,99",Gloves,
+,"13,09","13,09",Accessories,,1,4,87,930,,37,HL Mountain Tire,TI-M823 HL Mountain Tire,,,f88d9e84-68b8-e911-a835-000d3a28963a,35,35,Tires and Tubes,
+,"14,43","14,43",Accessories,,1,4,109,847,,33,Headlights - Dual-Beam,LT-H902 Headlights - Dual-Beam,,,9c8d9e84-68b8-e911-a835-000d3a28963a,"34,99","34,99",Lights,
+Black,"13,09","13,09",Accessories,,1,4,33,708,,31,Sport-100,"HL-U509 Sport-100 Helmet, Black",,,bdef987e-68b8-e911-a835-000d3a28963a,"34,99","34,99",Helmets,
+Blue,"13,09","13,09",Accessories,,1,4,33,711,,31,Sport-100,"HL-U509-B Sport-100 Helmet, Blue",,,c7ef987e-68b8-e911-a835-000d3a28963a,"34,99","34,99",Helmets,
+Red,"13,09","13,09",Accessories,,1,4,33,707,,31,Sport-100,"HL-U509-R Sport-100 Helmet, Red",,,b6ef987e-68b8-e911-a835-000d3a28963a,"34,99","34,99",Helmets,
+,"15,18","15,18",Components,,1,2,59,805,,11,LL Headset,HS-0296 LL Headset,,,76ef987e-68b8-e911-a835-000d3a28963a,"34,2","34,2",Headsets,
+,"12,19","12,19",Accessories,,1,4,90,933,,37,HL Road Tire,TI-R982 HL Road Tire,,,188e9e84-68b8-e911-a835-000d3a28963a,"32,6","32,6",Tires and Tubes,
+,"11,22","11,22",Accessories,,1,4,86,929,,37,ML Mountain Tire,TI-M602 ML Mountain Tire,,,01ee987e-68b8-e911-a835-000d3a28963a,"29,99","29,99",Tires and Tubes,
+,"10,84","10,84",Accessories,,1,4,91,934,,37,Touring Tire,TI-T723 Touring Tire,,,11ee987e-68b8-e911-a835-000d3a28963a,"28,99","28,99",Tires and Tubes,
+,"12,04","12,04",Components,,1,2,66,914,,15,LL Touring Seat/Saddle,SE-T312 LL Touring Seat/Saddle,,,73ee987e-68b8-e911-a835-000d3a28963a,"27,12","27,12",Saddles,
+,"12,04","12,04",Components,,1,2,82,911,,15,LL Road Seat/Saddle 1,SE-R581 LL Road Seat/Saddle,,,64ee987e-68b8-e911-a835-000d3a28963a,"27,12","27,12",Saddles,
+,"12,04","12,04",Components,,1,2,79,908,,15,LL Mountain Seat/Saddle 2,SE-M236 LL Mountain Seat/Saddle,,,0a8e9e84-68b8-e911-a835-000d3a28963a,"27,12","27,12",Saddles,
+,"10,31","10,31",Accessories,,1,4,115,843,,34,Cable Lock,LO-C100 Cable Lock,,,7d8e9e84-68b8-e911-a835-000d3a28963a,25,25,Locks,
+,"10,31","10,31",Accessories,,1,4,117,845,,36,Mountain Pump,PU-M044 Mountain Pump,,,838e9e84-68b8-e911-a835-000d3a28963a,"24,99","24,99",Pumps,
+,"9,35","9,35",Accessories,,1,4,85,928,,37,LL Mountain Tire,TI-M267 LL Mountain Tire,,,08ee987e-68b8-e911-a835-000d3a28963a,"24,99","24,99",Tires and Tubes,
+,"9,35","9,35",Accessories,,1,4,89,932,,37,ML Road Tire,TI-R628 ML Road Tire,,,13ee987e-68b8-e911-a835-000d3a28963a,"24,99","24,99",Tires and Tubes,
+Black,"9,16","9,16",Clothing,,1,3,4,858,,20,Half-Finger Gloves,"GL-H102-S Half-Finger Gloves, S",,,f8ee987e-68b8-e911-a835-000d3a28963a,"24,49","24,49",Gloves,
+Black,"9,16","9,16",Clothing,,1,3,4,859,,20,Half-Finger Gloves,"GL-H102-M Half-Finger Gloves, M",,,f7ee987e-68b8-e911-a835-000d3a28963a,"24,49","24,49",Gloves,
+Black,"9,16","9,16",Clothing,,1,3,4,860,,20,Half-Finger Gloves,"GL-H102-L Half-Finger Gloves, L",,,feee987e-68b8-e911-a835-000d3a28963a,"24,49","24,49",Gloves,
+,"8,22","8,22",Accessories,,1,4,121,878,,30,Fender Set - Mountain,FE-6654 Fender Set - Mountain,,,caee987e-68b8-e911-a835-000d3a28963a,"21,98","21,98",Fenders,
+,"8,04","8,04",Accessories,,1,4,88,931,,37,LL Road Tire,TI-R092 LL Road Tire,,,0bee987e-68b8-e911-a835-000d3a28963a,"21,49","21,49",Tires and Tubes,
+Silver,"8,99","8,99",Components,,1,2,98,952,,7,Chain,CH-0234 Chain,,,0b8e9e84-68b8-e911-a835-000d3a28963a,"20,24","20,24",Chains,
+,"8,25","8,25",Accessories,,1,4,116,844,,36,Minipump,PU-0452 Minipump,,,8a8e9e84-68b8-e911-a835-000d3a28963a,"19,99","19,99",Pumps,
+,"5,77","5,77",Accessories,,1,4,108,846,,33,Taillight,LT-T990 Taillights - Battery-Powered,,,1d8e9e84-68b8-e911-a835-000d3a28963a,"13,99","13,99",Lights,
+,"3,74","3,74",Accessories,,1,4,112,871,,28,Mountain Bottle Cage,BC-M005 Mountain Bottle Cage,,,eeee987e-68b8-e911-a835-000d3a28963a,"9,99","9,99",Bottles and Cages,
+White,"3,4","3,4",Clothing,,1,3,18,709,,23,Mountain Bike Socks,"SO-B909-M Mountain Bike Socks, M",,,b9ef987e-68b8-e911-a835-000d3a28963a,"9,5","9,5",Socks,
+White,"3,4","3,4",Clothing,,1,3,18,710,,23,Mountain Bike Socks,"SO-B909-L Mountain Bike Socks, L",,,caef987e-68b8-e911-a835-000d3a28963a,"9,5","9,5",Socks,
+Multi,"6,92","6,92",Clothing,,1,3,2,712,,19,Cycling Cap,CA-1098 AWC Logo Cap,,,d0ef987e-68b8-e911-a835-000d3a28963a,"8,99","8,99",Caps,
+,"3,36","3,36",Accessories,,1,4,113,872,,28,Road Bottle Cage,BC-R205 Road Bottle Cage,,,1f8e9e84-68b8-e911-a835-000d3a28963a,"8,99","8,99",Bottles and Cages,
+White,"3,36","3,36",Clothing,,1,3,24,874,,23,Racing Socks,"SO-R809-M Racing Socks, M",,,bbee987e-68b8-e911-a835-000d3a28963a,"8,99","8,99",Socks,
+White,"3,36","3,36",Clothing,,1,3,24,875,,23,Racing Socks,"SO-R809-L Racing Socks, L",,,c7ee987e-68b8-e911-a835-000d3a28963a,"8,99","8,99",Socks,
+,"2,97","2,97",Accessories,,1,4,119,877,,29,Bike Wash,CL-9009 Bike Wash - Dissolver,,,ceee987e-68b8-e911-a835-000d3a28963a,"7,95","7,95",Cleaners,
+,"1,87","1,87",Accessories,,1,4,92,921,,37,Mountain Tire Tube,TT-M928 Mountain Tire Tube,,,19ee987e-68b8-e911-a835-000d3a28963a,"4,99","4,99",Tires and Tubes,
+,"1,87","1,87",Accessories,,1,4,111,870,,28,Water Bottle,WB-H098 Water Bottle - 30 oz.,,,248e9e84-68b8-e911-a835-000d3a28963a,"4,99","4,99",Bottles and Cages,
+,"1,87","1,87",Accessories,,1,4,94,923,,37,Touring Tire Tube,TT-T092 Touring Tire Tube,,,828e9e84-68b8-e911-a835-000d3a28963a,"4,99","4,99",Tires and Tubes,
+,"1,49","1,49",Accessories,,1,4,93,922,,37,Road Tire Tube,TT-R982 Road Tire Tube,,,29ee987e-68b8-e911-a835-000d3a28963a,"3,99","3,99",Tires and Tubes,
+,"0,86","0,86",Accessories,,1,4,114,873,,37,Patch kit,PK-7098 Patch Kit/8 Patches,,,1e8e9e84-68b8-e911-a835-000d3a28963a,"2,29","2,29",Tires and Tubes,
+Silver,"20,57","20,57",Accessories,,1,4,107,880,,32,Hydration Pack,HY-1023-70 Hydration Pack - 70 oz.,,,9bee987e-68b8-e911-a835-000d3a28963a,"54,99","54,99",Hydration Packs,70
+Silver,"747,2","747,2",Components,,1,2,5,739,,12,HL Mountain Frame,"FR-M94S-42 HL Mountain Frame - Silver, 42",,"2,72",e08d9e84-68b8-e911-a835-000d3a28963a,"1364,5","1364,5",Mountain Frames,42
+Silver,"747,2","747,2",Components,,1,2,5,742,,12,HL Mountain Frame,"FR-M94S-46 HL Mountain Frame - Silver, 46",,"2,84",ee8d9e84-68b8-e911-a835-000d3a28963a,"1364,5","1364,5",Mountain Frames,46
+Silver,"747,2","747,2",Components,,1,2,5,748,,12,HL Mountain Frame,"FR-M94S-38 HL Mountain Frame - Silver, 38",,"2,68",f48d9e84-68b8-e911-a835-000d3a28963a,"1364,5","1364,5",Mountain Frames,38
+Silver,"706,81","706,81",Components,,1,2,5,740,,12,HL Mountain Frame,"FR-M94S-44 HL Mountain Frame - Silver, 44",,"2,76",de8d9e84-68b8-e911-a835-000d3a28963a,"1364,5","1364,5",Mountain Frames,44
+Silver,"706,81","706,81",Components,,1,2,5,741,,12,HL Mountain Frame,"FR-M94S-52 HL Mountain Frame - Silver, 48",,"2,8",e58d9e84-68b8-e911-a835-000d3a28963a,"1364,5","1364,5",Mountain Frames,48
+Black,"739,04","739,04",Components,,1,2,5,743,,12,HL Mountain Frame,"FR-M94B-42 HL Mountain Frame - Black, 42",,"2,72",ad8d9e84-68b8-e911-a835-000d3a28963a,"1349,6","1349,6",Mountain Frames,42
+Black,"739,04","739,04",Components,,1,2,5,746,,12,HL Mountain Frame,"FR-M94B-46 HL Mountain Frame - Black, 46",,"2,84",b88d9e84-68b8-e911-a835-000d3a28963a,"1349,6","1349,6",Mountain Frames,46
+Black,"739,04","739,04",Components,,1,2,5,747,,12,HL Mountain Frame,"FR-M94B-38 HL Mountain Frame - Black, 38",,"2,68",c28d9e84-68b8-e911-a835-000d3a28963a,"1349,6","1349,6",Mountain Frames,38
+Black,"699,09","699,09",Components,,1,2,5,744,,12,HL Mountain Frame,"FR-M94B-44 HL Mountain Frame - Black, 44",,"2,76",b28d9e84-68b8-e911-a835-000d3a28963a,"1349,6","1349,6",Mountain Frames,44
+Black,"699,09","699,09",Components,,1,2,5,745,,12,HL Mountain Frame,"FR-M94B-48 HL Mountain Frame - Black, 48",,"2,8",b98d9e84-68b8-e911-a835-000d3a28963a,"1349,6","1349,6",Mountain Frames,48
+Black,"158,53","158,53",Components,,1,2,78,828,,17,HL Road Rear Wheel,RW-R820 HL Road Rear Wheel,,890,4b8e9e84-68b8-e911-a835-000d3a28963a,"357,06","357,06",Wheels,
+Yellow,"199,85","199,85",Components,,1,2,10,886,,16,LL Touring Frame,"FR-T67Y-62 LL Touring Frame - Yellow, 62",,"3,2",be8d9e84-68b8-e911-a835-000d3a28963a,"333,42","333,42",Touring Frames,62
+Yellow,"199,85","199,85",Components,,1,2,10,899,,16,LL Touring Frame,"FR-T67Y-44 LL Touring Frame - Yellow, 44",,"3,02",cb8d9e84-68b8-e911-a835-000d3a28963a,"333,42","333,42",Touring Frames,44
+Yellow,"199,85","199,85",Components,,1,2,10,900,,16,LL Touring Frame,"FR-T67Y-50 LL Touring Frame - Yellow, 50",,"3,1",ca8d9e84-68b8-e911-a835-000d3a28963a,"333,42","333,42",Touring Frames,50
+Yellow,"199,85","199,85",Components,,1,2,10,901,,16,LL Touring Frame,"FR-T67Y-54 LL Touring Frame - Yellow, 54",,"3,14",d58d9e84-68b8-e911-a835-000d3a28963a,"333,42","333,42",Touring Frames,54
+Yellow,"199,85","199,85",Components,,1,2,10,902,,16,LL Touring Frame,"FR-T67Y-58 LL Touring Frame - Yellow, 58",,"3,16",cf8d9e84-68b8-e911-a835-000d3a28963a,"333,42","333,42",Touring Frames,58
+Black,"146,55","146,55",Components,,1,2,51,820,,17,HL Road Front Wheel,FW-R820 HL Road Front Wheel,,650,588e9e84-68b8-e911-a835-000d3a28963a,"330,06","330,06",Wheels,
+Black,"122,27","122,27",Components,,1,2,77,827,,17,ML Road Rear Wheel,RW-R762 ML Road Rear Wheel,,1000,448e9e84-68b8-e911-a835-000d3a28963a,"275,39","275,39",Wheels,
+Black,"110,28","110,28",Components,,1,2,50,819,,17,ML Road Front Wheel,FW-R762 ML Road Front Wheel,,850,428e9e84-68b8-e911-a835-000d3a28963a,"248,39","248,39",Wheels,
+Silver,"53,93","53,93",Components,,1,2,127,894,,9,Rear Derailleur,RD-2308 Rear Derailleur,,215,108e9e84-68b8-e911-a835-000d3a28963a,"121,46","121,46",Derailleurs,
+Black,"49,98","49,98",Components,,1,2,126,826,,17,LL Road Rear Wheel,RW-R623 LL Road Rear Wheel,,1050,668e9e84-68b8-e911-a835-000d3a28963a,"112,57","112,57",Wheels,
+Black,"37,99","37,99",Components,,1,2,49,818,,17,LL Road Front Wheel,FW-R623 LL Road Front Wheel,,900,3c8e9e84-68b8-e911-a835-000d3a28963a,"85,57","85,57",Wheels,
+Silver/Black,"35,96","35,96",Components,,1,2,64,937,,13,HL Mountain Pedal,PD-M562 HL Mountain Pedal,,185,068e9e84-68b8-e911-a835-000d3a28963a,"80,99","80,99",Pedals,
+Silver/Black,"35,96","35,96",Components,,1,2,70,940,,13,HL Road Pedal,PD-R853 HL Road Pedal,,149,928d9e84-68b8-e911-a835-000d3a28963a,"80,99","80,99",Pedals,
+Silver/Black,"27,57","27,57",Components,,1,2,63,936,,13,ML Mountain Pedal,PD-M340 ML Mountain Pedal,,215,038e9e84-68b8-e911-a835-000d3a28963a,"62,09","62,09",Pedals,
+Silver/Black,"27,57","27,57",Components,,1,2,69,939,,13,ML Road Pedal,PD-R563 ML Road Pedal,,168,9e8d9e84-68b8-e911-a835-000d3a28963a,"62,09","62,09",Pedals,
+Silver/Black,"17,98","17,98",Components,,1,2,62,935,,13,LL Mountain Pedal,PD-M282 LL Mountain Pedal,,218,fb8d9e84-68b8-e911-a835-000d3a28963a,"40,49","40,49",Pedals,
+Silver/Black,"17,98","17,98",Components,,1,2,68,938,,13,LL Road Pedal,PD-R347 LL Road Pedal,,189,8c8d9e84-68b8-e911-a835-000d3a28963a,"40,49","40,49",Pedals,
+Red,"2171,29","2171,29",Bikes,,1,1,25,749,,2,Road-150,"BK-R93R-62 Road-150 Red, 62",,15,468d9e84-68b8-e911-a835-000d3a28963a,"3578,27","3578,27",Road Bikes,62
+Red,"2171,29","2171,29",Bikes,,1,1,25,750,,2,Road-150,"BK-R93R-44 Road-150 Red, 44",,"13,77",3d8d9e84-68b8-e911-a835-000d3a28963a,"3578,27","3578,27",Road Bikes,44
+Red,"2171,29","2171,29",Bikes,,1,1,25,751,,2,Road-150,"BK-R93R-48 Road-150 Red, 48",,"14,13",448d9e84-68b8-e911-a835-000d3a28963a,"3578,27","3578,27",Road Bikes,48
+Red,"2171,29","2171,29",Bikes,,1,1,25,752,,2,Road-150,"BK-R93R-52 Road-150 Red, 52",,"14,42",4e8d9e84-68b8-e911-a835-000d3a28963a,"3578,27","3578,27",Road Bikes,52
+Red,"2171,29","2171,29",Bikes,,1,1,25,753,,2,Road-150,"BK-R93R-56 Road-150 Red, 56",,"14,68",4c8d9e84-68b8-e911-a835-000d3a28963a,"3578,27","3578,27",Road Bikes,56
+Silver,"1912,15","1912,15",Bikes,,1,1,19,771,,1,Mountain-100,"BK-M82S-38 Mountain-100 Silver, 38",,"20,35",688d9e84-68b8-e911-a835-000d3a28963a,"3399,99","3399,99",Mountain Bikes,38
+Silver,"1912,15","1912,15",Bikes,,1,1,19,772,,1,Mountain-100,"BK-M82S-42 Mountain-100 Silver, 42",,"20,77",728d9e84-68b8-e911-a835-000d3a28963a,"3399,99","3399,99",Mountain Bikes,42
+Silver,"1912,15","1912,15",Bikes,,1,1,19,773,,1,Mountain-100,"BK-M82S-44 Mountain-100 Silver, 44",,"21,13",708d9e84-68b8-e911-a835-000d3a28963a,"3399,99","3399,99",Mountain Bikes,44
+Silver,"1912,15","1912,15",Bikes,,1,1,19,774,,1,Mountain-100,"BK-M82S-48 Mountain-100 Silver, 48",,"21,42",778d9e84-68b8-e911-a835-000d3a28963a,"3399,99","3399,99",Mountain Bikes,48
+Black,"1898,09","1898,09",Bikes,,1,1,19,775,,1,Mountain-100,"BK-M82B-38 Mountain-100 Black, 38",,"20,35",258d9e84-68b8-e911-a835-000d3a28963a,"3374,99","3374,99",Mountain Bikes,38
+Black,"1898,09","1898,09",Bikes,,1,1,19,776,,1,Mountain-100,"BK-M82B-42 Mountain-100 Black, 42",,"20,77",2b8d9e84-68b8-e911-a835-000d3a28963a,"3374,99","3374,99",Mountain Bikes,42
+Black,"1898,09","1898,09",Bikes,,1,1,19,777,,1,Mountain-100,"BK-M82B-44 Mountain-100 Black, 44",,"21,13",3b8d9e84-68b8-e911-a835-000d3a28963a,"3374,99","3374,99",Mountain Bikes,44
+Black,"1898,09","1898,09",Bikes,,1,1,19,778,,1,Mountain-100,"BK-M82B-48 Mountain-100 Black, 48",,"21,42",358d9e84-68b8-e911-a835-000d3a28963a,"3374,99","3374,99",Mountain Bikes,48
+Black,"1554,95","1554,95",Bikes,,1,1,26,793,,2,Road-250,"BK-R89B-44 Road-250 Black, 44",,"14,77",978e9e84-68b8-e911-a835-000d3a28963a,"2443,35","2443,35",Road Bikes,44
+Black,"1554,95","1554,95",Bikes,,1,1,26,794,,2,Road-250,"BK-R89B-48 Road-250 Black, 48",,"15,13",998e9e84-68b8-e911-a835-000d3a28963a,"2443,35","2443,35",Road Bikes,48
+Black,"1554,95","1554,95",Bikes,,1,1,26,795,,2,Road-250,"BK-R89B-52 Road-250 Black, 52",,"15,42",a18e9e84-68b8-e911-a835-000d3a28963a,"2443,35","2443,35",Road Bikes,52
+Black,"1554,95","1554,95",Bikes,,1,1,26,796,,2,Road-250,"BK-R89B-58 Road-250 Black, 58",,"15,68",9c8e9e84-68b8-e911-a835-000d3a28963a,"2443,35","2443,35",Road Bikes,58
+Red,"1554,95","1554,95",Bikes,,1,1,26,792,,2,Road-250,"BK-R89R-58 Road-250 Red, 58",,"15,79",b28e9e84-68b8-e911-a835-000d3a28963a,"2443,35","2443,35",Road Bikes,58
+Red,"1518,79","1518,79",Bikes,,1,1,26,789,,2,Road-250,"BK-R89R-44 Road-250 Red, 44",,"14,77",ae8e9e84-68b8-e911-a835-000d3a28963a,"2443,35","2443,35",Road Bikes,44
+Red,"1518,79","1518,79",Bikes,,1,1,26,790,,2,Road-250,"BK-R89R-48 Road-250 Red, 48",,"15,13",a78e9e84-68b8-e911-a835-000d3a28963a,"2443,35","2443,35",Road Bikes,48
+Red,"1518,79","1518,79",Bikes,,1,1,26,791,,2,Road-250,"BK-R89R-52 Road-250 Red, 52",,"15,42",b38e9e84-68b8-e911-a835-000d3a28963a,"2443,35","2443,35",Road Bikes,52
+Blue,"1481,94","1481,94",Bikes,,1,1,34,966,,3,Touring-1000,"BK-T79U-46 Touring-1000 Blue, 46",,"25,13",918c9e84-68b8-e911-a835-000d3a28963a,"2384,07","2384,07",Touring Bikes,46
+Blue,"1481,94","1481,94",Bikes,,1,1,34,967,,3,Touring-1000,"BK-T79U-50 Touring-1000 Blue, 50",,"25,42",888c9e84-68b8-e911-a835-000d3a28963a,"2384,07","2384,07",Touring Bikes,50
+Blue,"1481,94","1481,94",Bikes,,1,1,34,968,,3,Touring-1000,"BK-T79U-54 Touring-1000 Blue, 54",,"25,68",9b8c9e84-68b8-e911-a835-000d3a28963a,"2384,07","2384,07",Touring Bikes,54
+Blue,"1481,94","1481,94",Bikes,,1,1,34,969,,3,Touring-1000,"BK-T79U-60 Touring-1000 Blue, 60",,"25,9",9e8c9e84-68b8-e911-a835-000d3a28963a,"2384,07","2384,07",Touring Bikes,60
+Yellow,"1481,94","1481,94",Bikes,,1,1,34,954,,3,Touring-1000,"BK-T79Y-46 Touring-1000 Yellow, 46",,"25,13",b58c9e84-68b8-e911-a835-000d3a28963a,"2384,07","2384,07",Touring Bikes,46
+Yellow,"1481,94","1481,94",Bikes,,1,1,34,955,,3,Touring-1000,"BK-T79Y-50 Touring-1000 Yellow, 50",,"25,42",bb8c9e84-68b8-e911-a835-000d3a28963a,"2384,07","2384,07",Touring Bikes,50
+Yellow,"1481,94","1481,94",Bikes,,1,1,34,956,,3,Touring-1000,"BK-T79Y-54 Touring-1000 Yellow, 54",,"25,68",b88c9e84-68b8-e911-a835-000d3a28963a,"2384,07","2384,07",Touring Bikes,54
+Yellow,"1481,94","1481,94",Bikes,,1,1,34,957,,3,Touring-1000,"BK-T79Y-60 Touring-1000 Yellow, 60",,"25,9",d08c9e84-68b8-e911-a835-000d3a28963a,"2384,07","2384,07",Touring Bikes,60
+Silver,"1265,62","1265,62",Bikes,,1,1,20,779,,1,Mountain-200,"BK-M68S-38 Mountain-200 Silver, 38",,"23,35",658c9e84-68b8-e911-a835-000d3a28963a,"2319,99","2319,99",Mountain Bikes,38
+Silver,"1265,62","1265,62",Bikes,,1,1,20,780,,1,Mountain-200,"BK-M68S-42 Mountain-200 Silver, 42",,"23,77",7d8c9e84-68b8-e911-a835-000d3a28963a,"2319,99","2319,99",Mountain Bikes,42
+Silver,"1265,62","1265,62",Bikes,,1,1,20,781,,1,Mountain-200,"BK-M68S-46 Mountain-200 Silver, 46",,"24,13",708c9e84-68b8-e911-a835-000d3a28963a,"2319,99","2319,99",Mountain Bikes,46
+Black,"1251,98","1251,98",Bikes,,1,1,20,782,,1,Mountain-200,"BK-M68B-38 Mountain-200 Black, 38",,"23,35",448c9e84-68b8-e911-a835-000d3a28963a,"2294,99","2294,99",Mountain Bikes,38
+Black,"1251,98","1251,98",Bikes,,1,1,20,783,,1,Mountain-200,"BK-M68B-42 Mountain-200 Black, 42",,"23,77",3b8c9e84-68b8-e911-a835-000d3a28963a,"2294,99","2294,99",Mountain Bikes,42
+Black,"1251,98","1251,98",Bikes,,1,1,20,784,,1,Mountain-200,"BK-M68B-46 Mountain-200 Black, 46",,"24,13",548c9e84-68b8-e911-a835-000d3a28963a,"2294,99","2294,99",Mountain Bikes,46
+Yellow,"1082,51","1082,51",Bikes,,1,1,27,973,,2,Road-350-W,"BK-R79Y-40 Road-350-W Yellow, 40",,"15,35",118d9e84-68b8-e911-a835-000d3a28963a,"1700,99","1700,99",Road Bikes,40
+Yellow,"1082,51","1082,51",Bikes,,1,1,27,974,,2,Road-350-W,"BK-R79Y-42 Road-350-W Yellow, 42",,"15,77",f78c9e84-68b8-e911-a835-000d3a28963a,"1700,99","1700,99",Road Bikes,42
+Yellow,"1082,51","1082,51",Bikes,,1,1,27,975,,2,Road-350-W,"BK-R79Y-44 Road-350-W Yellow, 44",,"16,13",1a8d9e84-68b8-e911-a835-000d3a28963a,"1700,99","1700,99",Road Bikes,44
+Yellow,"1082,51","1082,51",Bikes,,1,1,27,976,,2,Road-350-W,"BK-R79Y-48 Road-350-W Yellow, 48",,"16,42",fd8c9e84-68b8-e911-a835-000d3a28963a,"1700,99","1700,99",Road Bikes,48
+Red,"884,71","884,71",Bikes,,1,1,28,754,,2,Road-450,"BK-R68R-58 Road-450 Red, 58",,"17,79",ff8c9e84-68b8-e911-a835-000d3a28963a,"1457,99","1457,99",Road Bikes,58
+Red,"884,71","884,71",Bikes,,1,1,28,755,,2,Road-450,"BK-R68R-60 Road-450 Red, 60",,"17,9",e68c9e84-68b8-e911-a835-000d3a28963a,"1457,99","1457,99",Road Bikes,60
+Red,"884,71","884,71",Bikes,,1,1,28,756,,2,Road-450,"BK-R68R-44 Road-450 Red, 44",,"16,77",ec8c9e84-68b8-e911-a835-000d3a28963a,"1457,99","1457,99",Road Bikes,44
+Red,"884,71","884,71",Bikes,,1,1,28,757,,2,Road-450,"BK-R68R-48 Road-450 Red, 48",,"17,13",078d9e84-68b8-e911-a835-000d3a28963a,"1457,99","1457,99",Road Bikes,48
+Red,"884,71","884,71",Bikes,,1,1,28,758,,2,Road-450,"BK-R68R-52 Road-450 Red, 52",,"17,42",f18c9e84-68b8-e911-a835-000d3a28963a,"1457,99","1457,99",Road Bikes,52
+Blue,"755,15","755,15",Bikes,,1,1,35,953,,3,Touring-2000,"BK-T44U-60 Touring-2000 Blue, 60",,"27,9",848c9e84-68b8-e911-a835-000d3a28963a,"1214,85","1214,85",Touring Bikes,60
+Blue,"755,15","755,15",Bikes,,1,1,35,970,,3,Touring-2000,"BK-T44U-46 Touring-2000 Blue, 46",,"27,13",a38c9e84-68b8-e911-a835-000d3a28963a,"1214,85","1214,85",Touring Bikes,46
+Blue,"755,15","755,15",Bikes,,1,1,35,971,,3,Touring-2000,"BK-T44U-50 Touring-2000 Blue, 50",,"27,42",a88c9e84-68b8-e911-a835-000d3a28963a,"1214,85","1214,85",Touring Bikes,50
+Blue,"755,15","755,15",Bikes,,1,1,35,972,,3,Touring-2000,"BK-T44U-54 Touring-2000 Blue, 54",,"27,68",ac8c9e84-68b8-e911-a835-000d3a28963a,"1214,85","1214,85",Touring Bikes,54
+Yellow,"713,08","713,08",Bikes,,1,1,29,797,,2,Road-550-W,"BK-R64Y-38 Road-550-W Yellow, 38",,"17,35",758d9e84-68b8-e911-a835-000d3a28963a,"1120,49","1120,49",Road Bikes,38
+Yellow,"713,08","713,08",Bikes,,1,1,29,798,,2,Road-550-W,"BK-R64Y-40 Road-550-W Yellow, 40",,"17,77",828d9e84-68b8-e911-a835-000d3a28963a,"1120,49","1120,49",Road Bikes,40
+Yellow,"713,08","713,08",Bikes,,1,1,29,799,,2,Road-550-W,"BK-R64Y-42 Road-550-W Yellow, 42",,"18,13",818d9e84-68b8-e911-a835-000d3a28963a,"1120,49","1120,49",Road Bikes,42
+Yellow,"713,08","713,08",Bikes,,1,1,29,800,,2,Road-550-W,"BK-R64Y-44 Road-550-W Yellow, 44",,"18,42",8d8d9e84-68b8-e911-a835-000d3a28963a,"1120,49","1120,49",Road Bikes,44
+Yellow,"713,08","713,08",Bikes,,1,1,29,801,,2,Road-550-W,"BK-R64Y-48 Road-550-W Yellow, 48",,"18,68",948d9e84-68b8-e911-a835-000d3a28963a,"1120,49","1120,49",Road Bikes,48
+Black,"598,44","598,44",Bikes,,1,1,21,785,,1,Mountain-300,"BK-M47B-38 Mountain-300 Black, 38",,"25,35",478c9e84-68b8-e911-a835-000d3a28963a,"1079,99","1079,99",Mountain Bikes,38
+Black,"598,44","598,44",Bikes,,1,1,21,786,,1,Mountain-300,"BK-M47B-40 Mountain-300 Black, 40",,"25,77",5d8c9e84-68b8-e911-a835-000d3a28963a,"1079,99","1079,99",Mountain Bikes,40
+Black,"598,44","598,44",Bikes,,1,1,21,787,,1,Mountain-300,"BK-M47B-44 Mountain-300 Black, 44",,"26,13",518c9e84-68b8-e911-a835-000d3a28963a,"1079,99","1079,99",Mountain Bikes,44
+Black,"598,44","598,44",Bikes,,1,1,21,788,,1,Mountain-300,"BK-M47B-48 Mountain-300 Black, 48",,"26,42",688c9e84-68b8-e911-a835-000d3a28963a,"1079,99","1079,99",Mountain Bikes,48
+Black,"486,71","486,71",Bikes,,1,1,30,765,,2,Road-650,"BK-R50B-58 Road-650 Black, 58",,"19,79",038d9e84-68b8-e911-a835-000d3a28963a,"782,99","782,99",Road Bikes,58
+Black,"486,71","486,71",Bikes,,1,1,30,766,,2,Road-650,"BK-R50B-60 Road-650 Black, 60",,"19,9",228d9e84-68b8-e911-a835-000d3a28963a,"782,99","782,99",Road Bikes,60
+Black,"486,71","486,71",Bikes,,1,1,30,767,,2,Road-650,"BK-R50B-62 Road-650 Black, 62",,20,108d9e84-68b8-e911-a835-000d3a28963a,"782,99","782,99",Road Bikes,62
+Black,"486,71","486,71",Bikes,,1,1,30,768,,2,Road-650,"BK-R50B-44 Road-650 Black, 44",,"18,77",278d9e84-68b8-e911-a835-000d3a28963a,"782,99","782,99",Road Bikes,44
+Black,"486,71","486,71",Bikes,,1,1,30,769,,2,Road-650,"BK-R50B-48 Road-650 Black, 48",,"19,13",1c8d9e84-68b8-e911-a835-000d3a28963a,"782,99","782,99",Road Bikes,48
+Black,"486,71","486,71",Bikes,,1,1,30,770,,2,Road-650,"BK-R50B-52 Road-650 Black, 52",,"19,42",328d9e84-68b8-e911-a835-000d3a28963a,"782,99","782,99",Road Bikes,52
+Red,"486,71","486,71",Bikes,,1,1,30,759,,2,Road-650,"BK-R50R-58 Road-650 Red, 58",,"19,79",568d9e84-68b8-e911-a835-000d3a28963a,"782,99","782,99",Road Bikes,58
+Red,"486,71","486,71",Bikes,,1,1,30,760,,2,Road-650,"BK-R50R-60 Road-650 Red, 60",,"19,9",508d9e84-68b8-e911-a835-000d3a28963a,"782,99","782,99",Road Bikes,60
+Red,"486,71","486,71",Bikes,,1,1,30,761,,2,Road-650,"BK-R50R-62 Road-650 Red, 62",,20,588d9e84-68b8-e911-a835-000d3a28963a,"782,99","782,99",Road Bikes,62
+Red,"486,71","486,71",Bikes,,1,1,30,762,,2,Road-650,"BK-R50R-44 Road-650 Red, 44",,"18,77",628d9e84-68b8-e911-a835-000d3a28963a,"782,99","782,99",Road Bikes,44
+Red,"486,71","486,71",Bikes,,1,1,30,763,,2,Road-650,"BK-R50R-48 Road-650 Red, 48",,"19,13",608d9e84-68b8-e911-a835-000d3a28963a,"782,99","782,99",Road Bikes,48
+Red,"486,71","486,71",Bikes,,1,1,30,764,,2,Road-650,"BK-R50R-52 Road-650 Red, 52",,"19,42",698d9e84-68b8-e911-a835-000d3a28963a,"782,99","782,99",Road Bikes,52
+Silver,"419,78","419,78",Bikes,,1,1,22,980,,1,Mountain-400-W,"BK-M38S-38 Mountain-400-W Silver, 38",,"26,35",588c9e84-68b8-e911-a835-000d3a28963a,"769,49","769,49",Mountain Bikes,38
+Silver,"419,78","419,78",Bikes,,1,1,22,981,,1,Mountain-400-W,"BK-M38S-40 Mountain-400-W Silver, 40",,"26,77",728c9e84-68b8-e911-a835-000d3a28963a,"769,49","769,49",Mountain Bikes,40
+Silver,"419,78","419,78",Bikes,,1,1,22,982,,1,Mountain-400-W,"BK-M38S-42 Mountain-400-W Silver, 42",,"27,13",5f8c9e84-68b8-e911-a835-000d3a28963a,"769,49","769,49",Mountain Bikes,42
+Silver,"419,78","419,78",Bikes,,1,1,22,983,,1,Mountain-400-W,"BK-M38S-46 Mountain-400-W Silver, 46",,"27,42",778c9e84-68b8-e911-a835-000d3a28963a,"769,49","769,49",Mountain Bikes,46
+Blue,"461,44","461,44",Bikes,,1,1,36,958,,3,Touring-3000,"BK-T18U-54 Touring-3000 Blue, 54",,"29,68",758c9e84-68b8-e911-a835-000d3a28963a,"742,35","742,35",Touring Bikes,54
+Blue,"461,44","461,44",Bikes,,1,1,36,959,,3,Touring-3000,"BK-T18U-58 Touring-3000 Blue, 58",,"29,9",8d8c9e84-68b8-e911-a835-000d3a28963a,"742,35","742,35",Touring Bikes,58
+Blue,"461,44","461,44",Bikes,,1,1,36,960,,3,Touring-3000,"BK-T18U-62 Touring-3000 Blue, 62",,30,7f8c9e84-68b8-e911-a835-000d3a28963a,"742,35","742,35",Touring Bikes,62
+Blue,"461,44","461,44",Bikes,,1,1,36,978,,3,Touring-3000,"BK-T18U-44 Touring-3000 Blue, 44",,"28,77",b38c9e84-68b8-e911-a835-000d3a28963a,"742,35","742,35",Touring Bikes,44
+Blue,"461,44","461,44",Bikes,,1,1,36,979,,3,Touring-3000,"BK-T18U-50 Touring-3000 Blue, 50",,"29,13",8f8c9e84-68b8-e911-a835-000d3a28963a,"742,35","742,35",Touring Bikes,50
+Yellow,"461,44","461,44",Bikes,,1,1,36,961,,3,Touring-3000,"BK-T18Y-44 Touring-3000 Yellow, 44",,"28,77",d98c9e84-68b8-e911-a835-000d3a28963a,"742,35","742,35",Touring Bikes,44
+Yellow,"461,44","461,44",Bikes,,1,1,36,962,,3,Touring-3000,"BK-T18Y-50 Touring-3000 Yellow, 50",,"29,13",c58c9e84-68b8-e911-a835-000d3a28963a,"742,35","742,35",Touring Bikes,50
+Yellow,"461,44","461,44",Bikes,,1,1,36,963,,3,Touring-3000,"BK-T18Y-54 Touring-3000 Yellow, 54",,"29,42",e38c9e84-68b8-e911-a835-000d3a28963a,"742,35","742,35",Touring Bikes,54
+Yellow,"461,44","461,44",Bikes,,1,1,36,964,,3,Touring-3000,"BK-T18Y-58 Touring-3000 Yellow, 58",,"29,79",ce8c9e84-68b8-e911-a835-000d3a28963a,"742,35","742,35",Touring Bikes,58
+Yellow,"461,44","461,44",Bikes,,1,1,36,965,,3,Touring-3000,"BK-T18Y-62 Touring-3000 Yellow, 62",,30,ee8c9e84-68b8-e911-a835-000d3a28963a,"742,35","742,35",Touring Bikes,62
+Black,"343,65","343,65",Bikes,,1,1,31,977,,2,Road-750,"BK-R19B-58 Road-750 Black, 58",,"20,79",f28c9e84-68b8-e911-a835-000d3a28963a,"539,99","539,99",Road Bikes,58
+Black,"343,65","343,65",Bikes,,1,1,31,997,,2,Road-750,"BK-R19B-44 Road-750 Black, 44",,"19,77",d28c9e84-68b8-e911-a835-000d3a28963a,"539,99","539,99",Road Bikes,44
+Black,"343,65","343,65",Bikes,,1,1,31,998,,2,Road-750,"BK-R19B-48 Road-750 Black, 48",,"20,13",fa8c9e84-68b8-e911-a835-000d3a28963a,"539,99","539,99",Road Bikes,48
+Black,"343,65","343,65",Bikes,,1,1,31,999,,2,Road-750,"BK-R19B-52 Road-750 Black, 52",,"20,42",df8c9e84-68b8-e911-a835-000d3a28963a,"539,99","539,99",Road Bikes,52
+Black,"1059,31","1059,31",Components,,1,2,6,680,,14,HL Road Frame,"FR-R92B-58 HL Road Frame - Black, 58",,"2,24",dfef987e-68b8-e911-a835-000d3a28963a,"1431,5","1431,5",Road Frames,58
+Red,"1059,31","1059,31",Components,,1,2,6,706,,14,HL Road Frame,"FR-R92R-58 HL Road Frame - Red, 58",,"2,24",e3ef987e-68b8-e911-a835-000d3a28963a,"1431,5","1431,5",Road Frames,58
+Black,"868,63","868,63",Components,,1,2,6,837,,14,HL Road Frame,"FR-R92B-62 HL Road Frame - Black, 62",,"2,3",22ef987e-68b8-e911-a835-000d3a28963a,"1431,5","1431,5",Road Frames,62
+Black,"868,63","868,63",Components,,1,2,6,838,,14,HL Road Frame,"FR-R92B-44 HL Road Frame - Black, 44",,"2,12",2bef987e-68b8-e911-a835-000d3a28963a,"1431,5","1431,5",Road Frames,44
+Black,"868,63","868,63",Components,,1,2,6,839,,14,HL Road Frame,"FR-R92B-48 HL Road Frame - Black, 48",,"2,16",29ef987e-68b8-e911-a835-000d3a28963a,"1431,5","1431,5",Road Frames,48
+Black,"868,63","868,63",Components,,1,2,6,840,,14,HL Road Frame,"FR-R92B-52 HL Road Frame - Black, 52",,"2,2",04ef987e-68b8-e911-a835-000d3a28963a,"1431,5","1431,5",Road Frames,52
+Red,"868,63","868,63",Components,,1,2,6,717,,14,HL Road Frame,"FR-R92R-62 HL Road Frame - Red, 62",,"2,3",a8ef987e-68b8-e911-a835-000d3a28963a,"1431,5","1431,5",Road Frames,62
+Red,"868,63","868,63",Components,,1,2,6,718,,14,HL Road Frame,"FR-R92R-44 HL Road Frame - Red, 44",,"2,12",a3ef987e-68b8-e911-a835-000d3a28963a,"1431,5","1431,5",Road Frames,44
+Red,"868,63","868,63",Components,,1,2,6,719,,14,HL Road Frame,"FR-R92R-48 HL Road Frame - Red, 48",,"2,16",a7ef987e-68b8-e911-a835-000d3a28963a,"1431,5","1431,5",Road Frames,48
+Red,"868,63","868,63",Components,,1,2,6,720,,14,HL Road Frame,"FR-R92R-52 HL Road Frame - Red, 52",,"2,2",b2ef987e-68b8-e911-a835-000d3a28963a,"1431,5","1431,5",Road Frames,52
+Red,"868,63","868,63",Components,,1,2,6,721,,14,HL Road Frame,"FR-R92R-56 HL Road Frame - Red, 56",,"2,24",aaef987e-68b8-e911-a835-000d3a28963a,"1431,5","1431,5",Road Frames,56
+Blue,"601,74","601,74",Components,,1,2,7,890,,16,HL Touring Frame,"FR-T98U-46 HL Touring Frame - Blue, 46",,"2,96",bfee987e-68b8-e911-a835-000d3a28963a,"1003,91","1003,91",Touring Frames,46
+Blue,"601,74","601,74",Components,,1,2,7,891,,16,HL Touring Frame,"FR-T98U-50 HL Touring Frame - Blue, 50",,3,88ee987e-68b8-e911-a835-000d3a28963a,"1003,91","1003,91",Touring Frames,50
+Blue,"601,74","601,74",Components,,1,2,7,892,,16,HL Touring Frame,"FR-T98U-54 HL Touring Frame - Blue, 54",,"3,04",93ee987e-68b8-e911-a835-000d3a28963a,"1003,91","1003,91",Touring Frames,54
+Blue,"601,74","601,74",Components,,1,2,7,893,,16,HL Touring Frame,"FR-T98U-60 HL Touring Frame - Blue, 60",,"3,08",8bee987e-68b8-e911-a835-000d3a28963a,"1003,91","1003,91",Touring Frames,60
+Yellow,"601,74","601,74",Components,,1,2,7,885,,16,HL Touring Frame,"FR-T98Y-60 HL Touring Frame - Yellow, 60",,"3,08",abee987e-68b8-e911-a835-000d3a28963a,"1003,91","1003,91",Touring Frames,60
+Yellow,"601,74","601,74",Components,,1,2,7,887,,16,HL Touring Frame,"FR-T98Y-46 HL Touring Frame - Yellow, 46",,"2,96",a3ee987e-68b8-e911-a835-000d3a28963a,"1003,91","1003,91",Touring Frames,46
+Yellow,"601,74","601,74",Components,,1,2,7,888,,16,HL Touring Frame,"FR-T98Y-50 HL Touring Frame - Yellow, 50",,3,b4ee987e-68b8-e911-a835-000d3a28963a,"1003,91","1003,91",Touring Frames,50
+Yellow,"601,74","601,74",Components,,1,2,7,889,,16,HL Touring Frame,"FR-T98Y-54 HL Touring Frame - Yellow, 54",,"3,04",aeee987e-68b8-e911-a835-000d3a28963a,"1003,91","1003,91",Touring Frames,54
+Yellow,"360,94","360,94",Components,,1,2,17,822,,14,ML Road Frame-W,"FR-R72Y-38 ML Road Frame-W - Yellow, 38",,"2,18",32ef987e-68b8-e911-a835-000d3a28963a,"594,83","594,83",Road Frames,38
+Yellow,"360,94","360,94",Components,,1,2,17,833,,14,ML Road Frame-W,"FR-R72Y-40 ML Road Frame-W - Yellow, 40",,"2,22",47ef987e-68b8-e911-a835-000d3a28963a,"594,83","594,83",Road Frames,40
+Yellow,"360,94","360,94",Components,,1,2,17,834,,14,ML Road Frame-W,"FR-R72Y-42 ML Road Frame-W - Yellow, 42",,"2,26",1aef987e-68b8-e911-a835-000d3a28963a,"594,83","594,83",Road Frames,42
+Yellow,"360,94","360,94",Components,,1,2,17,835,,14,ML Road Frame-W,"FR-R72Y-44 ML Road Frame-W - Yellow, 44",,"2,3",17ef987e-68b8-e911-a835-000d3a28963a,"594,83","594,83",Road Frames,44
+Yellow,"360,94","360,94",Components,,1,2,17,836,,14,ML Road Frame-W,"FR-R72Y-48 ML Road Frame-W - Yellow, 48",,"2,34",23ef987e-68b8-e911-a835-000d3a28963a,"594,83","594,83",Road Frames,48
+Red,"352,14","352,14",Components,,1,2,16,731,,14,ML Road Frame,"FR-R72R-44 ML Road Frame - Red, 44",,"2,22",86ef987e-68b8-e911-a835-000d3a28963a,"594,83","594,83",Road Frames,44
+Red,"352,14","352,14",Components,,1,2,16,732,,14,ML Road Frame,"FR-R72R-48 ML Road Frame - Red, 48",,"2,26",7fef987e-68b8-e911-a835-000d3a28963a,"594,83","594,83",Road Frames,48
+Red,"352,14","352,14",Components,,1,2,16,733,,14,ML Road Frame,"FR-R72R-52 ML Road Frame - Red, 52",,"2,3",90ef987e-68b8-e911-a835-000d3a28963a,"594,83","594,83",Road Frames,52
+Red,"352,14","352,14",Components,,1,2,16,734,,14,ML Road Frame,"FR-R72R-58 ML Road Frame - Red, 58",,"2,36",83ef987e-68b8-e911-a835-000d3a28963a,"594,83","594,83",Road Frames,58
+Red,"352,14","352,14",Components,,1,2,16,735,,14,ML Road Frame,"FR-R72R-60 ML Road Frame - Red, 60",,"2,38",66ef987e-68b8-e911-a835-000d3a28963a,"594,83","594,83",Road Frames,60
+Black,"179,82","179,82",Components,,1,2,101,951,,8,HL Crankset,CS-9183 HL Crankset,,575,d7ed987e-68b8-e911-a835-000d3a28963a,"404,99","404,99",Cranksets,
+Silver,"199,38","199,38",Components,,1,2,15,904,,12,ML Mountain Frame-W,"FR-M63S-40 ML Mountain Frame-W - Silver, 40",,"2,77",77ee987e-68b8-e911-a835-000d3a28963a,"364,09","364,09",Mountain Frames,40
+Silver,"199,38","199,38",Components,,1,2,15,905,,12,ML Mountain Frame-W,"FR-M63S-42 ML Mountain Frame-W - Silver, 42",,"2,81",81ee987e-68b8-e911-a835-000d3a28963a,"364,09","364,09",Mountain Frames,42
+Silver,"199,38","199,38",Components,,1,2,15,906,,12,ML Mountain Frame-W,"FR-M63S-46 ML Mountain Frame-W - Silver, 46",,"2,85",83ee987e-68b8-e911-a835-000d3a28963a,"364,09","364,09",Mountain Frames,46
+Silver,"199,38","199,38",Components,,1,2,15,942,,12,ML Mountain Frame-W,"FR-M63S-38 ML Mountain Frame-W - Silver, 38",,"2,73",22ee987e-68b8-e911-a835-000d3a28963a,"364,09","364,09",Mountain Frames,38
+Black,"185,82","185,82",Components,,1,2,14,830,,12,ML Mountain Frame,"FR-M63B-40 ML Mountain Frame - Black, 40",,"2,77",37ef987e-68b8-e911-a835-000d3a28963a,"348,76","348,76",Mountain Frames,40
+Black,"185,82","185,82",Components,,1,2,14,831,,12,ML Mountain Frame,"FR-M63B-44 ML Mountain Frame - Black, 44",,"2,81",3aef987e-68b8-e911-a835-000d3a28963a,"348,76","348,76",Mountain Frames,44
+Black,"185,82","185,82",Components,,1,2,14,832,,12,ML Mountain Frame,"FR-M63B-48 ML Mountain Frame - Black, 48",,"2,85",43ef987e-68b8-e911-a835-000d3a28963a,"348,76","348,76",Mountain Frames,48
+Black,"185,82","185,82",Components,,1,2,15,814,,12,ML Mountain Frame-W,"FR-M63B-38 ML Mountain Frame - Black, 38",,"2,73",33ef987e-68b8-e911-a835-000d3a28963a,"348,76","348,76",Mountain Frames,38
+Black,"204,63","204,63",Components,,1,2,9,722,,14,LL Road Frame,"FR-R38B-58 LL Road Frame - Black, 58",,"2,46",b8ef987e-68b8-e911-a835-000d3a28963a,"337,22","337,22",Road Frames,58
+Black,"204,63","204,63",Components,,1,2,9,723,,14,LL Road Frame,"FR-R38B-60 LL Road Frame - Black, 60",,"2,48",94ef987e-68b8-e911-a835-000d3a28963a,"337,22","337,22",Road Frames,60
+Black,"204,63","204,63",Components,,1,2,9,724,,14,LL Road Frame,"FR-R38B-62 LL Road Frame - Black, 62",,"2,5",89ef987e-68b8-e911-a835-000d3a28963a,"337,22","337,22",Road Frames,62
+Black,"204,63","204,63",Components,,1,2,9,736,,14,LL Road Frame,"FR-R38B-44 LL Road Frame - Black, 44",,"2,32",62ef987e-68b8-e911-a835-000d3a28963a,"337,22","337,22",Road Frames,44
+Black,"204,63","204,63",Components,,1,2,9,737,,14,LL Road Frame,"FR-R38B-48 LL Road Frame - Black, 48",,"2,36",6fef987e-68b8-e911-a835-000d3a28963a,"337,22","337,22",Road Frames,48
+Black,"204,63","204,63",Components,,1,2,9,738,,14,LL Road Frame,"FR-R38B-52 LL Road Frame - Black, 52",,"2,4",69ef987e-68b8-e911-a835-000d3a28963a,"337,22","337,22",Road Frames,52
+Red,"187,16","187,16",Components,,1,2,9,725,,14,LL Road Frame,"FR-R38R-44 LL Road Frame - Red, 44",,"2,32",9def987e-68b8-e911-a835-000d3a28963a,"337,22","337,22",Road Frames,44
+Red,"187,16","187,16",Components,,1,2,9,726,,14,LL Road Frame,"FR-R38R-48 LL Road Frame - Red, 48",,"2,36",91ef987e-68b8-e911-a835-000d3a28963a,"337,22","337,22",Road Frames,48
+Red,"187,16","187,16",Components,,1,2,9,727,,14,LL Road Frame,"FR-R38R-52 LL Road Frame - Red, 52",,"2,4",a6ef987e-68b8-e911-a835-000d3a28963a,"337,22","337,22",Road Frames,52
+Red,"187,16","187,16",Components,,1,2,9,728,,14,LL Road Frame,"FR-R38R-58 LL Road Frame - Red, 58",,"2,46",95ef987e-68b8-e911-a835-000d3a28963a,"337,22","337,22",Road Frames,58
+Red,"187,16","187,16",Components,,1,2,9,729,,14,LL Road Frame,"FR-R38R-60 LL Road Frame - Red, 60",,"2,48",82ef987e-68b8-e911-a835-000d3a28963a,"337,22","337,22",Road Frames,60
+Red,"187,16","187,16",Components,,1,2,9,730,,14,LL Road Frame,"FR-R38R-62 LL Road Frame - Red, 62",,"2,5",72ef987e-68b8-e911-a835-000d3a28963a,"337,22","337,22",Road Frames,62
+Blue,"199,85","199,85",Components,,1,2,10,895,,16,LL Touring Frame,"FR-T67U-50 LL Touring Frame - Blue, 50",,"3,1",99ee987e-68b8-e911-a835-000d3a28963a,"333,42","333,42",Touring Frames,50
+Blue,"199,85","199,85",Components,,1,2,10,896,,16,LL Touring Frame,"FR-T67U-54 LL Touring Frame - Blue, 54",,"3,14",95ee987e-68b8-e911-a835-000d3a28963a,"333,42","333,42",Touring Frames,54
+Blue,"199,85","199,85",Components,,1,2,10,897,,16,LL Touring Frame,"FR-T67U-58 LL Touring Frame - Blue, 58",,"3,16",a0ee987e-68b8-e911-a835-000d3a28963a,"333,42","333,42",Touring Frames,58
+Blue,"199,85","199,85",Components,,1,2,10,898,,16,LL Touring Frame,"FR-T67U-62 LL Touring Frame - Blue, 62",,"3,2",72ee987e-68b8-e911-a835-000d3a28963a,"333,42","333,42",Touring Frames,62
+Blue,"199,85","199,85",Components,,1,2,10,903,,16,LL Touring Frame,"FR-T67U-44 LL Touring Frame - Blue, 44",,"3,02",78ee987e-68b8-e911-a835-000d3a28963a,"333,42","333,42",Touring Frames,44
+Silver,"144,59","144,59",Components,,1,2,8,917,,12,LL Mountain Frame,"FR-M21S-42 LL Mountain Frame - Silver, 42",,"2,92",4aee987e-68b8-e911-a835-000d3a28963a,"264,05","264,05",Mountain Frames,42
+Silver,"144,59","144,59",Components,,1,2,8,918,,12,LL Mountain Frame,"FR-M21S-44 LL Mountain Frame - Silver, 44",,"2,96",4fee987e-68b8-e911-a835-000d3a28963a,"264,05","264,05",Mountain Frames,44
+Silver,"144,59","144,59",Components,,1,2,8,919,,12,LL Mountain Frame,"FR-M21S-48 LL Mountain Frame - Silver, 48",,3,52ee987e-68b8-e911-a835-000d3a28963a,"264,05","264,05",Mountain Frames,48
+Silver,"144,59","144,59",Components,,1,2,8,920,,12,LL Mountain Frame,"FR-M21S-52 LL Mountain Frame - Silver, 52",,"3,04",55ee987e-68b8-e911-a835-000d3a28963a,"264,05","264,05",Mountain Frames,52
+Silver,"144,59","144,59",Components,,1,2,8,944,,12,LL Mountain Frame,"FR-M21S-40 LL Mountain Frame - Silver, 40",,"2,88",e5ed987e-68b8-e911-a835-000d3a28963a,"264,05","264,05",Mountain Frames,40
+Black,"113,88","113,88",Components,,1,2,100,950,,8,ML Crankset,CS-6583 ML Crankset,,635,bfed987e-68b8-e911-a835-000d3a28963a,"256,49","256,49",Cranksets,
+Black,"136,79","136,79",Components,,1,2,8,924,,12,LL Mountain Frame,"FR-M21B-42 LL Mountain Frame - Black, 42",,"2,92",27ee987e-68b8-e911-a835-000d3a28963a,"249,79","249,79",Mountain Frames,42
+Black,"136,79","136,79",Components,,1,2,8,925,,12,LL Mountain Frame,"FR-M21B-44 LL Mountain Frame - Black, 44",,"2,96",30ee987e-68b8-e911-a835-000d3a28963a,"249,79","249,79",Mountain Frames,44
+Black,"136,79","136,79",Components,,1,2,8,926,,12,LL Mountain Frame,"FR-M21B-48 LL Mountain Frame - Black, 48",,3,38ee987e-68b8-e911-a835-000d3a28963a,"249,79","249,79",Mountain Frames,48
+Black,"136,79","136,79",Components,,1,2,8,927,,12,LL Mountain Frame,"FR-M21B-52 LL Mountain Frame - Black, 52",,"3,04",3cee987e-68b8-e911-a835-000d3a28963a,"249,79","249,79",Mountain Frames,52
+Black,"136,79","136,79",Components,,1,2,8,943,,12,LL Mountain Frame,"FR-M21B-40 LL Mountain Frame - Black, 40",,"2,88",e8ed987e-68b8-e911-a835-000d3a28963a,"249,79","249,79",Mountain Frames,40
+Black,"77,92","77,92",Components,,1,2,99,949,,8,LL Crankset,CS-4759 LL Crankset,,600,d2ed987e-68b8-e911-a835-000d3a28963a,"175,49","175,49",Cranksets,
+,"53,94","53,94",Components,,1,2,97,996,,5,HL Bottom Bracket,BB-9108 HL Bottom Bracket,,170,aced987e-68b8-e911-a835-000d3a28963a,"121,49","121,49",Bottom Brackets,
+Silver,"47,29","47,29",Components,,1,2,102,948,,6,Front Brakes,FB-9873 Front Brakes,,317,fbed987e-68b8-e911-a835-000d3a28963a,"106,5","106,5",Brakes,
+Silver,"47,29","47,29",Components,,1,2,128,907,,6,Rear Brakes,RB-9231 Rear Brakes,,317,87ee987e-68b8-e911-a835-000d3a28963a,"106,5","106,5",Brakes,
+,"44,95","44,95",Components,,1,2,96,995,,5,ML Bottom Bracket,BB-8107 ML Bottom Bracket,,168,b4ed987e-68b8-e911-a835-000d3a28963a,"101,24","101,24",Bottom Brackets,
+Silver,"40,62","40,62",Components,,1,2,103,945,,9,Front Derailleur,FD-2342 Front Derailleur,,88,f0ed987e-68b8-e911-a835-000d3a28963a,"91,49","91,49",Derailleurs,
+,"23,97","23,97",Components,,1,2,95,994,,5,LL Bottom Bracket,BB-7421 LL Bottom Bracket,,223,a6ed987e-68b8-e911-a835-000d3a28963a,"53,99","53,99",Bottom Brackets,
+Silver,"308,22","308,22",Bikes,,1,1,23,984,,1,Mountain-500,"BK-M18S-40 Mountain-500 Silver, 40",,"27,35",cfed987e-68b8-e911-a835-000d3a28963a,"564,99","564,99",Mountain Bikes,40
+Silver,"308,22","308,22",Bikes,,1,1,23,985,,1,Mountain-500,"BK-M18S-42 Mountain-500 Silver, 42",,"27,77",e2ed987e-68b8-e911-a835-000d3a28963a,"564,99","564,99",Mountain Bikes,42
+Silver,"308,22","308,22",Bikes,,1,1,23,986,,1,Mountain-500,"BK-M18S-44 Mountain-500 Silver, 44",,"28,13",d6ed987e-68b8-e911-a835-000d3a28963a,"564,99","564,99",Mountain Bikes,44
+Silver,"308,22","308,22",Bikes,,1,1,23,987,,1,Mountain-500,"BK-M18S-48 Mountain-500 Silver, 48",,"28,42",baed987e-68b8-e911-a835-000d3a28963a,"564,99","564,99",Mountain Bikes,48
+Silver,"308,22","308,22",Bikes,,1,1,23,988,,1,Mountain-500,"BK-M18S-52 Mountain-500 Silver, 52",,"28,68",b1ed987e-68b8-e911-a835-000d3a28963a,"564,99","564,99",Mountain Bikes,52
+Black,"294,58","294,58",Bikes,,1,1,23,989,,1,Mountain-500,"BK-M18B-40 Mountain-500 Black, 40",,"27,35",beed987e-68b8-e911-a835-000d3a28963a,"539,99","539,99",Mountain Bikes,40
+Black,"294,58","294,58",Bikes,,1,1,23,990,,1,Mountain-500,"BK-M18B-42 Mountain-500 Black, 42",,"27,77",b8ed987e-68b8-e911-a835-000d3a28963a,"539,99","539,99",Mountain Bikes,42
+Black,"294,58","294,58",Bikes,,1,1,23,991,,1,Mountain-500,"BK-M18B-44 Mountain-500 Black, 44",,"28,13",c0ed987e-68b8-e911-a835-000d3a28963a,"539,99","539,99",Mountain Bikes,44
+Black,"294,58","294,58",Bikes,,1,1,23,992,,1,Mountain-500,"BK-M18B-48 Mountain-500 Black, 48",,"28,42",bded987e-68b8-e911-a835-000d3a28963a,"539,99","539,99",Mountain Bikes,48
+Black,"294,58","294,58",Bikes,,1,1,23,993,,1,Mountain-500,"BK-M18B-52 Mountain-500 Black, 52",,"28,68",712957ef-66b8-e911-a836-000d3a28933a,"539,99","539,99",Mountain Bikes,52
+,0,0,,,1,,,507,,,,RM-M464 LL Mountain Rim,,435,58f0987e-68b8-e911-a835-000d3a28963a,0,0,,
+,0,0,,,1,,,508,,,,RM-M692 ML Mountain Rim,,450,62f0987e-68b8-e911-a835-000d3a28963a,0,0,,
+,0,0,,,1,,,509,,,,RM-M823 HL Mountain Rim,,400,30f0987e-68b8-e911-a835-000d3a28963a,0,0,,
+,0,0,,,1,,,510,,,,RM-R436 LL Road Rim,,445,3cf0987e-68b8-e911-a835-000d3a28963a,0,0,,
+,0,0,,,1,,,511,,,,RM-R600 ML Road Rim,,450,39f0987e-68b8-e911-a835-000d3a28963a,0,0,,
+,0,0,,,1,,,512,,,,RM-R800 HL Road Rim,,400,44f0987e-68b8-e911-a835-000d3a28963a,0,0,,
+,0,0,,,1,,,513,,,,RM-T801 Touring Rim,,460,43f0987e-68b8-e911-a835-000d3a28963a,0,0,,

@@ -1,0 +1,103 @@
+Quiero crear una medida DAX HTML para Power BI llamada:
+HTML Storytelling Ventas Familia Comercial GE-Bicicletas Carrusel
+
+OBJETIVO
+Crear una version compacta y optimizada para carrusel de una historia comercial centrada solo en la familia comercial "Bicicletas".
+
+CONTEXTO
+Trabajo en Power BI con medidas DAX que devuelven HTML para visuales HTML. Ya tengo medidas base como:
+- [Ventas Netas]
+- [Coste]
+- [Numero de clientes]
+- [Número de ventas]
+
+TABLAS Y COLUMNAS RELEVANTES
+- dIm_Producto[Familia]
+- dim_Calendario[Date]
+- dim_Calendario[Year]
+- dim_Calendario[Month]
+- dim_Clientes[Cliente]
+
+REQUISITOS FUNCIONALES
+1) La medida debe filtrar todo el calculo a:
+- dIm_Producto[Familia Comercial] = "Bicicletas"
+
+2) Debe mostrar una cabecera con:
+- Titulo: BICICLETAS - VENTAS Y RENTABILIDAD
+- Ejercicio seleccionado
+- Periodo seleccionado
+- Familia filtrada
+
+3) Debe incluir KPIs principales:
+- Ventas netas
+- Ventas netas LY
+- Variacion % ventas vs LY
+- Margen bruto
+- Margen %
+- Variacion de margen en puntos porcentuales
+- Clientes activos
+- Variacion % clientes vs LY
+- Ticket medio
+- Variacion % ticket medio vs LY
+
+4) Debe incluir dos tarjetas:
+- Mejor cliente por margen
+- Peor cliente por margen
+
+Para cada cliente mostrar:
+- Nombre cliente
+- Margen
+- Ventas
+
+5) Debe incluir una tabla compacta por YearMonth con maximo 24 meses:
+- YearMonth
+- Ventas
+- Coste
+- Margen
+- Margen %
+
+6) Debe incluir una grafica HTML simple de barras horizontales:
+- Ventas por YearMonth
+- Barras proporcionales al mes con mas ventas
+- Valor de ventas al final de cada barra
+
+REGLAS DE CARRUSEL HTML (AGREGADO)
+- Debe estar optimizada para usarse dentro de un carrusel HTML.
+- No incluir JavaScript externo.
+- No cargar imagenes ni fondos pesados.
+- No generar mas de 24 filas mensuales.
+- Mantener HTML razonablemente corto.
+
+FORMATO NUMERICO (AGREGADO)
+- Usar formato de miles en espanol.
+- Separador de miles y decimales consistente en todo el HTML.
+- Porcentajes con formato explicito, por ejemplo:
+  - FORMAT(valor, "+0%;-0%")
+  - FORMAT(valor, "0%")
+
+DISENO (AGREGADO)
+- Estilo profesional, limpio y compacto.
+- Paleta neutra con toque verde/rojo para positivo/negativo.
+- Tipografia Segoe UI.
+- Layout responsivo basado en grid.
+- Evitar emojis.
+
+IMPLEMENTACION DAX (AGREGADO)
+- La medida debe devolver un RETURN final completamente renderizable en un unico string concatenado (no fragmentos sueltos).
+- Construir HTML y CSS por secciones para legibilidad.
+- Variables DAX limpias y reutilizables.
+- Para datos mensuales usar SUMMARIZECOLUMNS con dim_Fecha[AnoMes] y el filtro de familia.
+- Orden cronologico correcto usando dim_Fecha[AnoMes].
+- Aplicar logica LY/CY con DATEADD sobre dim_Fecha[Fecha] para calculos LY.
+
+CONDICIONES DE IMPLEMENTACION
+- Usar VAR/RETURN para legibilidad.
+- Usar DIVIDE en lugar del operador "/".
+- Mantener formato compacto para visual tipo carrusel.
+- Devolver un unico bloque HTML valido desde la medida.
+- Incluir estilos inline CSS compatibles con visual HTML en Power BI.
+- Priorizar rendimiento y evitar HTML innecesario.
+
+SALIDA ESPERADA
+- Entregar la medida DAX completa lista para pegar en Power BI.
+- Incluir descripcion corta de la medida para metadatos del modelo.

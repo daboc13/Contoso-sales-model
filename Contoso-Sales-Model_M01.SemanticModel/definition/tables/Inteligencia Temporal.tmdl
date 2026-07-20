@@ -1,0 +1,41 @@
+table 'Inteligencia Temporal'
+	lineageTag: 545c9e76-151f-4ad0-b643-13de1c1d07c7
+
+	/// Calculation group para analisis temporal con Current Period, LY, YoY y %YoY.
+	calculationGroup
+		precedence: 20
+
+		/// Current Period: valor actual de la medida en el contexto de filtro.
+		calculationItem CP = SELECTEDMEASURE()
+
+			formatStringDefinition = SELECTEDMEASUREFORMATSTRING()
+
+		/// Last Year: mismo periodo del año anterior.
+		calculationItem LY = CALCULATE( SELECTEDMEASURE(), DATEADD( 'dCalendario'[Date], -1, YEAR ) )
+
+			formatStringDefinition = SELECTEDMEASUREFORMATSTRING()
+
+		/// Variacion absoluta interanual: CP - LY.
+		calculationItem YoY =
+				VAR _cp = SELECTEDMEASURE()
+				VAR _ly = CALCULATE( SELECTEDMEASURE(), DATEADD( 'dCalendario'[Date], -1, YEAR ) )
+				RETURN
+				    _cp - _ly
+
+			formatStringDefinition = SELECTEDMEASUREFORMATSTRING()
+
+		/// Variacion porcentual interanual: (CP - LY) / LY.
+		calculationItem %YoY =
+				VAR _cp = SELECTEDMEASURE()
+				VAR _ly = CALCULATE( SELECTEDMEASURE(), DATEADD( 'dCalendario'[Date], -1, YEAR ) )
+				RETURN
+				    DIVIDE( _cp - _ly, _ly )
+
+			formatStringDefinition = "0.00%"
+
+	column 'Inteligencia Temporal'
+		dataType: string
+		lineageTag: dba48d10-a2a5-4801-a0fb-474320dcad0c
+
+	partition 'Partition_Inteligencia Temporal' = calculationGroup
+

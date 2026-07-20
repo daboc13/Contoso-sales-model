@@ -1,0 +1,891 @@
+/// Tabla de control para selector de medidas y medidas KPI.
+table medida
+	lineageTag: d4141a0e-bfbe-49d1-9f5f-305b36b2608b
+
+	/// Importe total neto de ventas, posterior a descuentos, segun el contexto de filtro aplicado. La visualizacion permite escala dinamica segun seleccion del filtro de escala.
+	measure Ventas =
+			VAR _divisor = SELECTEDVALUE ( dEscalaVisual[Divisor], 1 )
+			RETURN
+			DIVIDE ( SUM ( fVentas[TNeto] ) * 1.05, _divisor )
+		displayFolder: Medidas Base
+		lineageTag: bc314a4c-7ecf-4025-8ed7-4fd95527470c
+
+		formatStringDefinition =
+				VAR _escala = SELECTEDVALUE ( dEscalaVisual[Escala], "Sin cambios" )
+				RETURN
+				SWITCH (
+				    _escala,
+				    "Miles", "$#,0.00""K"";-$#,0.00""K"";$0.00""K""",
+				    "Millones", "$#,0.00""MM"";-$#,0.00""MM"";$0.00""MM""",
+				    "$#,0.00;-$#,0.00;$0.00"
+				)
+
+	/// Importe total de coste asociado a las ventas en el contexto de filtro aplicado.
+	measure Coste =
+			VAR _divisor = SELECTEDVALUE ( dEscalaVisual[Divisor], 1 )
+			RETURN
+			DIVIDE ( SUM ( fVentas[TCoste] ), _divisor )
+		displayFolder: Medidas Base
+		lineageTag: a8a24b49-d013-49ef-b1cd-3614b873a6ea
+
+		formatStringDefinition =
+				VAR _escala = SELECTEDVALUE ( dEscalaVisual[Escala], "Sin cambios" )
+				RETURN
+				SWITCH (
+				    _escala,
+				    "Miles", "$#,0.00""K"";-$#,0.00""K"";$0.00""K""",
+				    "Millones", "$#,0.00""MM"";-$#,0.00""MM"";$0.00""MM""",
+				    "$#,0.00;-$#,0.00;$0.00"
+				)
+
+	/// Importe total de descuentos aplicados a las ventas en el contexto de filtro aplicado.
+	measure Descuento =
+			VAR _divisor = SELECTEDVALUE ( dEscalaVisual[Divisor], 1 )
+			RETURN
+			DIVIDE ( SUM ( fVentas[TDescuento] ), _divisor )
+		displayFolder: Medidas Base
+		lineageTag: 84565627-68ce-4ca6-a522-115879f78f9b
+
+		formatStringDefinition =
+				VAR _escala = SELECTEDVALUE ( dEscalaVisual[Escala], "Sin cambios" )
+				RETURN
+				SWITCH (
+				    _escala,
+				    "Miles", "$#,0.00""K"";-$#,0.00""K"";$0.00""K""",
+				    "Millones", "$#,0.00""MM"";-$#,0.00""MM"";$0.00""MM""",
+				    "$#,0.00;-$#,0.00;$0.00"
+				)
+
+	/// Unidades totales vendidas en el contexto de filtro aplicado.
+	measure 'Unidades Vendidas' =
+			VAR _divisor = SELECTEDVALUE ( dEscalaVisual[Divisor], 1 )
+			RETURN
+			DIVIDE ( SUM ( fVentas[TCantidad] ), _divisor )
+		displayFolder: Medidas Base
+		lineageTag: 3fc4bee8-133e-40cd-b6ad-7333c53c9404
+
+		formatStringDefinition =
+				VAR _escala = SELECTEDVALUE ( dEscalaVisual[Escala], "Sin cambios" )
+				RETURN
+				SWITCH (
+				    _escala,
+				    "Miles", "#,0.0""K"";-#,0.0""K"";0.0""K""",
+				    "Millones", "#,0.00""MM"";-#,0.00""MM"";0.00""MM""",
+				    "#,0;-#,0;0"
+				)
+
+	/// Número de ventas únicas (albaranes únicos) en el contexto de filtro aplicado.
+	measure 'Número de ventas' = DISTINCTCOUNT ( fVentas[IdAlbaran] )
+		formatString: #,0
+		displayFolder: Medidas Base
+		lineageTag: cfe91b41-94eb-4847-82d1-ddd763809df8
+
+	/// Número de clientes únicos con ventas en el contexto de filtro aplicado.
+	measure 'Número de clientes' = DISTINCTCOUNT ( fVentas[IdCliente] )
+		formatString: #,0
+		displayFolder: Medidas Base
+		lineageTag: 1683fb01-3604-4dbe-96dc-b6b0e030ff1b
+
+	/// Número de productos únicos vendidos en el contexto de filtro aplicado.
+	measure 'Número de productos' =
+			VAR _divisor = SELECTEDVALUE ( dEscalaVisual[Divisor], 1 )
+			RETURN
+			DIVIDE ( DISTINCTCOUNT ( fVentas[IdProducto] ), _divisor )
+		displayFolder: Medidas Base
+		lineageTag: cd6c2ecd-df39-47f1-9abb-16b6991674c9
+
+		formatStringDefinition =
+				VAR _escala = SELECTEDVALUE ( dEscalaVisual[Escala], "Sin cambios" )
+				RETURN
+				SWITCH (
+				    _escala,
+				    "Miles", "#,0.0""K"";-#,0.0""K"";0.0""K""",
+				    "Millones", "#,0.00""MM"";-#,0.00""MM"";0.00""MM""",
+				    "#,0;-#,0;0"
+				)
+
+	/// Precio unitario promedio de las líneas de venta en el contexto de filtro aplicado.
+	measure 'Precio unitario' =
+			VAR _divisor = SELECTEDVALUE ( dEscalaVisual[Divisor], 1 )
+			RETURN
+			DIVIDE ( AVERAGE ( fVentas[Precio_Unitario] ), _divisor )
+		displayFolder: Medidas Base
+		lineageTag: dd8bb087-07c4-4ae3-b2a9-ae19a7595d96
+
+		formatStringDefinition =
+				VAR _escala = SELECTEDVALUE ( dEscalaVisual[Escala], "Sin cambios" )
+				RETURN
+				SWITCH (
+				    _escala,
+				    "Miles", "$#,0.00""K"";-$#,0.00""K"";$0.00""K""",
+				    "Millones", "$#,0.00""MM"";-$#,0.00""MM"";$0.00""MM""",
+				    "$#,0.00;-$#,0.00;$0.00"
+				)
+
+	/// Coste unitario promedio de las líneas de venta en el contexto de filtro aplicado.
+	measure 'Coste unitario' =
+			VAR _divisor = SELECTEDVALUE ( dEscalaVisual[Divisor], 1 )
+			RETURN
+			DIVIDE ( AVERAGE ( fVentas[TCoste_Unitario] ), _divisor )
+		displayFolder: Medidas Base
+		lineageTag: d955561f-e103-4e6a-a083-c51e44ad0213
+
+		formatStringDefinition =
+				VAR _escala = SELECTEDVALUE ( dEscalaVisual[Escala], "Sin cambios" )
+				RETURN
+				SWITCH (
+				    _escala,
+				    "Miles", "$#,0.00""K"";-$#,0.00""K"";$0.00""K""",
+				    "Millones", "$#,0.00""MM"";-$#,0.00""MM"";$0.00""MM""",
+				    "$#,0.00;-$#,0.00;$0.00"
+				)
+
+	/// Diferencia entre ventas netas y coste total en el contexto de filtro aplicado.
+	measure 'Margen bruto' =
+			VAR _ventas = [Ventas]
+			VAR _coste = [Coste]
+			RETURN
+			_ventas - _coste
+		displayFolder: Medidas Base
+		lineageTag: d1acc6dc-02b0-4cd8-9745-7a080bafbeb8
+
+		formatStringDefinition =
+				VAR _escala = SELECTEDVALUE ( dEscalaVisual[Escala], "Sin cambios" )
+				RETURN
+				SWITCH (
+				    _escala,
+				    "Miles", "$#,0.00""K"";-$#,0.00""K"";$0.00""K""",
+				    "Millones", "$#,0.00""MM"";-$#,0.00""MM"";$0.00""MM""",
+				    "$#,0.00;-$#,0.00;$0.00"
+				)
+
+	/// Porcentaje de margen sobre ventas netas en el contexto de filtro aplicado.
+	measure 'Margen %' =
+			VAR _ventas = [Ventas]
+			VAR _margen = [Margen bruto]
+			RETURN
+			DIVIDE ( _margen, _ventas, 0 )
+		formatString: 0.00%
+		displayFolder: Medidas Base
+		lineageTag: 1689eee3-9ee2-49e8-9d5d-ebb183293a4a
+
+	/// Ventas acumuladas desde el inicio del año hasta la fecha en el contexto de filtro aplicado.
+	measure 'Ventas YTD' = TOTALYTD ( [Ventas], dCalendario[Date] )
+		displayFolder: Inteligencia Temporal\Ventas
+		lineageTag: c1d995c6-5dbe-4b27-b47c-1eddd116a729
+
+		formatStringDefinition =
+				VAR _escala = SELECTEDVALUE ( dEscalaVisual[Escala], "Sin cambios" )
+				RETURN
+				SWITCH (
+				    _escala,
+				    "Miles", "$#,0.00""K"";-$#,0.00""K"";$0.00""K""",
+				    "Millones", "$#,0.00""MM"";-$#,0.00""MM"";$0.00""MM""",
+				    "$#,0.00;-$#,0.00;$0.00"
+				)
+
+	/// Ventas del mismo periodo del año anterior en el contexto de filtro aplicado.
+	measure 'Ventas LY' = CALCULATE ( [Ventas], DATEADD ( dCalendario[Date], -1, YEAR ) )
+		displayFolder: Inteligencia Temporal\Ventas
+		lineageTag: f1cfefb3-7898-4527-adab-c88e3d3a4847
+
+		formatStringDefinition =
+				VAR _escala = SELECTEDVALUE ( dEscalaVisual[Escala], "Sin cambios" )
+				RETURN
+				SWITCH (
+				    _escala,
+				    "Miles", "$#,0.00""K"";-$#,0.00""K"";$0.00""K""",
+				    "Millones", "$#,0.00""MM"";-$#,0.00""MM"";$0.00""MM""",
+				    "$#,0.00;-$#,0.00;$0.00"
+				)
+
+	/// Variación absoluta interanual de ventas frente al mismo periodo del año anterior.
+	measure 'Ventas YoY' = [Ventas] - [Ventas LY]
+		displayFolder: Inteligencia Temporal\Ventas
+		lineageTag: f9dc67d0-e7fd-4020-b262-45ca97841bb3
+
+		formatStringDefinition =
+				VAR _escala = SELECTEDVALUE ( dEscalaVisual[Escala], "Sin cambios" )
+				RETURN
+				SWITCH (
+				    _escala,
+				    "Miles", "$#,0.00""K"";-$#,0.00""K"";$0.00""K""",
+				    "Millones", "$#,0.00""MM"";-$#,0.00""MM"";$0.00""MM""",
+				    "$#,0.00;-$#,0.00;$0.00"
+				)
+
+	/// Variación porcentual interanual de ventas frente al mismo periodo del año anterior.
+	measure 'Ventas YoY%' = DIVIDE ( [Ventas YoY], [Ventas LY], 0 )
+		formatString: 0.00%
+		displayFolder: Inteligencia Temporal\Ventas
+		lineageTag: b55d6eb0-9645-450a-a083-2dcf5b472019
+
+	/// Coste acumulado desde el inicio del año hasta la fecha en el contexto de filtro aplicado.
+	measure 'Coste YTD' = TOTALYTD ( [Coste], dCalendario[Date] )
+		displayFolder: Inteligencia Temporal\Coste
+		lineageTag: ca4935cb-6a8d-4769-80dd-62c7a158d59b
+
+		formatStringDefinition =
+				VAR _escala = SELECTEDVALUE ( dEscalaVisual[Escala], "Sin cambios" )
+				RETURN
+				SWITCH (
+				    _escala,
+				    "Miles", "$#,0.00""K"";-$#,0.00""K"";$0.00""K""",
+				    "Millones", "$#,0.00""MM"";-$#,0.00""MM"";$0.00""MM""",
+				    "$#,0.00;-$#,0.00;$0.00"
+				)
+
+	/// Coste del mismo periodo del año anterior en el contexto de filtro aplicado.
+	measure 'Coste LY' = CALCULATE ( [Coste], DATEADD ( dCalendario[Date], -1, YEAR ) )
+		displayFolder: Inteligencia Temporal\Coste
+		lineageTag: eb34e544-ac3f-40dd-80dc-92053a8099e8
+
+		formatStringDefinition =
+				VAR _escala = SELECTEDVALUE ( dEscalaVisual[Escala], "Sin cambios" )
+				RETURN
+				SWITCH (
+				    _escala,
+				    "Miles", "$#,0.00""K"";-$#,0.00""K"";$0.00""K""",
+				    "Millones", "$#,0.00""MM"";-$#,0.00""MM"";$0.00""MM""",
+				    "$#,0.00;-$#,0.00;$0.00"
+				)
+
+	/// Variación absoluta interanual del coste frente al mismo periodo del año anterior.
+	measure 'Coste YoY' =
+			VAR _actual = [Coste]
+			VAR _ly = [Coste LY]
+			RETURN
+			_actual - _ly
+		displayFolder: Inteligencia Temporal\Coste
+		lineageTag: 2878808c-37b9-46ba-b183-da000771ce45
+
+		formatStringDefinition =
+				VAR _escala = SELECTEDVALUE ( dEscalaVisual[Escala], "Sin cambios" )
+				RETURN
+				SWITCH (
+				    _escala,
+				    "Miles", "$#,0.00""K"";-$#,0.00""K"";$0.00""K""",
+				    "Millones", "$#,0.00""MM"";-$#,0.00""MM"";$0.00""MM""",
+				    "$#,0.00;-$#,0.00;$0.00"
+				)
+
+	/// Variación porcentual interanual del coste frente al mismo periodo del año anterior.
+	measure 'Coste YoY%' =
+			VAR _yoy = [Coste YoY]
+			VAR _ly = [Coste LY]
+			RETURN
+			DIVIDE ( _yoy, _ly, 0 )
+		formatString: 0.00%
+		displayFolder: Inteligencia Temporal\Coste
+		lineageTag: 7f0f5c0d-690d-4e5f-992e-f2c33fbb0f2b
+
+	/// Descuento acumulado desde el inicio del año hasta la fecha en el contexto de filtro aplicado.
+	measure 'Descuento YTD' = TOTALYTD ( [Descuento], dCalendario[Date] )
+		displayFolder: Inteligencia Temporal\Descuento
+		lineageTag: 642df8c1-defe-4f44-adf6-d3930154888b
+
+		formatStringDefinition =
+				VAR _escala = SELECTEDVALUE ( dEscalaVisual[Escala], "Sin cambios" )
+				RETURN
+				SWITCH (
+				    _escala,
+				    "Miles", "$#,0.00""K"";-$#,0.00""K"";$0.00""K""",
+				    "Millones", "$#,0.00""MM"";-$#,0.00""MM"";$0.00""MM""",
+				    "$#,0.00;-$#,0.00;$0.00"
+				)
+
+	/// Descuento del mismo periodo del año anterior en el contexto de filtro aplicado.
+	measure 'Descuento LY' = CALCULATE ( [Descuento], DATEADD ( dCalendario[Date], -1, YEAR ) )
+		displayFolder: Inteligencia Temporal\Descuento
+		lineageTag: 960ed50b-7138-4002-80b9-4bc012b0bfbb
+
+		formatStringDefinition =
+				VAR _escala = SELECTEDVALUE ( dEscalaVisual[Escala], "Sin cambios" )
+				RETURN
+				SWITCH (
+				    _escala,
+				    "Miles", "$#,0.00""K"";-$#,0.00""K"";$0.00""K""",
+				    "Millones", "$#,0.00""MM"";-$#,0.00""MM"";$0.00""MM""",
+				    "$#,0.00;-$#,0.00;$0.00"
+				)
+
+	/// Variación absoluta interanual del descuento frente al mismo periodo del año anterior.
+	measure 'Descuento YoY' =
+			VAR _actual = [Descuento]
+			VAR _ly = [Descuento LY]
+			RETURN
+			_actual - _ly
+		displayFolder: Inteligencia Temporal\Descuento
+		lineageTag: 76451c34-4050-475f-9153-4b254b57a82c
+
+		formatStringDefinition =
+				VAR _escala = SELECTEDVALUE ( dEscalaVisual[Escala], "Sin cambios" )
+				RETURN
+				SWITCH (
+				    _escala,
+				    "Miles", "$#,0.00""K"";-$#,0.00""K"";$0.00""K""",
+				    "Millones", "$#,0.00""MM"";-$#,0.00""MM"";$0.00""MM""",
+				    "$#,0.00;-$#,0.00;$0.00"
+				)
+
+	/// Variación porcentual interanual del descuento frente al mismo periodo del año anterior.
+	measure 'Descuento YoY%' =
+			VAR _yoy = [Descuento YoY]
+			VAR _ly = [Descuento LY]
+			RETURN
+			DIVIDE ( _yoy, _ly, 0 )
+		formatString: 0.00%
+		displayFolder: Inteligencia Temporal\Descuento
+		lineageTag: 0a80840f-de4f-4707-8c3a-64c3e3b1cc18
+
+	/// Unidades acumuladas desde el inicio del año hasta la fecha en el contexto de filtro aplicado.
+	measure 'Unidades YTD' = TOTALYTD ( [Unidades Vendidas], dCalendario[Date] )
+		displayFolder: Inteligencia Temporal\Unidades
+		lineageTag: ba927a82-862e-467a-963d-45431c5099a9
+
+		formatStringDefinition =
+				VAR _escala = SELECTEDVALUE ( dEscalaVisual[Escala], "Sin cambios" )
+				RETURN
+				SWITCH (
+				    _escala,
+				    "Miles", "#,0.0""K"";-#,0.0""K"";0.0""K""",
+				    "Millones", "#,0.00""MM"";-#,0.00""MM"";0.00""MM""",
+				    "#,0;-#,0;0"
+				)
+
+	/// Unidades del mismo periodo del año anterior en el contexto de filtro aplicado.
+	measure 'Unidades LY' = CALCULATE ( [Unidades Vendidas], DATEADD ( dCalendario[Date], -1, YEAR ) )
+		displayFolder: Inteligencia Temporal\Unidades
+		lineageTag: d78e5a83-55cd-4f6d-9708-8b8758280549
+
+		formatStringDefinition =
+				VAR _escala = SELECTEDVALUE ( dEscalaVisual[Escala], "Sin cambios" )
+				RETURN
+				SWITCH (
+				    _escala,
+				    "Miles", "#,0.0""K"";-#,0.0""K"";0.0""K""",
+				    "Millones", "#,0.00""MM"";-#,0.00""MM"";0.00""MM""",
+				    "#,0;-#,0;0"
+				)
+
+	/// Variación absoluta interanual de unidades frente al mismo periodo del año anterior.
+	measure 'Unidades YoY' =
+			VAR _actual = [Unidades Vendidas]
+			VAR _ly = [Unidades LY]
+			RETURN
+			_actual - _ly
+		displayFolder: Inteligencia Temporal\Unidades
+		lineageTag: 2610dc49-7921-4285-be8e-b4913ca162a5
+
+		formatStringDefinition =
+				VAR _escala = SELECTEDVALUE ( dEscalaVisual[Escala], "Sin cambios" )
+				RETURN
+				SWITCH (
+				    _escala,
+				    "Miles", "#,0.0""K"";-#,0.0""K"";0.0""K""",
+				    "Millones", "#,0.00""MM"";-#,0.00""MM"";0.00""MM""",
+				    "#,0;-#,0;0"
+				)
+
+	/// Variación porcentual interanual de unidades frente al mismo periodo del año anterior.
+	measure 'Unidades YoY%' =
+			VAR _yoy = [Unidades YoY]
+			VAR _ly = [Unidades LY]
+			RETURN
+			DIVIDE ( _yoy, _ly, 0 )
+		formatString: 0.00%
+		displayFolder: Inteligencia Temporal\Unidades
+		lineageTag: 607a7460-9e81-4aab-8d1b-8790d2ad242e
+
+	/// Número de ventas acumulado desde el inicio del año hasta la fecha en el contexto de filtro aplicado.
+	measure 'Número de ventas YTD' = TOTALYTD ( [Número de ventas], dCalendario[Date] )
+		formatString: #,0
+		displayFolder: Inteligencia Temporal\Número de ventas
+		lineageTag: f802212d-a469-4b04-930f-0b2474667050
+
+	/// Número de ventas del mismo periodo del año anterior en el contexto de filtro aplicado.
+	measure 'Número de ventas LY' = CALCULATE ( [Número de ventas], DATEADD ( dCalendario[Date], -1, YEAR ) )
+		formatString: #,0
+		displayFolder: Inteligencia Temporal\Número de ventas
+		lineageTag: 2892357d-419b-4f5a-a8b7-efceff096e9e
+
+	/// Variación absoluta interanual del número de ventas frente al mismo periodo del año anterior.
+	measure 'Número de ventas YoY' =
+			VAR _actual = [Número de ventas]
+			VAR _ly = [Número de ventas LY]
+			RETURN
+			_actual - _ly
+		formatString: #,0
+		displayFolder: Inteligencia Temporal\Número de ventas
+		lineageTag: 2a8fc2f1-3e51-45a1-8279-44fe0ccac6e4
+
+	/// Variación porcentual interanual del número de ventas frente al mismo periodo del año anterior.
+	measure 'Número de ventas YoY%' =
+			VAR _yoy = [Número de ventas YoY]
+			VAR _ly = [Número de ventas LY]
+			RETURN
+			DIVIDE ( _yoy, _ly, 0 )
+		formatString: 0.00%
+		displayFolder: Inteligencia Temporal\Número de ventas
+		lineageTag: af85f16c-53a6-48ae-953e-d4e266eb409a
+
+	/// Número de clientes acumulado desde el inicio del año hasta la fecha en el contexto de filtro aplicado.
+	measure 'Número de clientes YTD' = TOTALYTD ( [Número de clientes], dCalendario[Date] )
+		formatString: #,0
+		displayFolder: Inteligencia Temporal\Número de clientes
+		lineageTag: fd98d18b-f9e8-49c8-9204-4be2f8646d61
+
+	/// Número de clientes del mismo periodo del año anterior en el contexto de filtro aplicado.
+	measure 'Número de clientes LY' = CALCULATE ( [Número de clientes], DATEADD ( dCalendario[Date], -1, YEAR ) )
+		formatString: #,0
+		displayFolder: Inteligencia Temporal\Número de clientes
+		lineageTag: 3814b5cc-65f7-4ffe-8f15-3c7072813329
+
+	/// Variación absoluta interanual del número de clientes frente al mismo periodo del año anterior.
+	measure 'Número de clientes YoY' =
+			VAR _actual = [Número de clientes]
+			VAR _ly = [Número de clientes LY]
+			RETURN
+			_actual - _ly
+		formatString: #,0
+		displayFolder: Inteligencia Temporal\Número de clientes
+		lineageTag: 5b485450-c1ae-4ada-a0c6-e0a72a6a5d7f
+
+	/// Variación porcentual interanual del número de clientes frente al mismo periodo del año anterior.
+	measure 'Número de clientes YoY%' =
+			VAR _yoy = [Número de clientes YoY]
+			VAR _ly = [Número de clientes LY]
+			RETURN
+			DIVIDE ( _yoy, _ly, 0 )
+		formatString: 0.00%
+		displayFolder: Inteligencia Temporal\Número de clientes
+		lineageTag: 629df062-c0d5-4735-805b-c14a6fe90448
+
+	/// Número de productos acumulado desde el inicio del año hasta la fecha en el contexto de filtro aplicado.
+	measure 'Número de productos YTD' = TOTALYTD ( [Número de productos], dCalendario[Date] )
+		displayFolder: Inteligencia Temporal\Número de productos
+		lineageTag: 5169a8d2-33ed-4ede-9a00-8cf0a7b502ec
+
+		formatStringDefinition =
+				VAR _escala = SELECTEDVALUE ( dEscalaVisual[Escala], "Sin cambios" )
+				RETURN
+				SWITCH (
+				    _escala,
+				    "Miles", "#,0.0""K"";-#,0.0""K"";0.0""K""",
+				    "Millones", "#,0.00""MM"";-#,0.00""MM"";0.00""MM""",
+				    "#,0;-#,0;0"
+				)
+
+	/// Número de productos del mismo periodo del año anterior en el contexto de filtro aplicado.
+	measure 'Número de productos LY' = CALCULATE ( [Número de productos], DATEADD ( dCalendario[Date], -1, YEAR ) )
+		displayFolder: Inteligencia Temporal\Número de productos
+		lineageTag: 3fb8bb8e-f556-4ec2-accc-ab71a3639bcb
+
+		formatStringDefinition =
+				VAR _escala = SELECTEDVALUE ( dEscalaVisual[Escala], "Sin cambios" )
+				RETURN
+				SWITCH (
+				    _escala,
+				    "Miles", "#,0.0""K"";-#,0.0""K"";0.0""K""",
+				    "Millones", "#,0.00""MM"";-#,0.00""MM"";0.00""MM""",
+				    "#,0;-#,0;0"
+				)
+
+	/// Variación absoluta interanual del número de productos frente al mismo periodo del año anterior.
+	measure 'Número de productos YoY' =
+			VAR _actual = [Número de productos]
+			VAR _ly = [Número de productos LY]
+			RETURN
+			_actual - _ly
+		displayFolder: Inteligencia Temporal\Número de productos
+		lineageTag: f3f380a3-eab3-45c5-abff-6bb68784060d
+
+		formatStringDefinition =
+				VAR _escala = SELECTEDVALUE ( dEscalaVisual[Escala], "Sin cambios" )
+				RETURN
+				SWITCH (
+				    _escala,
+				    "Miles", "#,0.0""K"";-#,0.0""K"";0.0""K""",
+				    "Millones", "#,0.00""MM"";-#,0.00""MM"";0.00""MM""",
+				    "#,0;-#,0;0"
+				)
+
+	/// Variación porcentual interanual del número de productos frente al mismo periodo del año anterior.
+	measure 'Número de productos YoY%' =
+			VAR _yoy = [Número de productos YoY]
+			VAR _ly = [Número de productos LY]
+			RETURN
+			DIVIDE ( _yoy, _ly, 0 )
+		formatString: 0.00%
+		displayFolder: Inteligencia Temporal\Número de productos
+		lineageTag: 887100d8-d435-4b75-898a-ded210008cfc
+
+	/// Precio unitario acumulado desde el inicio del año hasta la fecha en el contexto de filtro aplicado.
+	measure 'Precio unitario YTD' = TOTALYTD ( [Precio unitario], dCalendario[Date] )
+		displayFolder: Inteligencia Temporal\Precio unitario
+		lineageTag: 6b3b47fd-b16b-4c58-aedb-e66c2e46bb85
+
+		formatStringDefinition =
+				VAR _escala = SELECTEDVALUE ( dEscalaVisual[Escala], "Sin cambios" )
+				RETURN
+				SWITCH (
+				    _escala,
+				    "Miles", "$#,0.00""K"";-$#,0.00""K"";$0.00""K""",
+				    "Millones", "$#,0.00""MM"";-$#,0.00""MM"";$0.00""MM""",
+				    "$#,0.00;-$#,0.00;$0.00"
+				)
+
+	/// Precio unitario del mismo periodo del año anterior en el contexto de filtro aplicado.
+	measure 'Precio unitario LY' = CALCULATE ( [Precio unitario], DATEADD ( dCalendario[Date], -1, YEAR ) )
+		displayFolder: Inteligencia Temporal\Precio unitario
+		lineageTag: e99bfce2-4063-4020-868f-b9f92705eb23
+
+		formatStringDefinition =
+				VAR _escala = SELECTEDVALUE ( dEscalaVisual[Escala], "Sin cambios" )
+				RETURN
+				SWITCH (
+				    _escala,
+				    "Miles", "$#,0.00""K"";-$#,0.00""K"";$0.00""K""",
+				    "Millones", "$#,0.00""MM"";-$#,0.00""MM"";$0.00""MM""",
+				    "$#,0.00;-$#,0.00;$0.00"
+				)
+
+	/// Variación absoluta interanual del precio unitario frente al mismo periodo del año anterior.
+	measure 'Precio unitario YoY' =
+			VAR _actual = [Precio unitario]
+			VAR _ly = [Precio unitario LY]
+			RETURN
+			_actual - _ly
+		displayFolder: Inteligencia Temporal\Precio unitario
+		lineageTag: d2ec4acf-4ab8-4f0e-9531-dd97ba11df07
+
+		formatStringDefinition =
+				VAR _escala = SELECTEDVALUE ( dEscalaVisual[Escala], "Sin cambios" )
+				RETURN
+				SWITCH (
+				    _escala,
+				    "Miles", "$#,0.00""K"";-$#,0.00""K"";$0.00""K""",
+				    "Millones", "$#,0.00""MM"";-$#,0.00""MM"";$0.00""MM""",
+				    "$#,0.00;-$#,0.00;$0.00"
+				)
+
+	/// Variación porcentual interanual del precio unitario frente al mismo periodo del año anterior.
+	measure 'Precio unitario YoY%' =
+			VAR _yoy = [Precio unitario YoY]
+			VAR _ly = [Precio unitario LY]
+			RETURN
+			DIVIDE ( _yoy, _ly, 0 )
+		formatString: 0.00%
+		displayFolder: Inteligencia Temporal\Precio unitario
+		lineageTag: a2a84f00-c1a7-42f4-8ee0-93ce45f62c0d
+
+	/// Coste unitario acumulado desde el inicio del año hasta la fecha en el contexto de filtro aplicado.
+	measure 'Coste unitario YTD' = TOTALYTD ( [Coste unitario], dCalendario[Date] )
+		displayFolder: Inteligencia Temporal\Coste unitario
+		lineageTag: 7ad5d34e-47f3-42ea-8cac-90054d4875b7
+
+		formatStringDefinition =
+				VAR _escala = SELECTEDVALUE ( dEscalaVisual[Escala], "Sin cambios" )
+				RETURN
+				SWITCH (
+				    _escala,
+				    "Miles", "$#,0.00""K"";-$#,0.00""K"";$0.00""K""",
+				    "Millones", "$#,0.00""MM"";-$#,0.00""MM"";$0.00""MM""",
+				    "$#,0.00;-$#,0.00;$0.00"
+				)
+
+	/// Coste unitario del mismo periodo del año anterior en el contexto de filtro aplicado.
+	measure 'Coste unitario LY' = CALCULATE ( [Coste unitario], DATEADD ( dCalendario[Date], -1, YEAR ) )
+		displayFolder: Inteligencia Temporal\Coste unitario
+		lineageTag: 2e5a1872-809f-4430-a730-add23797abfd
+
+		formatStringDefinition =
+				VAR _escala = SELECTEDVALUE ( dEscalaVisual[Escala], "Sin cambios" )
+				RETURN
+				SWITCH (
+				    _escala,
+				    "Miles", "$#,0.00""K"";-$#,0.00""K"";$0.00""K""",
+				    "Millones", "$#,0.00""MM"";-$#,0.00""MM"";$0.00""MM""",
+				    "$#,0.00;-$#,0.00;$0.00"
+				)
+
+	/// Variación absoluta interanual del coste unitario frente al mismo periodo del año anterior.
+	measure 'Coste unitario YoY' =
+			VAR _actual = [Coste unitario]
+			VAR _ly = [Coste unitario LY]
+			RETURN
+			_actual - _ly
+		displayFolder: Inteligencia Temporal\Coste unitario
+		lineageTag: 2c148a38-d7e5-48a3-bd4b-591dde86eeab
+
+		formatStringDefinition =
+				VAR _escala = SELECTEDVALUE ( dEscalaVisual[Escala], "Sin cambios" )
+				RETURN
+				SWITCH (
+				    _escala,
+				    "Miles", "$#,0.00""K"";-$#,0.00""K"";$0.00""K""",
+				    "Millones", "$#,0.00""MM"";-$#,0.00""MM"";$0.00""MM""",
+				    "$#,0.00;-$#,0.00;$0.00"
+				)
+
+	/// Variación porcentual interanual del coste unitario frente al mismo periodo del año anterior.
+	measure 'Coste unitario YoY%' =
+			VAR _yoy = [Coste unitario YoY]
+			VAR _ly = [Coste unitario LY]
+			RETURN
+			DIVIDE ( _yoy, _ly, 0 )
+		formatString: 0.00%
+		displayFolder: Inteligencia Temporal\Coste unitario
+		lineageTag: 3bc8dac4-b288-449e-bfc9-3531e5c8b2ef
+
+	/// Margen bruto acumulado desde el inicio del año hasta la fecha en el contexto de filtro aplicado.
+	measure 'Margen bruto YTD' = TOTALYTD ( [Margen bruto], dCalendario[Date] )
+		displayFolder: Inteligencia Temporal\Margen bruto
+		lineageTag: 6a041b3d-235a-45a2-8cbb-08e74a877fd4
+
+		formatStringDefinition =
+				VAR _escala = SELECTEDVALUE ( dEscalaVisual[Escala], "Sin cambios" )
+				RETURN
+				SWITCH (
+				    _escala,
+				    "Miles", "$#,0.00""K"";-$#,0.00""K"";$0.00""K""",
+				    "Millones", "$#,0.00""MM"";-$#,0.00""MM"";$0.00""MM""",
+				    "$#,0.00;-$#,0.00;$0.00"
+				)
+
+	/// Margen bruto del mismo periodo del año anterior en el contexto de filtro aplicado.
+	measure 'Margen bruto LY' = CALCULATE ( [Margen bruto], DATEADD ( dCalendario[Date], -1, YEAR ) )
+		displayFolder: Inteligencia Temporal\Margen bruto
+		lineageTag: b0ba9ab7-5b5f-4dcb-bd0e-d5608d703359
+
+		formatStringDefinition =
+				VAR _escala = SELECTEDVALUE ( dEscalaVisual[Escala], "Sin cambios" )
+				RETURN
+				SWITCH (
+				    _escala,
+				    "Miles", "$#,0.00""K"";-$#,0.00""K"";$0.00""K""",
+				    "Millones", "$#,0.00""MM"";-$#,0.00""MM"";$0.00""MM""",
+				    "$#,0.00;-$#,0.00;$0.00"
+				)
+
+	/// Variación absoluta interanual del margen bruto frente al mismo periodo del año anterior.
+	measure 'Margen bruto YoY' =
+			VAR _actual = [Margen bruto]
+			VAR _ly = [Margen bruto LY]
+			RETURN
+			_actual - _ly
+		displayFolder: Inteligencia Temporal\Margen bruto
+		lineageTag: 9609e42f-77d7-4a1f-ab21-5abd18b07d87
+
+		formatStringDefinition =
+				VAR _escala = SELECTEDVALUE ( dEscalaVisual[Escala], "Sin cambios" )
+				RETURN
+				SWITCH (
+				    _escala,
+				    "Miles", "$#,0.00""K"";-$#,0.00""K"";$0.00""K""",
+				    "Millones", "$#,0.00""MM"";-$#,0.00""MM"";$0.00""MM""",
+				    "$#,0.00;-$#,0.00;$0.00"
+				)
+
+	/// Variación porcentual interanual del margen bruto frente al mismo periodo del año anterior.
+	measure 'Margen bruto YoY%' =
+			VAR _yoy = [Margen bruto YoY]
+			VAR _ly = [Margen bruto LY]
+			RETURN
+			DIVIDE ( _yoy, _ly, 0 )
+		formatString: 0.00%
+		displayFolder: Inteligencia Temporal\Margen bruto
+		lineageTag: 87391c2b-ba38-457d-90b1-8630f7a06bca
+
+	/// Margen porcentual acumulado desde el inicio del año hasta la fecha en el contexto de filtro aplicado.
+	measure 'Margen % YTD' = TOTALYTD ( [Margen %], dCalendario[Date] )
+		formatString: 0.00%
+		displayFolder: Inteligencia Temporal\Margen %
+		lineageTag: d159d4ae-33e7-4f92-8d2f-43d1d8293658
+
+	/// Margen porcentual del mismo periodo del año anterior en el contexto de filtro aplicado.
+	measure 'Margen % LY' = CALCULATE ( [Margen %], DATEADD ( dCalendario[Date], -1, YEAR ) )
+		formatString: 0.00%
+		displayFolder: Inteligencia Temporal\Margen %
+		lineageTag: 1d54395a-f37d-41e3-8757-edb28ad8b6db
+
+	/// Variación absoluta interanual del margen porcentual frente al mismo periodo del año anterior.
+	measure 'Margen % YoY' =
+			VAR _actual = [Margen %]
+			VAR _ly = [Margen % LY]
+			RETURN
+			_actual - _ly
+		formatString: 0.00%
+		displayFolder: Inteligencia Temporal\Margen %
+		lineageTag: d4490c48-1333-4dd8-ae9c-f6e30f7b96a2
+
+	/// Variación porcentual interanual del margen porcentual frente al mismo periodo del año anterior.
+	measure 'Margen % YoY%' =
+			VAR _yoy = [Margen % YoY]
+			VAR _ly = [Margen % LY]
+			RETURN
+			DIVIDE ( _yoy, _ly, 0 )
+		formatString: 0.00%
+		displayFolder: Inteligencia Temporal\Margen %
+		lineageTag: b48cccb7-d774-4522-b1c4-756596396ab3
+
+	/// KPI HTML de Ventas netas con comparativo vs año anterior, hover por Year-Month y valores monetarios en miles de pesos.
+	measure 'HTML Ventas netas' =
+			VAR _ventas = [Ventas]
+			VAR _ventasLY = [Ventas LY]
+			VAR _varPct = [Ventas YoY%]
+			VAR _margen = [Margen bruto]
+			VAR _margenPct = [Margen %]
+			VAR _albaranes = [Número de ventas]
+			VAR _ventasMil = IF ( ISBLANK ( _ventas ), BLANK (), DIVIDE ( _ventas, 1000, 1 ) )
+			VAR _ventasLYMil = IF ( ISBLANK ( _ventasLY ), BLANK (), DIVIDE ( _ventasLY, 1000, 1 ) )
+			VAR _margenMil = IF ( ISBLANK ( _margen ), BLANK (), DIVIDE ( _margen, 1000, 1 ) )
+			VAR _ventasFmt = "$ " & FORMAT ( _ventasMil, "#,0.0" ) & " mil"
+			VAR _ventasLYFmt = "$ " & FORMAT ( _ventasLYMil, "#,0.0" ) & " mil"
+			VAR _margenFmt = "$ " & FORMAT ( _margenMil, "#,0.0" ) & " mil"
+			VAR _margenPctFmt = FORMAT ( _margenPct, "0.0%" )
+			VAR _albaranesFmt = FORMAT ( _albaranes, "#,0" )
+			VAR _varPctFmt = FORMAT ( ABS ( _varPct ), "0.0%" )
+			VAR _trendColor = IF ( _varPct >= 0, "#2B8A57", "#DC3545" )
+			VAR _trendIcon = IF ( _varPct >= 0, "▲", "▼" )
+			VAR _trendSign = IF ( _varPct >= 0, "+", "-" )
+			VAR _chartBase =
+			    SUMMARIZECOLUMNS (
+			        'dCalendario'[Year-Month],
+			        "Value", [Ventas]
+			    )
+			VAR _maxValue = MAXX ( _chartBase, [Value] )
+			VAR _chartBars =
+			    CONCATENATEX (
+			        _chartBase,
+			        VAR _barHeight =
+			            IF (
+			                ISBLANK ( _maxValue ) || _maxValue = 0,
+			                8,
+			                MAX ( 8, ROUND ( DIVIDE ( [Value], _maxValue, 1 ) * 66, 0 ) )
+			            )
+			        RETURN
+			            "<div style='display:flex;flex-direction:column;align-items:center;justify-content:flex-end;width:46px;min-width:46px;'>" &
+			                "<div style='height:82px;display:flex;align-items:flex-end;justify-content:center;width:100%;'>" &
+			                    "<div style='width:22px;height:" & _barHeight & "px;background:linear-gradient(180deg,#1F6F91 0%,#C9791C 100%);border-radius:4px 4px 0 0;'></div>" &
+			                "</div>" &
+			                "<div style='font-size:10px;color:#5D6772;line-height:1.1;text-align:center;max-width:44px;'>" & 'dCalendario'[Year-Month] & "</div>" &
+			            "</div>"
+			    )
+			VAR _chartHtml =
+			    IF (
+			        ISBLANK ( _maxValue ),
+			        "<div style='padding:20px 8px;text-align:center;color:#6B7480;font-size:12px;'>Sin datos para mostrar el hover.</div>",
+			        "<div style='display:flex;gap:6px;align-items:flex-end;justify-content:flex-start;overflow:hidden;padding-top:8px;'>" & _chartBars & "</div>"
+			    )
+			RETURN
+			"<style>
+			.kpi-card{position:relative;overflow:hidden;width:680px;background:#F1F4F6;border:1px solid #D7DCE1;box-shadow:0 6px 18px rgba(20,31,43,0.10);font-family:Segoe UI,Tahoma,sans-serif;color:#1F2A35;}
+			.kpi-hover{max-height:0;opacity:0;overflow:hidden;transform:translateY(4px);transition:all .18s ease;background:#FFFFFF;border-top:1px solid #E2E5E8;padding:0 18px;}
+			.kpi-card:hover .kpi-hover{max-height:190px;opacity:1;transform:translateY(0);padding:12px 18px 14px;}
+			.kpi-hover-title{font-size:12px;font-weight:700;letter-spacing:.2px;color:#2E3945;text-transform:uppercase;margin-bottom:3px;}
+			.kpi-hover-sub{font-size:11px;color:#6B7480;margin-bottom:10px;}
+			</style>" &
+			"<div class='kpi-card'>" &
+			    "<div style='height:10px;display:grid;grid-template-columns:1fr 120px;'>" &
+			        "<div style='background:#1F6F91;'></div>" &
+			        "<div style='background:#C9791C;'></div>" &
+			    "</div>" &
+			    "<div style='padding:14px 18px 12px;'>" &
+			        "<div style='display:flex;align-items:flex-start;justify-content:space-between;gap:12px;margin-bottom:8px;'>" &
+			            "<div>" &
+			                "<div style='font-size:14px;text-transform:uppercase;font-weight:700;letter-spacing:0.5px;color:#2E3945;margin-bottom:2px;'>Ventas netas</div>" &
+			                "<div style='font-size:12px;color:#6B7480;'>Contexto actual del modelo</div>" &
+			            "</div>" &
+			            "<div style='margin-top:2px;font-size:12px;color:#8C98A3;background:#EDF1F4;border:1px solid #D9DEE3;border-radius:3px;padding:4px 10px;white-space:nowrap;'>KPI ejecutivo</div>" &
+			        "</div>" &
+			        "<div style='font-size:52px;line-height:1;font-weight:800;color:#212C37;letter-spacing:-0.4px;margin:14px 0 10px;'>" & _ventasFmt & "</div>" &
+			        "<div style='font-size:22px;color:" & _trendColor & ";font-weight:700;margin-bottom:8px;'>" & _trendIcon & " " & _trendSign & _varPctFmt & " <span style='font-size:18px;color:#6B7480;font-weight:500;margin-left:4px;'>vs año anterior: " & _ventasLYFmt & "</span></div>" &
+			        "<div style='font-size:12px;color:#6B7480;margin-bottom:4px;'>Pasa el cursor por esta tarjeta para ver la tendencia mensual.</div>" &
+			    "</div>" &
+			    "<div class='kpi-hover'>" &
+			        "<div class='kpi-hover-title'>Ventas por Year-Month</div>" &
+			        "<div class='kpi-hover-sub'>Basado en dCalendario[Year-Month] con el contexto filtrado actual.</div>" &
+			        _chartHtml &
+			    "</div>" &
+			    "<div style='padding:0 18px 12px;'>" &
+			        "<div style='border-top:1px solid #E2E5E8;margin-top:8px;display:grid;grid-template-columns:repeat(3,1fr);'>" &
+			            "<div style='padding:12px 10px 10px;border-right:1px solid #E2E5E8;'>" &
+			                "<div style='font-size:12px;color:#6B7480;margin-bottom:6px;'>Margen bruto</div>" &
+			                "<div style='font-size:30px;font-weight:700;color:#2A333D;line-height:1;'>" & _margenFmt & "</div>" &
+			            "</div>" &
+			            "<div style='padding:12px 10px 10px;border-right:1px solid #E2E5E8;'>" &
+			                "<div style='font-size:12px;color:#6B7480;margin-bottom:6px;'>Margen %</div>" &
+			                "<div style='font-size:30px;font-weight:700;color:#2A333D;line-height:1;'>" & _margenPctFmt & "</div>" &
+			            "</div>" &
+			            "<div style='padding:12px 10px 10px;'>" &
+			                "<div style='font-size:12px;color:#6B7480;margin-bottom:6px;'>Albaranes</div>" &
+			                "<div style='font-size:30px;font-weight:700;color:#2A333D;line-height:1;'>" & _albaranesFmt & "</div>" &
+			            "</div>" &
+			        "</div>" &
+			        "<p style='border-top:1px solid #E2E5E8;margin-top:10px;padding-top:8px;font-size:12px;color:#5D6772;'><b style='color:#3C4752;'>Lectura:</b> las ventas crecen frente al año anterior; conviene leer este avance junto al margen para validar calidad de crecimiento.</p>" &
+			    "</div>" &
+			"</div>"
+		displayFolder: HTML_IA
+		lineageTag: 13bbfb2f-784f-476a-b0df-b9d76752ed24
+
+	measure 'Ventas Deneb'
+		displayFolder: Medidas Base
+		lineageTag: d36a7e9b-1a32-43c4-ab5f-14cc41f96a7d
+
+	/// Identificador técnico único de medida.
+	column MeasureKey
+		isHidden
+		lineageTag: 6420584b-062e-4722-b6df-08059b6d132b
+		isNameInferred
+		sourceColumn: [MeasureKey]
+
+	/// Etiqueta legible de la medida.
+	column MeasureName
+		lineageTag: 2877298b-4cfa-4511-9717-3e7a170a6671
+		isNameInferred
+		sourceColumn: [MeasureName]
+		sortByColumn: SortOrder
+
+	/// Orden de visualización de medidas.
+	column SortOrder
+		lineageTag: 3a62433b-1d04-42d4-9e1a-781eb280c789
+		isNameInferred
+		sourceColumn: [SortOrder]
+
+	/// Agrupador lógico de medidas.
+	column Category
+		lineageTag: c242f12b-5a3b-4fc5-ba72-148a766ba6b2
+		isNameInferred
+		sourceColumn: [Category]
+
+	/// Control de visibilidad para selección de medidas.
+	column IsVisible
+		lineageTag: e49da370-81a1-4366-a0cf-af1b2646b49a
+		isNameInferred
+		sourceColumn: [IsVisible]
+
+	partition medida = calculated
+		mode: import
+		source =
+				DATATABLE (
+				    "MeasureKey", STRING,
+				    "MeasureName", STRING,
+				    "SortOrder", INTEGER,
+				    "Category", STRING,
+				    "IsVisible", BOOLEAN,
+				    {
+				        { "M_VentasNetas", "Ventas netas", 1, "Ventas", TRUE() },
+				        { "M_VentasBrutas", "Ventas brutas", 2, "Ventas", TRUE() },
+				        { "M_CosteTotal", "Coste total", 3, "Costes", TRUE() },
+				        { "M_CantidadTotal", "Cantidad total", 4, "Volumen", TRUE() },
+				        { "M_DescuentoTotal", "Descuento total", 5, "Descuentos", TRUE() },
+				        { "M_PrecioMedio", "Precio medio", 6, "Ventas", TRUE() },
+				        { "M_MargenBruto", "Margen bruto", 7, "Rentabilidad", TRUE() },
+				        { "M_MargenPct", "Margen %", 8, "Rentabilidad", TRUE() },
+				        { "M_Selector", "Selector de medida", 999, "Sistema", FALSE() }
+				    }
+				)
+
+	annotation Synonyms = Medidas,Indicadores,KPI,Selector de medidas
+

@@ -1,0 +1,43 @@
+/// Tabla de control desconectada para escala de visualizacion reutilizable en medidas.
+table dEscalaVisual
+	lineageTag: 7ba0aead-d92a-4eb5-a3f2-034b4bed5f03
+
+	column Escala
+		lineageTag: de155df0-a458-42ca-803b-cae075c2ba11
+		isNameInferred
+		sourceColumn: [Escala]
+		sortByColumn: SortOrder
+
+	column Divisor
+		isHidden
+		lineageTag: a7e77b51-745e-4a49-86ab-f235524a7e97
+		isNameInferred
+		sourceColumn: [Divisor]
+
+	column Sufijo
+		isHidden
+		lineageTag: c9cc54ab-b0cd-43d6-a2a7-e70209383fc2
+		isNameInferred
+		sourceColumn: [Sufijo]
+
+	column SortOrder
+		isHidden
+		lineageTag: c35b1661-e2c0-4981-9ebb-d2b2e1dad148
+		isNameInferred
+		sourceColumn: [SortOrder]
+
+	partition pFormatoVentas = calculated
+		mode: import
+		source =
+				DATATABLE (
+				    "Escala", STRING,
+				    "Divisor", INTEGER,
+				    "Sufijo", STRING,
+				    "SortOrder", INTEGER,
+				    {
+				        { "Sin cambios", 1, "", 1 },
+				        { "Miles", 1000, "K", 2 },
+				        { "Millones", 1000000, "M", 3 }
+				    }
+				)
+

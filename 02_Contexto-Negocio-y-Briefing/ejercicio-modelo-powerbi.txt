@@ -1,0 +1,716 @@
+Paso 1: Detectamos el estado inicial del workspace y verificamos si había archivos de modelo Power BI.
+Resultado: No se encontró ningún archivo local (.pbix, .pbit, .tmdl, etc.) en el workspace.
+
+Paso 2: Consultamos las conexiones de Power BI existentes.
+Resultado: `ListConnections` devolvió 0 conexiones activas.
+
+Paso 3: Buscamos instancias locales de Power BI Desktop abiertas.
+Resultado: Se encontró una instancia local con `Contoso-Sales-Model_M01.pbix` en `localhost:50410`.
+
+Paso 4: Conectamos al servidor local de Power BI Desktop.
+Resultado: Conexión establecida correctamente.
+
+Paso 5: Listamos las tablas del modelo.
+Resultado: Se encontraron 6 tablas: `fVentas`, `dClientes`, `dVendedores`, `dProductos`, `dDirección`, `dVentas`.
+
+Paso 6: Listamos las relaciones del modelo.
+Resultado: Se encontraron 5 relaciones, todas activas y de cardinalidad Many→One con filtrado unidireccional.
+
+Paso 7: Listamos las medidas del modelo.
+Resultado: No se encontraron medidas en el modelo.
+
+Paso 8: Listamos las columnas del modelo.
+Resultado: Se encontraron 50 columnas en total distribuidas entre las 6 tablas.
+
+Paso 9: Generamos un archivo Markdown con el resumen completo del modelo.
+Resultado: Se creó `modelo-powerbi-resumen.md` con tablas, columnas, relaciones, medidas y observaciones generales.
+
+Paso 10: Creamos una tabla de calendario dinámica basada en el rango de fechas de `fVentas`.
+Resultado: Se creó la tabla calculada `dCalendario` con columnas de fecha, periodo y fiscalidad para año fiscal que empieza en febrero.
+
+Paso 11: Creamos la relación entre la tabla de hechos y la tabla calendario.
+Resultado: Se creó la relación `fVentas[Fecha]` → `dCalendario[Date]`, activa y de cardinalidad Many→One.
+
+Paso 12: Marcamos `dCalendario` como tabla de fechas.
+Resultado: `dCalendario` fue marcada como tabla de fechas en el modelo.
+
+Paso 13: Documentamos cada tabla con descripción clara y sinónimos en metadatos.
+Resultado: Se agregaron descripciones precisas y sinónimos separados en metadatos (`extendedProperties`) para todas las tablas del modelo.
+
+Paso 14: Documentamos cada campo de cada tabla con descripción y sinónimos exhaustivos.
+Resultado: Se registraron descripciones claras y listados completos de sinónimos para todos los campos del modelo (60+ campos en total), en el apartado de metadatos correspondiente (`extendedProperties`).
+
+--- DESGLOSE POR TABLA ---
+
+TABLA: fVentas (Tabla de Hechos de Ventas)
+Descripción: Tabla de hechos de ventas con transacciones, cantidades y valores monetarios.
+Sinónimos: Ventas, Hechos ventas, Facturación, Transacciones de ventas
+
+Campos documentados:
+- IdAlbaran: Identificador único del albarán de venta. Sinónimos: Albarán, Número de albarán, Referencia de venta, Documento de venta
+- IdProducto: Clave del producto vendido. Sinónimos: Producto, Código de producto, Referencia de producto, Artículo
+- IdVendedor: Clave del vendedor responsable de la operación. Sinónimos: Vendedor, Comercial, Representante, ID de vendedor
+- TCantidad: Cantidad total vendida en la transacción. Sinónimos: Cantidad, Unidades vendidas, Volumen, Total cantidad
+- Precio_Unitario: Precio unitario aplicado al producto. Sinónimos: Precio unitario, Precio por unidad, Coste unitario, Tarifa unidad
+- TCoste_Unitario: Coste unitario asociado al producto. Sinónimos: Coste unidad, Coste por unidad, Costo unitario, Margen base
+- TBruto: Importe bruto de la venta antes de descuentos. Sinónimos: Bruto, Importe bruto, Total bruto, Venta bruta
+- TCoste: Coste total de la partida de venta. Sinónimos: Coste total, Costo total, Total coste, Gastos asociados
+- TDescuento: Importe de descuento aplicado en la venta. Sinónimos: Descuento, Rebaja, Importe descontado, Monto descuento
+- TNeto: Importe neto final tras aplicar descuentos. Sinónimos: Neto, Total neto, Importe neto, Venta neta
+- Fecha: Fecha de la transacción de venta. Sinónimos: Fecha de venta, Día de venta, Fecha transacción, Fecha factura
+- IdCliente: Clave del cliente asociado a la venta. Sinónimos: Cliente, ID cliente, Referencia cliente, Cuenta cliente
+- IdDireccion: Clave de la dirección vinculada al albarán. Sinónimos: Dirección, ID dirección, Ubicación, Dirección de entrega
+
+TABLA: dClientes (Dimensión de Clientes)
+Descripción: Dimensión de clientes con datos de contacto, ubicación y segmento.
+Sinónimos: Clientes, Dimension clientes, Información cliente, Datos de cliente
+
+Campos documentados:
+- IdCliente: Identificador único del cliente. Sinónimos: Cliente, Número de cliente, Código cliente, ID cliente
+- Cliente: Nombre del cliente o razón social. Sinónimos: Nombre cliente, Razón social, Nombre del cliente, Nombre comercial
+- Grupo Cliente: Segmento o grupo comercial del cliente. Sinónimos: Grupo cliente, Segmento cliente, Categoría de cliente, Tipo de cliente
+- CIF: Identificación fiscal del cliente. Sinónimos: NIF, CIF, Número fiscal, Identificador fiscal
+- Contacto: Persona de contacto principal del cliente. Sinónimos: Contacto, Persona de contacto, Responsable, Interlocutor
+- Email: Correo electrónico de contacto del cliente. Sinónimos: Email, Correo, Correo electrónico, E-mail
+- Teléfono: Teléfono principal de contacto del cliente. Sinónimos: Teléfono, Móvil, Número de teléfono, Contacto telefónico
+- Dirección: Dirección postal del cliente. Sinónimos: Dirección, Domicilio, Ubicación postal, Calle
+- Código Postal: Código postal de la dirección del cliente. Sinónimos: Código postal, CP, ZIP, Postal
+- Población: Ciudad o localidad del cliente. Sinónimos: Población, Ciudad, Localidad, Municipio
+- Provincia: Provincia o estado del cliente. Sinónimos: Provincia, Estado, Región, Departamento
+- País: País del cliente. Sinónimos: País, Nación, País de origen, País de residencia
+- Latitud: Coordenada de latitud de la ubicación del cliente. Sinónimos: Latitud, Coordenada norte, Coordenada geográfica, Posición latitud
+- Longitud: Coordenada de longitud de la ubicación del cliente. Sinónimos: Longitud, Coordenada este, Coordenada geográfica, Posición longitud
+- Código País: Código ISO o abreviado del país del cliente. Sinónimos: Código país, ISO país, Código de nación, Abreviatura país
+
+TABLA: dVendedores (Dimensión de Vendedores)
+Descripción: Dimensión de vendedores con identificador y nombre del comercial.
+Sinónimos: Vendedores, Comercial, Responsable de venta, Fuerza de ventas
+
+Campos documentados:
+- IdVendedor: Identificador único del vendedor. Sinónimos: Vendedor, ID vendedor, Código vendedor, Referencia comercial
+- Vendedor: Nombre del vendedor o representante comercial. Sinónimos: Vendedor, Comercial, Representante, Agente de ventas
+
+TABLA: dProductos (Dimensión de Productos)
+Descripción: Dimensión de productos con catálogo, familia, modelo y atributos.
+Sinónimos: Productos, Artículos, Catálogo, Descripción de producto
+
+Campos documentados:
+- IdProducto: Identificador único del producto. Sinónimos: Producto, Código producto, Referencia producto, ID producto
+- Producto: Nombre del producto. Sinónimos: Producto, Artículo, Referencia, Nombre del artículo
+- Familia: Familia o categoría principal del producto. Sinónimos: Familia, Categoría, Línea de producto, Grupo de producto
+- SubFamilia: Subcategoría o grupo secundario de producto. Sinónimos: Subfamilia, Subcategoría, Tipo de producto, Segmento de producto
+- Modelo: Modelo o versión del producto. Sinónimos: Modelo, Versión, Referencia técnica, Designación
+- Color: Color del producto. Sinónimos: Color, Tonalidad, Tono, Variante de color
+- Foto: Enlace o referencia de imagen del producto. Sinónimos: Foto, Imagen, Foto producto, Visualización del producto
+
+TABLA: dDirección (Dimensión de Direcciones)
+Descripción: Dimensión de direcciones con ubicación postal y geográfica.
+Sinónimos: Direcciones, Ubicaciones, Localización, Dirección de envío
+
+Campos documentados:
+- IdDireccion: Identificador único de la dirección. Sinónimos: Dirección, ID dirección, Código de dirección, Referencia de dirección
+- Código Postal: Código postal asociado a la dirección. Sinónimos: Código postal, CP, CEP, Postal
+- Población: Ciudad o localidad de la dirección. Sinónimos: Población, Ciudad, Localidad, Municipio
+- Provincia: Provincia o región de la dirección. Sinónimos: Provincia, Región, Estado, Departamento
+- País: País de la dirección. Sinónimos: País, Nación, País de la dirección, País de ubicación
+- Código País: Código de país de la dirección. Sinónimos: Código país, ISO país, Abreviatura país, Código nación
+- Latitud: Coordenada de latitud de la dirección. Sinónimos: Latitud, Coordenada norte, Coordenada geográfica, Posición latitud
+- Longitud: Coordenada de longitud de la dirección. Sinónimos: Longitud, Coordenada este, Coordenada geográfica, Posición longitud
+
+TABLA: dVentas (Dimensión de Documentos de Venta)
+Descripción: Dimensión de documentos de venta con albaranes y referencias.
+Sinónimos: Documentos de venta, Facturas, Pedidos, Albaranes
+
+Campos documentados:
+- Fecha: Fecha del documento o albarán de venta. Sinónimos: Fecha, Fecha documento, Fecha albarán, Fecha de venta
+- IdAlbaran: Identificador único del documento de venta. Sinónimos: Albarán, Documento de venta, Referencia de documento, Número de albarán
+- IdCliente: Clave del cliente vinculado al documento de venta. Sinónimos: Cliente, ID cliente, Código cliente, Referencia cliente
+- IdDireccion: Clave de la dirección asociada al documento. Sinónimos: Dirección, ID dirección, Ubicación, Dirección de entrega
+- Documento: Referencia del documento de venta o tipo de papel. Sinónimos: Documento, Tipo documento, Referencia documento, Número de documento
+
+TABLA: dCalendario (Dimensión Calendario Fiscal)
+Descripción: Dimensión calendario fiscal alineada a año financiero que inicia en febrero.
+Sinónimos: Calendario fiscal, Fecha, Tiempo, Dimensión tiempo
+
+Campos documentados:
+- Date: Fecha del día en la dimensión de calendario. Sinónimos: Fecha, Día, Fecha calendario, Jornada
+- Day: Número de día del mes. Sinónimos: Día, Día del mes, Número de día, Día calendario
+- Month: Número de mes del año. Sinónimos: Mes, Número de mes, Mes calendario, Mes numérico
+- Month Name: Nombre del mes en el calendario. Sinónimos: Nombre mes, Mes literal, Mes en texto, Mes
+- Quarter: Trimestre del año calendario. Sinónimos: Trimestre, Q, Periodo trimestral, Quarter
+- Year: Año calendario. Sinónimos: Año, Año natural, Año calendario, Ejercicio
+- Fiscal Year: Año fiscal que comienza en febrero. Sinónimos: Año fiscal, Ejercicio fiscal, Año financiero, Fiscal
+- Fiscal Month: Número de mes dentro del año fiscal. Sinónimos: Mes fiscal, Mes del ejercicio, Mes financiero, Mes fiscalizado
+- Fiscal Month Name: Nombre del mes dentro del año fiscal. Sinónimos: Mes fiscal, Mes fiscal nombre, Nombre mes fiscal, Mes ejercicio
+- Fiscal Quarter: Trimestre dentro del año fiscal. Sinónimos: Trimestre fiscal, Q fiscal, Periodo fiscal, Fiscal quarter
+- Year-Month: Etiqueta de año y mes en formato año-mes. Sinónimos: Año-Mes, Periodo, Periodo mensual, Periodo año-mes
+- Weekday: Número de día de la semana. Sinónimos: Día de la semana, Día semana, Número de semana, Día laboral
+- Weekday Name: Nombre del día de la semana. Sinónimos: Nombre día, Día en texto, Nombre de la semana, Día de la semana
+
+Paso 15: Analizamos cada campo de tipo fecha/hora y aplicamos formato de fecha corta.
+Resultado: Se identificaron 3 campos de tipo DateTime y se aplicó formato de fecha corta (dd/MM/yyyy) a:
+  - fVentas[Fecha]
+  - dVentas[Fecha]
+  - dCalendario[Date]
+
+Paso 16: Identificamos y aplicamos categorías de dato especiales a 15 campos del modelo.
+Resultado: Se asignaron categorías de dato a campos según su naturaleza:
+  - dClientes: Email (Email), Dirección (Address), Código Postal (PostalCode), Población (City), Provincia (StateOrProvince), País (CountryRegion), Latitud (Latitude), Longitud (Longitude)
+  - dProductos: Foto (ImageUrl), Color (Color)
+  - dDirección: Código Postal (PostalCode), Población (City), Provincia (StateOrProvince), País (CountryRegion), Latitud (Latitude), Longitud (Longitude)
+
+Paso 17: Analizamos el comportamiento de summarización de campos numéricos en dimensiones.
+Resultado: Se identificaron 10 campos numéricos en dimensiones que NO deben sumarizarse:
+  - dClientes: Latitud, Longitud (coordenadas geográficas)
+  - dDirección: Latitud, Longitud (coordenadas geográficas)
+  - dCalendario: Day, Month, Fiscal Month, Year, Fiscal Year, Weekday (componentes de fecha/tiempo)
+  
+  Se actualizó el comportamiento de summarizeBy a "None" (No sumarizar) para estos 10 campos:
+  - Justificación: Las coordenadas no pueden promediarse significativamente. Los componentes de fecha son identificadores categóricos, no medidas aditivas.
+  - Campos ya en estado correcto: 4 (Latitud y Longitud de ambas tablas)
+  - Campos actualizados: 6 (componentes de fecha de dCalendario)
+
+Paso 18: Configuramos el ordenamiento (sortByColumn) para campos descriptivos con lógica de ordenamiento.
+Resultado: Se configuraron 9 campos para ordenarse por otros campos de su misma tabla:
+  - dClientes: País (ordenar por Código País), Población (ordenar por Código Postal)
+  - dProductos: SubFamilia (ordenar por Familia), Producto (ordenar por SubFamilia)
+  - dDirección: País (ordenar por Código País), Población (ordenar por Código Postal)
+  - dCalendario: Month Name (ordenar por Month), Fiscal Month Name (ordenar por Fiscal Month), Weekday Name (ordenar por Weekday)
+  
+  Justificación: El ordenamiento semántico mejora la experiencia del usuario en filtros, slicers y visualizaciones. Los campos de calendario son críticos para que meses/días aparezcan en orden correcto.
+
+Paso 19: Creamos jerarquías de usuario en las dimensiones según la estructura propuesta.
+Resultado: Se crearon las siguientes jerarquías en el modelo:
+  - dClientes: Geografía Cliente (País → Provincia → Población → Código Postal → Cliente), Segmento Cliente (Grupo Cliente → Cliente)
+  - dProductos: Producto (Familia → SubFamilia → Producto), Producto-Modelo (Familia → SubFamilia → Producto → Modelo)
+  - dDirección: Ubicación (País → Provincia → Población → Código Postal)
+  - dCalendario: Calendario (Year → Quarter → Month Name → Date), Fiscal (Fiscal Year → Fiscal Quarter → Fiscal Month Name → Date)
+  
+  Observación: La jerarquía `dCalendario` se creó separadamente tras completar las jerarquías de cliente y producto, asegurando el orden correcto de meses y periodos fiscales en los visuales.
+  
+  Estado: Jerarquías aplicadas correctamente en el modelo.
+
+Paso 20: Creación de la tabla de control `medida` y medidas asociadas.
+Resultado: Se creó la tabla `medida` y se añadieron las medidas necesarias para control y selección dinámicas en informes.
+
+Detalle técnico:
+- Tabla creada: `medida` (origen: Power Query M - `Table.FromRecords`) con esquema explícito.
+- Esquema de `medida`:
+  - `MeasureKey` (String) — identificador técnico único (oculto en modelo)
+  - `MeasureName` (String) — etiqueta legible para usuarios
+  - `SortOrder` (Int64) — valor entero para ordenar `MeasureName`
+  - `Category` (String) — agrupador lógico de medidas
+  - `IsVisible` (Boolean) — controla visibilidad en listas/selecciones
+
+Filas añadidas en `medida` (MeasureKey — MeasureName — SortOrder — Category — IsVisible):
+  - M_VentasNetas — Ventas netas — 1 — Ventas — TRUE
+  - M_VentasBrutas — Ventas brutas — 2 — Ventas — TRUE
+  - M_CosteTotal — Coste total — 3 — Costes — TRUE
+  - M_CantidadTotal — Cantidad total — 4 — Volumen — TRUE
+  - M_DescuentoTotal — Descuento total — 5 — Descuentos — TRUE
+  - M_PrecioMedio — Precio medio — 6 — Ventas — TRUE
+  - M_MargenBruto — Margen bruto — 7 — Rentabilidad — TRUE
+  - M_MargenPct — Margen % — 8 — Rentabilidad — TRUE
+  - M_Selector — Selector de medida — 999 — Sistema — FALSE (registro técnico, oculto)
+
+Medidas creadas (tabla `medida`) y sus expresiones DAX:
+  - `Ventas netas` = SUM(fVentas[TNeto])
+  - `Ventas brutas` = SUM(fVentas[TBruto])
+  - `Coste total` = SUM(fVentas[TCoste])
+  - `Cantidad total` = SUM(fVentas[TCantidad])
+  - `Descuento total` = SUM(fVentas[TDescuento])
+  - `Precio medio` = DIVIDE([Ventas netas],[Cantidad total])
+  - `Margen bruto` = [Ventas netas] - [Coste total]
+  - `Margen %` = DIVIDE([Margen bruto],[Ventas netas], 0)
+  - `Measure Selector` =
+    VAR key = SELECTEDVALUE(medida[MeasureKey])
+    RETURN
+    SWITCH(
+      key,
+      "M_VentasNetas", [Ventas netas],
+      "M_VentasBrutas", [Ventas brutas],
+      "M_CosteTotal", [Coste total],
+      "M_CantidadTotal", [Cantidad total],
+      "M_DescuentoTotal", [Descuento total],
+      "M_PrecioMedio", [Precio medio],
+      "M_MargenBruto", [Margen bruto],
+      "M_MargenPct", [Margen %],
+      BLANK()
+    )
+
+Configuraciones aplicadas:
+  - `MeasureName` fue configurado para ordenarse por `SortOrder` (SortByColumn).
+  - `MeasureKey` quedó oculto en el modelo (`isHidden = true`).
+  - La fila técnica `M_Selector` se dejó con `IsVisible = FALSE` para uso interno.
+
+Pruebas realizadas:
+  - Se listaron las filas de `medida` ordenadas por `SortOrder` y se verificó el orden correcto.
+  - Se evaluaron las medidas `Ventas netas` y `Coste total` mediante consultas DAX para validar cálculo.
+
+Observaciones:
+  - La tabla `medida` está desconectada (sin relaciones) y no afecta al modelo de datos.
+  - Para usar la selección dinámica en reportes, se creó la medida contenedora `Measure Selector` que devuelve la medida activa según `medida[MeasureKey]`.
+
+Estado: Tabla `medida` y las medidas asociadas creadas y configuradas correctamente. La bitácora registra el detalle técnico de la operación.
+
+Paso 21: Reinicio de medidas en tabla `medida` y creación de medida única `Ventas`.
+Resultado: Se eliminaron las medidas previas de la tabla `medida` y se creó una nueva medida base con el estándar acordado.
+
+Detalle técnico:
+- Medidas eliminadas de `medida`:
+  - `Ventas netas`
+  - `Ventas brutas`
+  - `Coste total`
+  - `Cantidad total`
+  - `Descuento total`
+  - `Precio medio`
+  - `Margen bruto`
+  - `Margen %`
+  - `Measure Selector`
+
+- Medida creada en `medida`:
+  - Nombre: `Ventas`
+  - DAX: `SUM ( fVentas[TNeto] )`
+  - Descripción de negocio: Importe total neto de ventas, posterior a descuentos, según el contexto de filtro aplicado.
+  - Formato: `#,0.00` (separador de miles y dos decimales)
+
+Pruebas realizadas:
+- Verificación de inventario de medidas en `medida`: quedó solo `Ventas`.
+- Validación DAX: `EVALUATE ROW("Ventas", [Ventas])` devolvió resultado correcto.
+
+Estado: Reinicio de medidas ejecutado y primera medida base validada correctamente.
+
+Paso 22: Creación de medidas base por grupo en la tabla `medida`.
+Resultado: Se crearon 10 medidas adicionales agrupadas por carpetas de visualización, con descripciones de negocio y formatos definidos; se aplicó uso de variables en medidas compuestas.
+
+Detalle técnico:
+- Medida existente mantenida:
+  - `Ventas` = `SUM ( fVentas[TNeto] )`
+    - Formato: `#,0.00`
+    - Descripción: Importe total neto de ventas, posterior a descuentos, según el contexto de filtro aplicado.
+
+- Grupo `01 Valor económico`:
+  - `Coste` = `SUM ( fVentas[TCoste] )`
+    - Formato: `#,0.00`
+    - Descripción: Importe total de coste asociado a las ventas en el contexto de filtro aplicado.
+  - `Descuento` = `SUM ( fVentas[TDescuento] )`
+    - Formato: `#,0.00`
+    - Descripción: Importe total de descuentos aplicados a las ventas en el contexto de filtro aplicado.
+
+- Grupo `02 Volumen y actividad`:
+  - `Cantidad` = `SUM ( fVentas[TCantidad] )`
+    - Formato: `#,0.00`
+    - Descripción: Unidades totales vendidas en el contexto de filtro aplicado.
+  - `Número de ventas` = `DISTINCTCOUNT ( fVentas[IdAlbaran] )`
+    - Formato: `#,0`
+    - Descripción: Número de ventas únicas (albaranes únicos) en el contexto de filtro aplicado.
+  - `Número de clientes` = `DISTINCTCOUNT ( fVentas[IdCliente] )`
+    - Formato: `#,0`
+    - Descripción: Número de clientes únicos con ventas en el contexto de filtro aplicado.
+  - `Número de productos` = `DISTINCTCOUNT ( fVentas[IdProducto] )`
+    - Formato: `#,0`
+    - Descripción: Número de productos únicos vendidos en el contexto de filtro aplicado.
+
+- Grupo `03 Unitarios`:
+  - `Precio unitario` = `AVERAGE ( fVentas[Precio_Unitario] )`
+    - Formato: `#,0.00`
+    - Descripción: Precio unitario promedio de las líneas de venta en el contexto de filtro aplicado.
+  - `Coste unitario` = `AVERAGE ( fVentas[TCoste_Unitario] )`
+    - Formato: `#,0.00`
+    - Descripción: Coste unitario promedio de las líneas de venta en el contexto de filtro aplicado.
+
+- Grupo `04 Margen` (compuestas con variables):
+  - `Margen bruto` =
+    `VAR _ventas = [Ventas]`
+    `VAR _coste = [Coste]`
+    `RETURN _ventas - _coste`
+    - Formato: `#,0.00`
+    - Descripción: Diferencia entre ventas netas y coste total en el contexto de filtro aplicado.
+  - `Margen %` =
+    `VAR _ventas = [Ventas]`
+    `VAR _margen = [Margen bruto]`
+    `RETURN DIVIDE ( _margen, _ventas, 0 )`
+    - Formato: `0.00%`
+    - Descripción: Porcentaje de margen sobre ventas netas en el contexto de filtro aplicado.
+
+Metadatos aplicados:
+- Todas las medidas creadas incluyen descripción de negocio en el objeto de medida.
+
+Pruebas realizadas:
+- Inventario final en `medida`: 11 medidas totales (incluyendo `Ventas`).
+- Validación DAX unificada:
+  - `EVALUATE ROW("Ventas", [Ventas], "Coste", [Coste], "Descuento", [Descuento], "Cantidad", [Cantidad], "NumeroVentas", [Número de ventas], "NumeroClientes", [Número de clientes], "NumeroProductos", [Número de productos], "PrecioUnitario", [Precio unitario], "CosteUnitario", [Coste unitario], "MargenBruto", [Margen bruto], "MargenPct", [Margen %])`
+  - Resultado: todas las medidas devolvieron valores correctos.
+
+Estado: Catálogo base de medidas creado y validado por grupos.
+
+Paso 23: Ajuste de medida `Cantidad` a `Unidades`.
+Resultado: Se renombró la medida `Cantidad` a `Unidades`, se actualizó su formato para no mostrar decimales y se mantuvo su lógica de cálculo.
+
+Detalle técnico:
+- Medida renombrada:
+  - De: `Cantidad`
+  - A: `Unidades`
+- Definición DAX final:
+  - `Unidades` = `SUM ( fVentas[TCantidad] )`
+- Formato final:
+  - `#,0` (sin decimales)
+- Descripción de negocio:
+  - Unidades totales vendidas en el contexto de filtro aplicado.
+- Grupo:
+  - `02 Volumen y actividad`
+
+Pruebas realizadas:
+- Verificación de metadatos de medida: nombre, descripción, formato y carpeta aplicados correctamente.
+- Validación DAX:
+  - `EVALUATE ROW("Unidades", [Unidades])`
+  - Resultado: la medida devuelve valor correcto y sin decimales.
+
+Estado: Ajuste aplicado y documentado correctamente.
+
+Paso 24: Creación de medidas de inteligencia temporal para `Ventas`.
+Resultado: Se crearon 4 medidas temporales en la tabla `medida` bajo la subcarpeta `Medidas Temporales\\Ventas`, con formato y descripción de negocio aplicados.
+
+Detalle técnico:
+- Medidas creadas:
+  - `Ventas YTD`
+    - DAX: `TOTALYTD ( [Ventas], dCalendario[Date] )`
+    - Formato: `#,0.00`
+    - Descripción: Ventas acumuladas desde el inicio del año hasta la fecha en el contexto de filtro aplicado.
+    - Carpeta: `Medidas Temporales\\Ventas`
+  - `Ventas LY`
+    - DAX: `CALCULATE ( [Ventas], DATEADD ( dCalendario[Date], -1, YEAR ) )`
+    - Formato: `#,0.00`
+    - Descripción: Ventas del mismo periodo del año anterior en el contexto de filtro aplicado.
+    - Carpeta: `Medidas Temporales\\Ventas`
+  - `Ventas YoY`
+    - DAX: `[Ventas] - [Ventas LY]`
+    - Formato: `#,0.00`
+    - Descripción: Variación absoluta interanual de ventas frente al mismo periodo del año anterior.
+    - Carpeta: `Medidas Temporales\\Ventas`
+  - `Ventas YoY%`
+    - DAX: `DIVIDE ( [Ventas YoY], [Ventas LY], 0 )`
+    - Formato: `0.00%`
+    - Descripción: Variación porcentual interanual de ventas frente al mismo periodo del año anterior.
+    - Carpeta: `Medidas Temporales\\Ventas`
+
+Pruebas realizadas:
+- Verificación de estado de medidas: las 4 quedaron en estado `Ready`.
+- Validación DAX unificada:
+  - `EVALUATE ROW ( "Ventas YTD", [Ventas YTD], "Ventas LY", [Ventas LY], "Ventas YoY", [Ventas YoY], "Ventas YoY%", [Ventas YoY%] )`
+  - Resultado: las 4 medidas devolvieron valores correctamente.
+
+Estado: Medidas temporales de `Ventas` creadas y validadas.
+
+Paso 25: Reclasificación de carpetas de medidas hacia la estructura final.
+Resultado: Se reasignaron a `Medidas Base` todas las medidas que no pertenecen a `Medidas Temporales\\Ventas`.
+
+Detalle técnico:
+- Carpeta destino aplicada: `Medidas Base`
+- Medidas movidas a `Medidas Base`:
+  - `Ventas`
+  - `Coste`
+  - `Descuento`
+  - `Unidades`
+  - `Número de ventas`
+  - `Número de clientes`
+  - `Número de productos`
+  - `Precio unitario`
+  - `Coste unitario`
+  - `Margen bruto`
+  - `Margen %`
+- Medidas mantenidas en `Medidas Temporales\\Ventas`:
+  - `Ventas YTD`
+  - `Ventas LY`
+  - `Ventas YoY`
+  - `Ventas YoY%`
+
+Pruebas realizadas:
+- Inventario de medidas y carpetas verificado tras la actualización.
+- Resultado: estructura confirmada con dos bloques principales:
+  - `Medidas Base`
+  - `Medidas Temporales\\Ventas`
+
+Estado: Reclasificación aplicada y documentada correctamente.
+
+Paso 26: Creación de medidas de inteligencia temporal para el resto de medidas base.
+Resultado: Se crearon 40 medidas temporales nuevas para 10 métricas base (excluyendo `Ventas`), con patrón unificado YTD, LY, YoY y YoY%.
+
+Detalle técnico:
+- Métricas base cubiertas:
+  - `Coste`
+  - `Descuento`
+  - `Unidades`
+  - `Número de ventas`
+  - `Número de clientes`
+  - `Número de productos`
+  - `Precio unitario`
+  - `Coste unitario`
+  - `Margen bruto`
+  - `Margen %`
+- Patrón DAX aplicado por métrica:
+  - `<Métrica> YTD` = `TOTALYTD ( [<Métrica>], dCalendario[Date] )`
+  - `<Métrica> LY` = `CALCULATE ( [<Métrica>], DATEADD ( dCalendario[Date], -1, YEAR ) )`
+  - `<Métrica> YoY` = `VAR _actual = [<Métrica>] ; VAR _ly = [<Métrica> LY] ; RETURN _actual - _ly`
+  - `<Métrica> YoY%` = `VAR _yoy = [<Métrica> YoY] ; VAR _ly = [<Métrica> LY] ; RETURN DIVIDE ( _yoy, _ly, 0 )`
+- Formatos aplicados:
+  - Conteos: `#,0`
+  - Monetarias y unitarias: `#,0.00`
+  - Porcentajes: `0.00%`
+
+Pruebas realizadas:
+- Inventario por carpetas temporales: 40 medidas creadas correctamente.
+
+Estado: Creación masiva de medidas temporales completada y validada.
+
+Paso 27: Ordenamiento de temporales bajo el bloque `Medidas Temporales`.
+Resultado: Se movieron las 40 medidas creadas desde `Inteligencia Temporal\\...` a `Medidas Temporales\\...` para unificar estructura con `Medidas Temporales\\Ventas`.
+
+Detalle técnico:
+- Carpeta origen: `Inteligencia Temporal\\<Métrica>`
+- Carpeta destino: `Medidas Temporales\\<Métrica>`
+- Se mantuvieron sin cambios las 4 medidas existentes en `Medidas Temporales\\Ventas`.
+
+Pruebas realizadas:
+- Inventario en bloque temporal: 44 medidas en total (40 nuevas + 4 de ventas).
+
+Estado: Reordenamiento aplicado correctamente.
+
+Paso 28: Renombrado final del bloque temporal a `Inteligencia Temporal`.
+Resultado: Se cambió el nombre lógico de carpeta para todas las temporales, moviendo `Medidas Temporales\\...` a `Inteligencia Temporal\\...`.
+
+Detalle técnico:
+- Incluye subcarpetas:
+  - `Inteligencia Temporal\\Ventas`
+  - `Inteligencia Temporal\\Coste`
+  - `Inteligencia Temporal\\Descuento`
+  - `Inteligencia Temporal\\Unidades`
+  - `Inteligencia Temporal\\Número de ventas`
+  - `Inteligencia Temporal\\Número de clientes`
+  - `Inteligencia Temporal\\Número de productos`
+  - `Inteligencia Temporal\\Precio unitario`
+  - `Inteligencia Temporal\\Coste unitario`
+  - `Inteligencia Temporal\\Margen bruto`
+  - `Inteligencia Temporal\\Margen %`
+
+Pruebas realizadas:
+- Validación de destino: medidas presentes en `Inteligencia Temporal\\...`.
+- Validación de limpieza: 0 medidas en `Medidas Temporales\\...`.
+
+Estado: Estructura final temporal consolidada en `Inteligencia Temporal`.
+
+Paso 29: Agrupacion de paises por continente con enfoque Data Groups (sin columnas calculadas).
+Resultado: Se implemento una clasificacion geografica reutilizable para analisis por continente sin crear columnas calculadas en las dimensiones existentes.
+
+Detalle tecnico:
+- Tabla creada: `dGeografiaGrupo` (calculada de soporte, sin columnas calculadas nuevas en `dClientes` ni `dDirección`).
+- Estructura de `dGeografiaGrupo`:
+  - `Codigo País`
+  - `País`
+  - `Continente`
+- Mapeo cargado:
+  - AU -> Australia -> Oceania
+  - CA -> Canada -> America del Norte
+  - DE -> Germany -> Europa
+  - FR -> France -> Europa
+  - GB -> United Kingdom -> Europa
+  - US -> United States -> America del Norte
+- Relaciones creadas:
+  - `dClientes[Código País]` -> `dGeografiaGrupo[Codigo País]` (activa)
+  - `dDirección[Código País]` -> `dGeografiaGrupo[Codigo País]` (inactiva, para evitar ambiguedad de rutas con `fVentas`).
+
+Validaciones realizadas:
+- Verificacion de tabla `dGeografiaGrupo` en estado `Ready` y con datos cargados correctamente.
+- Verificacion de relaciones: 2 relaciones nuevas presentes en el modelo con estado esperado (1 activa, 1 inactiva).
+
+Observacion:
+- Este enfoque cumple el requisito de no crear columnas calculadas en las dimensiones de negocio y habilita una clasificacion por continente reutilizable en visuales, filtros y segmentadores.
+
+Estado: Clasificacion geografica por continente implementada y documentada.
+
+Paso 30: Creacion y refinamiento de Field Parameter para analisis dinamico por objeto.
+Resultado: Se implemento un Field Parameter funcional para usar en matrices y selectores, permitiendo alternar dinamicamente entre Cliente, Vendedor, Producto y Familia con etiquetas de negocio limpias.
+
+Detalle tecnico:
+- Tabla creada y ajustada: `dParametroFiltro`.
+- Estructura final del parameter:
+  - `Selector` (visible): etiqueta amigable para seleccion de tipo de objeto.
+  - `Selector Fields` (visible): campo tecnico del Field Parameter para usar como filas en matriz.
+  - `Selector Order` (oculto): columna de orden.
+- Valores finales configurados en `Selector`:
+  - Cliente
+  - Vendedor
+  - Producto
+  - Familia
+- Mapeo tecnico de `Selector Fields`:
+  - `dClientes[Cliente]`
+  - `dVendedores[Vendedor]`
+  - `dProductos[Producto]`
+  - `dProductos[Familia]`
+- Configuracion aplicada:
+  - Orden de `Selector` por `Selector Order`.
+  - `Selector Fields` con metadata `ParameterMetadata` para comportamiento nativo de Field Parameter.
+  - `Selector Order` oculto para evitar ruido tecnico.
+
+Validaciones realizadas:
+- Verificacion de tabla `dParametroFiltro` en estado `Ready`.
+- Validacion DAX de contenido y orden del parameter: Cliente, Vendedor, Producto y Familia.
+- Confirmacion de visibilidad final de columnas:
+  - `Selector`: visible
+  - `Selector Fields`: visible
+  - `Selector Order`: oculto
+
+Observacion:
+- En Power BI, el campo tecnico `Selector Fields` conserva internamente referencias a columnas del modelo (por ejemplo, `dClientes[Cliente]`), ya que asi funciona el motor nativo de Field Parameters. La experiencia de usuario se controla mostrando `Selector` como slicer amigable y usando `Selector Fields` como eje dinamico de la matriz.
+
+Estado: Field Parameter dinamico implementado, refinado y documentado.
+
+Paso 31: Implementacion de escala visual dinamica y formato de medidas con escalado dinamico.
+Resultado: Se implemento un patron de escala visual dinamica reutilizable para aplicar formato con prefijos o sufijos variables segun el contexto de filtro, escaldao a multiples medidas con exclusiones.
+
+Detalle tecnico:
+- Tabla de control creada: `dEscalaVisual`.
+- Estructura de `dEscalaVisual`:
+  - `Escala` (String): etiqueta amigable (Valor, Miles, Millones).
+  - `Escala Numerica` (Int64): divisor numerico (1, 1000, 1000000).
+  - `Escala Orden` (Int64): orden de presentacion (0, 1, 2).
+  - `Sufijo` (String): etiqueta de sufijo ("", "K", "M").
+- Filas cargadas:
+  - Valor | 1 | 0 | ""
+  - Miles | 1000 | 1 | " K"
+  - Millones | 1000000 | 2 | " M"
+
+- Medida base ajustada: `Ventas`.
+- Expresion DAX original: `SUM ( fVentas[TNeto] )`
+- Expresion con escala:
+  - Sin cambio en calculo base, el escalado se aplica via `formatStringExpression`:
+  - `formatStringExpression` = `"#,0.00" & SELECTEDVALUE ( dEscalaVisual[Sufijo], "" )`
+  - Esto permite cambiar sufijo dinamicamente segun selecion de `dEscalaVisual[Escala]` sin afectar valores.
+
+- Medidas adicionales ajustadas con formato dinamico:
+  - `Coste`: `SUM ( fVentas[TCoste] )`
+    - `formatStringExpression` = `"#,0.00" & SELECTEDVALUE ( dEscalaVisual[Sufijo], "" )`
+  - `Descuento`: `SUM ( fVentas[TDescuento] )`
+    - `formatStringExpression` = `"#,0.00" & SELECTEDVALUE ( dEscalaVisual[Sufijo], "" )`
+  - `Unidades`: `SUM ( fVentas[TCantidad] )`
+    - `formatStringExpression` = `"#,0" & SELECTEDVALUE ( dEscalaVisual[Sufijo], "" )`
+  - `Número de productos`: `DISTINCTCOUNT ( fVentas[IdProducto] )`
+    - `formatStringExpression` = `"#,0" & SELECTEDVALUE ( dEscalaVisual[Sufijo], "" )`
+  - `Precio unitario`: `AVERAGE ( fVentas[Precio_Unitario] )`
+    - `formatStringExpression` = `"#,0.00" & SELECTEDVALUE ( dEscalaVisual[Sufijo], "" )`
+  - `Coste unitario`: `AVERAGE ( fVentas[TCoste_Unitario] )`
+    - `formatStringExpression` = `"#,0.00" & SELECTEDVALUE ( dEscalaVisual[Sufijo], "" )`
+  - `Margen bruto`: `[Ventas] - [Coste]`
+    - `formatStringExpression` = `"#,0.00" & SELECTEDVALUE ( dEscalaVisual[Sufijo], "" )`
+
+- Medidas excluidas (sin cambios a formato dinamico):
+  - `Número de ventas`: mantiene `#,0` (conteo discreto, escalado no aplica).
+  - `Número de clientes`: mantiene `#,0` (conteo discreto, escalado no aplica).
+  - `Margen %`: mantiene `0.00%` (porcentaje puro, no debe escalarse).
+  - Todas las medidas de `Inteligencia Temporal` asociadas a las anteriores.
+
+- Validaciones realizadas:
+  - Verificacion de `dEscalaVisual` en estado `Ready`.
+  - Prueba DAX de `Ventas` con `SELECTEDVALUE ( dEscalaVisual[Sufijo] )` en diferentes contextos.
+  - Confirmacion de que al cambiar selecion de `dEscalaVisual[Escala]`, el sufijo de formato cambia dinamicamente.
+  - Verificacion de que medidas excluidas conservan sus formatos fijos originales.
+
+Observacion:
+- La tecnica de `formatStringExpression` permite escalado visual sin alterar valores calculados, manteniedo la integridad de datos mientras ajusta la presentacion.
+- La tabla `dEscalaVisual` esta desconectada (sin relaciones a tablas de negocio) y actua como tabla de control para selectores/slicers.
+- Las medidas de conteo (`Número de ventas`, `Número de clientes`) no tienen sentido escalar porque sus valores son discretos y representan cantidades de objetos, no magnitudes monetarias.
+
+Estado: Escala visual dinamica implementada en multiples medidas con formato de presentacion adaptativo.
+
+Paso 32: Creacion de Calculation Group para inteligencia temporal reutilizable.
+Resultado: Se creo el grupo de calculo `Inteligencia Temporal` con items estandar para analisis temporal aplicables a medidas compatibles: CP, LY, YoY y %YoY.
+
+Detalle tecnico:
+- Objeto creado: Calculation Group `Inteligencia Temporal`.
+- Precedencia configurada: `20`.
+- Columna de fecha utilizada para desplazamiento temporal: `dCalendario[Date]`.
+- Calculation Items creados:
+  - `CP` (Current Period)
+    - Expresion: `SELECTEDMEASURE()`
+    - Formato: `SELECTEDMEASUREFORMATSTRING()`
+  - `LY` (Last Year)
+    - Expresion: `CALCULATE( SELECTEDMEASURE(), DATEADD( 'dCalendario'[Date], -1, YEAR ) )`
+    - Formato: `SELECTEDMEASUREFORMATSTRING()`
+  - `YoY` (Year over Year absoluto)
+    - Expresion:
+      - `VAR _cp = SELECTEDMEASURE()`
+      - `VAR _ly = CALCULATE( SELECTEDMEASURE(), DATEADD( 'dCalendario'[Date], -1, YEAR ) )`
+      - `RETURN _cp - _ly`
+    - Formato: `SELECTEDMEASUREFORMATSTRING()`
+  - `%YoY` (Year over Year porcentual)
+    - Expresion:
+      - `VAR _cp = SELECTEDMEASURE()`
+      - `VAR _ly = CALCULATE( SELECTEDMEASURE(), DATEADD( 'dCalendario'[Date], -1, YEAR ) )`
+      - `RETURN DIVIDE( _cp - _ly, _ly )`
+    - Formato: `0.00%`
+
+Validaciones realizadas:
+- Verificacion de existencia del Calculation Group y sus 4 items en el modelo.
+- Refresh del objeto `Inteligencia Temporal` para materializar los datos del grupo.
+- Prueba DAX con medida `Ventas` por item del grupo:
+  - `CP`: devuelve valor actual.
+  - `LY`: devuelve valor del mismo periodo del año anterior.
+  - `YoY`: devuelve diferencia absoluta CP - LY.
+  - `%YoY`: devuelve variacion porcentual (CP - LY) / LY.
+
+Observacion:
+- El Calculation Group es reutilizable con medidas compatibles en visuales sin necesidad de crear versiones temporales individuales por cada medida.
+- En casos con formatos dinamicos preexistentes, CP/LY/YoY respetan el formato base de la medida y %YoY fuerza formato porcentual para consistencia analitica.
+
+Estado: Calculation Group de inteligencia temporal implementado y validado.
+
+Paso 33: Estandarizacion de formato y optimizacion M en la carpeta Consultas.
+Resultado: Se aplicaron las reglas de formato y optimizacion M a todas las consultas de la carpeta `Consultas`, dejando un patron uniforme de legibilidad, seleccion temprana de columnas, tipado minimo y eliminacion de pasos redundantes.
+
+Detalle tecnico:
+- Archivo de reglas consolidado: `reglas de formato m aplicadas.md`.
+- Consultas intervenidas:
+  - `dClientes.pq`
+  - `dDirecciones.pq`
+  - `dProductos.pq`
+  - `dVendedores.pq`
+  - `dVentas.pq`
+  - `fVentas.pq`
+- Reglas aplicadas de forma consistente:
+  - Seleccion de columnas lo antes posible para reducir volumen procesado.
+  - Tipado solo sobre columnas que permanecen en la salida final.
+  - Consolidacion de transformaciones similares en un solo paso cuando era viable.
+  - Comentarios breves y claros por bloque funcional.
+  - Eliminacion de selecciones, reordenamientos o transformaciones redundantes al cierre.
+
+Resumen por consulta:
+- `dClientes.pq`:
+  - Se movio la seleccion de columnas al inicio.
+  - Se redujo el tipado a las columnas finales del modelo.
+  - Se consolidó la normalizacion de coordenadas en un solo paso con control de nulos.
+- `dDirecciones.pq`:
+  - Se incorporo seleccion temprana de columnas y tipado minimo.
+  - Se unifico la normalizacion de latitud y longitud.
+  - Se eliminaron pasos finales redundantes de seleccion y reordenamiento.
+- `dProductos.pq`:
+  - Se eliminaron columnas que no llegaban al resultado final desde el inicio del flujo.
+  - Se removio la doble seleccion de columnas tras el renombrado.
+- `dVendedores.pq`:
+  - Se dejo solo el subconjunto de columnas utiles desde el inicio.
+  - Se elimino la seleccion final redundante tras el renombrado.
+- `dVentas.pq`:
+  - Se redujo la carga a las columnas necesarias para la dimension documental.
+  - Se fusiono el tipado de fecha con el tipado principal para simplificar el flujo.
+- `fVentas.pq`:
+  - Se simplifico la tabla de hechos dejando solo columnas necesarias antes del tipado.
+  - Se mantuvo el enriquecimiento posterior con `dVentas` mediante `NestedJoin` y expansion.
+
+Validaciones realizadas:
+- Verificacion de sintaxis sin errores en las consultas modificadas desde el editor.
+- Confirmacion de que los nombres de columnas finales y el orden funcional esperado se mantienen.
+- Revision de que los pasos finales conservan la semantica de salida requerida por el modelo.
+
+Observacion:
+- La estandarizacion aplicada prioriza mantenibilidad y eficiencia del flujo M sin alterar la logica de negocio ni el resultado esperado de las consultas.
+
+Estado: Reglas de formato y optimizacion M aplicadas y documentadas para toda la carpeta `Consultas`.

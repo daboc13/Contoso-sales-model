@@ -1,0 +1,36 @@
+/// Clasificacion geografica reutilizable para agrupar paises por continente sin columnas calculadas en dimensiones.
+table dGeografiaGrupo
+	lineageTag: e0577cd5-e517-42a0-88a6-9ff13d0fc88f
+
+	column 'Codigo País'
+		lineageTag: ddad32ce-1eb9-4264-aaa7-93bbc6a4fb04
+		isNameInferred
+		sourceColumn: [Codigo País]
+
+	column País
+		lineageTag: 0c61433d-b80d-4fd6-9d94-12006fe2227b
+		isNameInferred
+		sourceColumn: [País]
+
+	column Continente
+		lineageTag: c7c92466-2d3b-4ac9-8c8e-afaf40652296
+		isNameInferred
+		sourceColumn: [Continente]
+
+	partition dGeografiaGrupo = calculated
+		mode: import
+		source =
+				DATATABLE (
+				    "Codigo País", STRING,
+				    "País", STRING,
+				    "Continente", STRING,
+				    {
+				        { "AU", "Australia", "Oceania" },
+				        { "CA", "Canada", "America del Norte" },
+				        { "DE", "Germany", "Europa" },
+				        { "FR", "France", "Europa" },
+				        { "GB", "United Kingdom", "Europa" },
+				        { "US", "United States", "America del Norte" }
+				    }
+				)
+

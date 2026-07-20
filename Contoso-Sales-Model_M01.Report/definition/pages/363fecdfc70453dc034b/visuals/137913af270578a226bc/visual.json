@@ -1,0 +1,165 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.8.0/schema.json",
+  "name": "137913af270578a226bc",
+  "position": {
+    "x": 0,
+    "y": 16.3265306122449,
+    "z": 7000,
+    "height": 210.20408163265307,
+    "width": 916.32653061224494,
+    "tabOrder": 6000
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "dDirección"
+                    }
+                  },
+                  "Property": "País"
+                }
+              },
+              "queryRef": "dDirección.País",
+              "nativeQueryRef": "País"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "medida"
+                    }
+                  },
+                  "Property": "Ventas"
+                }
+              },
+              "queryRef": "medida.Ventas",
+              "nativeQueryRef": "Ventas"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "medida"
+                    }
+                  },
+                  "Property": "Unidades Vendidas"
+                }
+              },
+              "queryRef": "medida.Unidades",
+              "nativeQueryRef": "Unidades"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "medida"
+                    }
+                  },
+                  "Property": "Número de ventas"
+                }
+              },
+              "queryRef": "medida.Número de ventas",
+              "nativeQueryRef": "Número de ventas"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "medida"
+                    }
+                  },
+                  "Property": "Número de productos"
+                }
+              },
+              "queryRef": "medida.Número de productos",
+              "nativeQueryRef": "Número de productos"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "medida"
+                    }
+                  },
+                  "Property": "Número de clientes"
+                }
+              },
+              "queryRef": "medida.Número de clientes",
+              "nativeQueryRef": "Número de clientes"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "medida"
+                    }
+                  },
+                  "Property": "Margen %"
+                }
+              },
+              "queryRef": "medida.Margen %",
+              "nativeQueryRef": "Margen %"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "medida"
+                    }
+                  },
+                  "Property": "Margen bruto"
+                }
+              },
+              "queryRef": "medida.Margen bruto",
+              "nativeQueryRef": "Margen bruto"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "medida"
+                    }
+                  },
+                  "Property": "Coste"
+                }
+              },
+              "queryRef": "medida.Coste",
+              "nativeQueryRef": "Coste"
+            }
+          ]
+        }
+      }
+    },
+    "objects": {
+      "values": [
+        {
+          "properties": {
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "8D"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

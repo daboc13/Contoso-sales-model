@@ -1,0 +1,59 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.8.0/schema.json",
+  "name": "b74d032fa83f8735a03c",
+  "position": {
+    "x": 1089.560975609756,
+    "y": 29.658536585365855,
+    "z": 0,
+    "height": 54.634146341463413,
+    "width": 157.65853658536585,
+    "tabOrder": 0
+  },
+  "visual": {
+    "visualType": "slicer",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "Inteligencia Temporal"
+                    }
+                  },
+                  "Property": "Inteligencia Temporal"
+                }
+              },
+              "queryRef": "Inteligencia Temporal.Inteligencia Temporal",
+              "nativeQueryRef": "Inteligencia Temporal",
+              "active": true
+            }
+          ]
+        }
+      }
+    },
+    "objects": {
+      "data": [
+        {
+          "properties": {
+            "mode": {
+              "expr": {
+                "Literal": {
+                  "Value": "'Dropdown'"
+                }
+              }
+            }
+          }
+        }
+      ],
+      "general": [
+        {
+          "properties": {}
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

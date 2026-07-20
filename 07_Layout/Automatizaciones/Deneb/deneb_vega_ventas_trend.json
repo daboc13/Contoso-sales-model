@@ -1,0 +1,180 @@
+{
+    "$schema": "https://vega.github.io/schema/vega/v5.json",
+    "description": "Grafico de ventas para Deneb (Vega). Campos esperados: Year-Month y Ventas.",
+    "width": "container",
+    "height": 320,
+    "padding": {
+        "top": 16,
+        "left": 58,
+        "right": 16,
+        "bottom": 44
+    },
+    "autosize": {
+        "type": "fit",
+        "contains": "padding"
+    },
+    "data": [
+        {
+            "name": "dataset",
+            "transform": [
+                {
+                    "type": "formula",
+                    "as": "Periodo",
+                    "expr": "timeParse(datum['Year-Month'] + '-01', '%Y-%m-%d')"
+                },
+                {
+                    "type": "filter",
+                    "expr": "isValid(datum.Periodo) && isFinite(datum.Ventas)"
+                },
+                {
+                    "type": "collect",
+                    "sort": {
+                        "field": "Periodo",
+                        "order": "ascending"
+                    }
+                }
+            ]
+        }
+    ],
+    "scales": [
+        {
+            "name": "x",
+            "type": "time",
+            "domain": {
+                "data": "dataset",
+                "field": "Periodo"
+            },
+            "range": "width"
+        },
+        {
+            "name": "y",
+            "type": "linear",
+            "domain": {
+                "data": "dataset",
+                "field": "Ventas"
+            },
+            "nice": true,
+            "zero": true,
+            "range": "height"
+        }
+    ],
+    "axes": [
+        {
+            "scale": "x",
+            "orient": "bottom",
+            "format": "%Y-%m",
+            "labelAngle": -35,
+            "labelColor": "#5d6772",
+            "title": "Periodo",
+            "titleColor": "#2e3945",
+            "tickColor": "#cfd6dd",
+            "domainColor": "#cfd6dd"
+        },
+        {
+            "scale": "y",
+            "orient": "left",
+            "labelColor": "#5d6772",
+            "grid": true,
+            "gridColor": "#e8edf2",
+            "title": "Ventas",
+            "titleColor": "#2e3945",
+            "tickColor": "#cfd6dd",
+            "domainColor": "#cfd6dd"
+        }
+    ],
+    "marks": [
+        {
+            "type": "area",
+            "from": {
+                "data": "dataset"
+            },
+            "encode": {
+                "enter": {
+                    "x": {
+                        "scale": "x",
+                        "field": "Periodo"
+                    },
+                    "y": {
+                        "scale": "y",
+                        "field": "Ventas"
+                    },
+                    "y2": {
+                        "scale": "y",
+                        "value": 0
+                    },
+                    "fill": {
+                        "value": "#dcebf3"
+                    },
+                    "fillOpacity": {
+                        "value": 0.65
+                    }
+                }
+            }
+        },
+        {
+            "type": "line",
+            "from": {
+                "data": "dataset"
+            },
+            "encode": {
+                "enter": {
+                    "x": {
+                        "scale": "x",
+                        "field": "Periodo"
+                    },
+                    "y": {
+                        "scale": "y",
+                        "field": "Ventas"
+                    },
+                    "stroke": {
+                        "value": "#1f6f91"
+                    },
+                    "strokeWidth": {
+                        "value": 3
+                    }
+                }
+            }
+        },
+        {
+            "type": "symbol",
+            "from": {
+                "data": "dataset"
+            },
+            "encode": {
+                "enter": {
+                    "x": {
+                        "scale": "x",
+                        "field": "Periodo"
+                    },
+                    "y": {
+                        "scale": "y",
+                        "field": "Ventas"
+                    },
+                    "size": {
+                        "value": 40
+                    },
+                    "fill": {
+                        "value": "#1f6f91"
+                    },
+                    "stroke": {
+                        "value": "#ffffff"
+                    },
+                    "strokeWidth": {
+                        "value": 1.4
+                    },
+                    "tooltip": {
+                        "signal": "{'Periodo': timeFormat(datum.Periodo, '%Y-%m'), 'Ventas': format(datum.Ventas, ',.2f')}"
+                    }
+                },
+                "hover": {
+                    "size": {
+                        "value": 96
+                    },
+                    "fill": {
+                        "value": "#c9791c"
+                    }
+                }
+            }
+        }
+    ]
+}

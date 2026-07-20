@@ -1,0 +1,192 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.8.0/schema.json",
+  "name": "887acfb44dcc3fd804ff",
+  "position": {
+    "x": 239.04000000000002,
+    "y": 190.08,
+    "z": 8000,
+    "height": 260.64,
+    "width": 676.80000000000007,
+    "tabOrder": 7000
+  },
+  "visual": {
+    "visualType": "pivotTable",
+    "query": {
+      "queryState": {
+        "Rows": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "dClientes"
+                    }
+                  },
+                  "Property": "Cliente"
+                }
+              },
+              "queryRef": "dClientes.Cliente",
+              "nativeQueryRef": "Cliente",
+              "active": true
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "dProductos"
+                    }
+                  },
+                  "Property": "Familia"
+                }
+              },
+              "queryRef": "dProductos.Familia",
+              "nativeQueryRef": "Familia",
+              "active": false
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "dProductos"
+                    }
+                  },
+                  "Property": "Producto"
+                }
+              },
+              "queryRef": "dProductos.Producto",
+              "nativeQueryRef": "Producto",
+              "active": false
+            },
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "dVendedores"
+                    }
+                  },
+                  "Property": "Vendedor"
+                }
+              },
+              "queryRef": "dVendedores.Vendedor",
+              "nativeQueryRef": "Vendedor",
+              "active": false
+            }
+          ],
+          "fieldParameters": [
+            {
+              "parameterExpr": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "dParametroFiltro"
+                    }
+                  },
+                  "Property": "Selector Fields"
+                }
+              },
+              "index": 0,
+              "length": 4
+            }
+          ]
+        },
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "medida"
+                    }
+                  },
+                  "Property": "Ventas"
+                }
+              },
+              "queryRef": "medida.Ventas",
+              "nativeQueryRef": "Ventas"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "medida"
+                    }
+                  },
+                  "Property": "Ventas LY"
+                }
+              },
+              "queryRef": "medida.Ventas LY",
+              "nativeQueryRef": "Ventas LY"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "medida"
+                    }
+                  },
+                  "Property": "Ventas YoY"
+                }
+              },
+              "queryRef": "medida.Ventas YoY",
+              "nativeQueryRef": "Ventas YoY"
+            },
+            {
+              "field": {
+                "Measure": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "medida"
+                    }
+                  },
+                  "Property": "Ventas YoY%"
+                }
+              },
+              "queryRef": "medida.Ventas YoY%",
+              "nativeQueryRef": "Ventas YoY%"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Measure": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "medida"
+                  }
+                },
+                "Property": "Ventas"
+              }
+            },
+            "direction": "Descending"
+          }
+        ]
+      }
+    },
+    "objects": {
+      "values": [
+        {
+          "properties": {
+            "fontSize": {
+              "expr": {
+                "Literal": {
+                  "Value": "10D"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}
