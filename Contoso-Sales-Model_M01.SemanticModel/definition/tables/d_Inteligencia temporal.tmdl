@@ -1,4 +1,4 @@
-table 'Inteligencia Temporal'
+table 'd_Inteligencia temporal'
 	lineageTag: 545c9e76-151f-4ad0-b643-13de1c1d07c7
 
 	/// Calculation group para analisis temporal con Current Period, LY, YoY y %YoY.
@@ -33,9 +33,8 @@ table 'Inteligencia Temporal'
 
 			formatStringDefinition = "0.00%"
 
-	column 'Inteligencia Temporal'
+	column 'd_Inteligencia temporal'
 		dataType: string
 		lineageTag: dba48d10-a2a5-4801-a0fb-474320dcad0c
 
-	partition 'Partition_Inteligencia Temporal' = calculationGroup
-
+	partition 'Partition_d_Inteligencia temporal' = calculationGroup

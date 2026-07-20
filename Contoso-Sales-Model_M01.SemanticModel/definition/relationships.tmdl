@@ -2,10 +2,6 @@ relationship AutoDetected_98a56df8-c5b1-4a22-8a99-a388d66fd7ae
 	fromColumn: fVentas.IdAlbaran
 	toColumn: dVentas.IdAlbaran
 
-relationship AutoDetected_0a119368-a67d-40b7-83f3-8f868ebbc20d
-	fromColumn: fVentas.IdProducto
-	toColumn: dProductos.IdProducto
-
 relationship AutoDetected_bea4ea34-8b84-4848-86e9-987906afa04e
 	fromColumn: fVentas.IdVendedor
 	toColumn: dVendedores.IdVendedor

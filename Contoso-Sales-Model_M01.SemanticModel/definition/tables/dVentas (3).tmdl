@@ -48,6 +48,22 @@ table 'dVentas (3)'
 
 		annotation SummarizationSetBy = Automatic
 
+	column código
+		dataType: string
+		lineageTag: e57bc2e2-841e-43db-b05c-39627681b62f
+		summarizeBy: none
+		sourceColumn: código
+
+		annotation SummarizationSetBy = Automatic
+
+	column xerppasm_serie
+		dataType: string
+		lineageTag: 7f8d064b-c8ac-4636-b4c4-e27044a97503
+		summarizeBy: none
+		sourceColumn: xerppasm_serie
+
+		annotation SummarizationSetBy = Automatic
+
 	partition 'dVentas (3)' = m
 		mode: import
 		source =
@@ -57,10 +73,9 @@ table 'dVentas (3)'
 				    #"Changed Type" = Table.TransformColumnTypes(xerppasm_AlbaranCabecera_Table,{{"xerppaac_idalumno", type any}, {"xerppaac_idmatricula", type any}, {"xerppasm_albaranescabeceraid", type text}, {"xerppasm_cancelado", type any}, {"xerppasm_cobrado", type any}, {"xerppasm_cpgc", Int64.Type}, {"xerppasm_fechaalbaran", type datetime}, {"xerppasm_fechacierre", type any}, {"xerppasm_fechavencimiento", type any}, {"xerppasm_idalbaran", Int64.Type}, {"xerppasm_idcliente", Int64.Type}, {"xerppasm_iddimension", type any}, {"xerppasm_iddirecciondeenvio", Int64.Type}, {"xerppasm_idempresa", Int64.Type}, {"xerppasm_idestado", type any}, {"xerppasm_idorigen", Int64.Type}, {"xerppasm_idtipodocumento", type any}, {"xerppasm_idtransporte", type any}, {"xerppasm_ndocumento", type text}, {"xerppasm_referencia", type any}, {"xerppasm_serie", type any}, {"xerppasm_tbruto", type number}, {"xerppasm_tbruto_base", type number}, {"xerppasm_tdescuento", type any}, {"xerppasm_tdescuento_base", type any}, {"xerppasm_tgastotransporte", type number}, {"xerppasm_tgastotransporte_base", type number}, {"xerppasm_tipodocumento", Int64.Type}, {"xerppasm_tipodocumento2", type text}, {"xerppasm_tiva", type number}, {"xerppasm_tiva_base", type number}, {"xerppasm_tmargencomercial", type any}, {"xerppasm_tmargencomercial_base", type any}, {"xerppasm_tneto", type number}, {"xerppasm_tneto_base", type number}, {"xerppasm_totalalbaran", type number}, {"xerppasm_totalalbaran_base", type number}}),
 				    #"Removed Other Columns" = Table.SelectColumns(#"Changed Type",{"xerppasm_fechaalbaran", "xerppasm_idalbaran", "xerppasm_idcliente", "xerppasm_iddirecciondeenvio", "xerppasm_ndocumento", "xerppasm_referencia", "xerppasm_serie"}),
 				    #"Changed Type1" = Table.TransformColumnTypes(#"Removed Other Columns",{{"xerppasm_fechaalbaran", type date}}),
-				    #"Renamed Columns" = Table.RenameColumns(#"Changed Type1",{{"xerppasm_fechaalbaran", "Fecha"}, {"xerppasm_idalbaran", "IdAlbaran"}, {"xerppasm_idcliente", "IdCliente"}, {"xerppasm_iddirecciondeenvio", "IdDireccion"}, {"xerppasm_ndocumento", "Documento"}}),
-				    #"Removed Other Columns1" = Table.SelectColumns(#"Renamed Columns",{"Fecha", "IdAlbaran", "IdCliente", "IdDireccion", "Documento"})
+				    #"Renamed Columns" = Table.RenameColumns(#"Changed Type1",{{"xerppasm_fechaalbaran", "Fecha"}, {"xerppasm_idalbaran", "IdAlbaran"}, {"xerppasm_idcliente", "IdCliente"}, {"xerppasm_iddirecciondeenvio", "IdDireccion"}, {"xerppasm_ndocumento", "Documento"}, {"xerppasm_referencia", "código"}})
 				in
-				    #"Removed Other Columns1"
+				    #"Renamed Columns"
 
 	annotation PBI_NavigationStepName = Navegación
 
