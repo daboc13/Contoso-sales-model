@@ -20,14 +20,14 @@
                 "Column": {
                   "Expression": {
                     "SourceRef": {
-                      "Entity": "d_Inteligencia temporal"
+                      "Entity": "Inteligencia Temporal"
                     }
                   },
-                  "Property": "d_Inteligencia temporal"
+                  "Property": "Inteligencia Temporal"
                 }
               },
-              "queryRef": "d_Inteligencia temporal.d_Inteligencia temporal",
-              "nativeQueryRef": "d_Inteligencia temporal",
+              "queryRef": "Inteligencia Temporal.Inteligencia Temporal",
+              "nativeQueryRef": "Inteligencia Temporal",
               "active": true
             }
           ]

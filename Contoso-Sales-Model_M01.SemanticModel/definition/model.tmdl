@@ -28,7 +28,8 @@ ref table medida
 ref table dEscalaVisual
 ref table dGeografiaGrupo
 ref table dParametroFiltro
-ref table 'd_Inteligencia temporal'
+ref table 'Inteligencia Temporal'
 ref table 'dVentas (3)'
 
 ref cultureInfo en-US
+
